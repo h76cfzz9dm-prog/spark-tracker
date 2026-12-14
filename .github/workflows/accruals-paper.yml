@@ -29,6 +29,11 @@ jobs:
         run: python paper/accruals_paper.py pick
       - name: レポート
         run: python paper/accruals_paper.py report
+      - name: R1 惜しい7つに均等
+        run: |
+          python paper/r1_paper.py score
+          python paper/r1_paper.py pick
+          python paper/r1_paper.py report
       - name: 保存
         run: |
           git config user.name "spark-bot"

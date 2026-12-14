@@ -33,7 +33,10 @@ UA = {"User-Agent": "spark-tracker/1.0 (https://github.com/h76cfzz9dm-prog/spark
 def constituents():
     url = ("https://en.wikipedia.org/w/api.php?action=parse&page=List_of_S%26P_500_companies"
            "&prop=text&format=json&formatversion=2")
-    h = requests.get(url, headers=UA, timeout=60).json()["parse"]["text"]
+    try:
+        h = requests.get(url, headers=UA, timeout=60).json()["parse"]["text"]
+    except Exception:   # 取得できないときは保存済みの表（approaches/data/sp500_page.json）を使う
+        h = json.load(open(HERE.parent / "approaches" / "data" / "sp500_page.json"))["parse"]["text"]
     out = []
     for tr in BeautifulSoup(h, "html.parser").find("table", {"id": "constituents"}).find_all("tr")[1:]:
         td = [c.get_text(strip=True) for c in tr.find_all("td")]
