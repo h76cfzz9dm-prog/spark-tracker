@@ -28,3 +28,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-14T06:01:21+00:00,SLS,stocktwits_new,,,v1
 2026-12-14T06:01:21+00:00,HOOD,stocktwits_new,,,v1
 2026-12-14T06:01:21+00:00,PATH,stocktwits_new,,,v1
+2026-12-14T06:08:31+00:00,VKTX,stocktwits_new,,,v1
+2026-12-14T06:08:31+00:00,KOD,stocktwits_new,,,v1
+2026-12-14T06:08:31+00:00,IOVA,stocktwits_new,,,v1
