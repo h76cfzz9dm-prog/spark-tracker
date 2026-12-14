@@ -23,6 +23,7 @@
 
 ## 結果の見方
 
+- `results/report.md`：**毎朝6:47に更新される成績レポート**（QC七つ道具の図と表、見つかった課題）
 - `results/summary.md`：全体の成績。件数が100を超えるまでは判断しません。
 - `results/scored.csv`：火種1件ごとの成績
 - `data/sparks.csv`：見つけた火種の一覧
