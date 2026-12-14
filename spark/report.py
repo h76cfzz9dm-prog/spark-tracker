@@ -254,11 +254,12 @@ def main():
               "- t値・p値は、平均が0から偶然ずれただけかを見る目安。p値0.05未満なら「偶然では起きにくい」。", ""]
 
     done = done.assign(growth=done.mentions / done.mentions_24h_ago.clip(lower=1))
-    done = done.assign(bucket=done.growth.apply(bucket),
+    done = done.assign(bucket=[("StockTwits急上昇入り" if str(src).startswith("stocktwits") else None) if pd.isna(g)
+                               else bucket(g) for g, src in zip(done.growth, done.source)],
                        wd=pd.to_datetime(done.detected_at_utc, utc=True).dt.tz_convert("Asia/Tokyo").dt.dayofweek)
     wdn = "月火水木金土日"
     strata = ([(f"データ元：{k}", g) for k, g in done.groupby("source")]
-              + [(f"増え方：{k}", g) for k, g in done.groupby("bucket")]
+              + [(f"増え方：{k}", g) for k, g in done.dropna(subset=["bucket"]).groupby("bucket")]
               + [(f"見つけた曜日：{wdn[k]}", g) for k, g in done.groupby("wd")])
     yrs = pd.to_datetime(done.detected_at_utc, utc=True).dt.year
     if yrs.nunique() > 1:
