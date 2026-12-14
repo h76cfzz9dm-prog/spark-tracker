@@ -113,6 +113,20 @@ def report():
                      else f"| {g} | {who} | {len(x)} | 0 | 0 | ― | {bw:.0%} | ― |")
     lines += ["", "| 記録日 | ジャンル | 予想した人 | 銘柄 | 状態 | リターン | 同じ期間のS&P500 |", "| --- | --- | --- | --- | --- | --- | --- |"]
     lines += [f"| {r.recorded_at_utc[:10]} | {r.genre} | {r.picker} | {r.ticker} | {r.result} | {r.ret:+.1%} | {r.spy:+.1%} |" for r in df.itertuples() if r.ret == r.ret]
+    # 大きな動き：記録後に、1日で±7%以上、または5営業日で±15%以上動いた日（S&P500の動きも並べる）。前後のSNSと情勢を調べる対象
+    mv = []
+    for t in sorted(set(df.ticker)):
+        if t not in C.columns: continue
+        st = pd.Timestamp(df[df.ticker == t].recorded_at_utc.min()[:10])
+        c = C[t].loc[st:].dropna(); sp = C["SPY"].loc[st:]
+        r1, r5 = c.pct_change(), c.pct_change(5)
+        for d in c.index[(r1.abs() >= 0.07) | (r5.abs() >= 0.15)]:
+            mv.append(dict(date=d.date(), ticker=t, d1=r1[d], d5=r5[d], spy1=sp.pct_change().get(d, np.nan)))
+    mv = pd.DataFrame(mv, columns=["date", "ticker", "d1", "d5", "spy1"])
+    mv.to_csv(HERE / "genre30_moves.csv", index=False)
+    lines += ["", "## 大きな動き（1日±7%以上、または5営業日±15%以上）", ""]
+    lines += ["まだない。"] if mv.empty else ["| 日付 | 銘柄 | 1日 | 5日 | S&P500（1日） |", "| --- | --- | --- | --- | --- |"] + \
+             [f"| {r.date} | {r.ticker} | {r.d1:+.1%} | {r.d5:+.1%} | {r.spy1:+.1%} |" for r in mv.itertuples()]
     (HERE / "genre30_report.md").write_text("\n".join(lines), encoding="utf-8")
 
 
