@@ -15,14 +15,25 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
-      - run: pip install -q -r requirements.txt beautifulsoup4
+      - run: pip install -q -r requirements.txt beautifulsoup4 pyarrow scikit-learn
+      - name: S&P500の構成銘柄と決算データを取り直す
+        run: |
+          curl -sf -A "spark-tracker/1.0 (https://github.com/h76cfzz9dm-prog/spark-tracker; personal research) curl" \
+            "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_S%26P_500_companies&prop=text&format=json&formatversion=2" \
+            -o /tmp/sp500_page.json && python -c "import json;json.load(open('/tmp/sp500_page.json'))['parse']" && cp /tmp/sp500_page.json approaches/data/sp500_page.json || echo "構成銘柄の取得に失敗：前回の表を使う"
+          mkdir -p /tmp/hf
+          for f in Facts_UsGaap EntityCommonStockSharesOutstanding; do
+            curl -sfL -o /tmp/hf/$f.parquet "https://huggingface.co/datasets/DenyTranDFW/edgar_xbrl_companyfacts/resolve/main/$f.parquet" || true
+          done
+          if [ -s /tmp/hf/Facts_UsGaap.parquet ]; then python approaches/fetch_sec_hf_all.py /tmp/hf || echo "決算データの更新に失敗：前回の表を使う"; fi
+          rm -rf /tmp/hf
       - name: 採点
         run: python paper/accruals_paper.py score
       - name: 来週の10銘柄
@@ -38,6 +49,12 @@ jobs:
         run: |
           python paper/gold_paper.py
           python paper/mix_report.py
+      - name: 論理から作った組み合わせ A〜D
+        run: |
+          python paper/theory_paper.py - score
+          python paper/fetch_prices.py /tmp/appr
+          python paper/theory_paper.py /tmp/appr pick
+          python paper/theory_paper.py - report
       - name: 12か月で最も弱い株
         run: |
           python paper/loser_paper.py score
@@ -47,7 +64,7 @@ jobs:
         run: |
           git config user.name "spark-bot"
           git config user.email "spark-bot@users.noreply.github.com"
-          git add paper
+          git add paper approaches/data
           git diff --cached --quiet || git commit -m "文献4 利益の質：仮想運用の更新"
           git pull --rebase -q || true
           git push
