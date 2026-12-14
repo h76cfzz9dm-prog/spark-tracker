@@ -1,0 +1,39 @@
+name: accruals-paper
+
+on:
+  schedule:
+    - cron: "23 23 * * 6"   # 土曜23:23 UTC（日本時間 日曜8:23）：先週の採点→来週の10銘柄→レポート
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spark
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -qq fonts-noto-cjk > /dev/null
+      - run: pip install -q -r requirements.txt beautifulsoup4
+      - name: 採点
+        run: python paper/accruals_paper.py score
+      - name: 来週の10銘柄
+        run: python paper/accruals_paper.py pick
+      - name: レポート
+        run: python paper/accruals_paper.py report
+      - name: 保存
+        run: |
+          git config user.name "spark-bot"
+          git config user.email "spark-bot@users.noreply.github.com"
+          git add paper
+          git diff --cached --quiet || git commit -m "文献4 利益の質：仮想運用の更新"
+          git pull --rebase -q || true
+          git push
