@@ -115,6 +115,8 @@ CANDS = {
     "組4 低ベータ×ROA": (lambda s: (R("beta_60d", s, True) + R("roa", s, False)) / 2, False),
     "組5 決算発表前×利益の質": (lambda s: (-fa("accr", s)).where(fa("ann", s) > 0), False),
 }
+if MODE == "lib":
+    raise SystemExit
 g["CANDS"] = CANDS
 g["OUT"] = OUT
 g["MODE"] = MODE
