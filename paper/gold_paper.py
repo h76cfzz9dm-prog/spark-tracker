@@ -31,7 +31,7 @@ port -= 0.001 * (hold != hold.shift(1)).astype(float) * hold.notna()
 port, spy = port[px.index > START], r["SPY"][px.index > START]
 wk = port.index.to_period("W-FRI")
 res = pd.DataFrame({"port": (1 + port).groupby(wk).prod() - 1, "spy": (1 + spy).groupby(wk).prod() - 1})
-res = res[[p.end_time.normalize() <= px.index[-1] for p in res.index]]  # 終わった週だけ
+res = res.loc[[p.end_time.normalize() <= px.index[-1] for p in res.index]] if len(res) else res  # 終わった週だけ
 res["week_end"] = [str(p.end_time.date()) for p in res.index]
 res["excess"] = res.port - res.spy
 res.to_csv(HERE / "gold_results.csv", index=False)
