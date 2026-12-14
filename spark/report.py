@@ -18,6 +18,7 @@ AIは使わない。主な評価軸は「5日後のS&P500との差」。
 """
 import datetime as dt
 import math
+import os
 from pathlib import Path
 
 import matplotlib
@@ -29,7 +30,11 @@ import pandas as pd
 import scipy.stats as sps
 
 ROOT = Path(__file__).resolve().parent.parent
-RES = ROOT / "results"
+RES = Path(os.environ.get("REPORT_DIR", ROOT / "results"))
+SPARKS_PATH = Path(os.environ.get("SPARKS_PATH", ROOT / "data" / "sparks.csv"))
+PERIOD = os.environ.get("PERIOD", "D")  # D=日ごと、M=月ごと（長期の検証用）
+UNIT = "月" if PERIOD == "M" else "日"
+TITLE = os.environ.get("REPORT_TITLE", "火種の成績レポート")
 IMG = RES / "img"
 MAIN = "vsSPY_5日"
 STAKE = 10_000  # 1件あたりの仮の金額（円）
@@ -122,13 +127,13 @@ def p_chart(df):
     g["lcl"] = (p - 3 * np.sqrt(p * (1 - p) / g.n)).clip(lower=0)
     out = g[(g.p > g.ucl) | (g.p < g.lcl)]
     fig, ax = plt.subplots(figsize=(8, 3.6))
-    ax.plot(g.index, g.p, "o-", color="#4C78A8", label="その日の勝率")
+    ax.plot(g.index, g.p, "o-", color="#4C78A8", label=f"その{UNIT}の勝率")
     ax.step(g.index, g.ucl, where="mid", color="#E45756", ls="--", label="管理限界")
     ax.step(g.index, g.lcl, where="mid", color="#E45756", ls="--")
     ax.axhline(p, color="black", lw=1, label=f"全体の勝率 {p:.0%}")
     ax.scatter(out.index, out.p, s=120, facecolors="none", edgecolors="red", zorder=5)
     ax.set_ylim(-0.05, 1.05)
-    ax.set_title("p管理図（見つけた日ごとの、5日後にS&P500に勝った割合）")
+    ax.set_title(f"p管理図（見つけた{UNIT}ごとの、5日後にS&P500に勝った割合）")
     ax.legend(fontsize=8)
     fig.autofmt_xdate()
     return save(fig, "p_chart.png"), len(out)
@@ -146,7 +151,7 @@ def imr_chart(df):
         a1.axhline(y, color=c, ls="-" if c == "black" else "--", lw=1)
     a1.scatter(out.index, out, s=120, facecolors="none", edgecolors="red", zorder=5)
     a1.set_ylabel("平均の差（%）")
-    a1.set_title("I-MR管理図（上：日ごとの平均、下：前日との差）")
+    a1.set_title(f"I-MR管理図（上：{UNIT}ごとの平均、下：前{UNIT}との差）")
     a2.plot(mr.index, mr, "o-", color="#72B7B2")
     a2.axhline(mrbar, color="black", lw=1)
     a2.axhline(3.267 * mrbar, color="#E45756", ls="--", lw=1)
@@ -215,9 +220,9 @@ def bucket(g):
 
 def main():
     RES.mkdir(exist_ok=True)
-    sc_path, sp_path = RES / "scored.csv", ROOT / "data" / "sparks.csv"
+    sc_path, sp_path = RES / "scored.csv", SPARKS_PATH
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=9)
-    lines = [f"# 火種の成績レポート（{now:%Y-%m-%d %H:%M} JST 更新）", ""]
+    lines = [f"# {TITLE}（{now:%Y-%m-%d %H:%M} JST 更新）", ""]
     if not sc_path.exists() or not sp_path.exists():
         (RES / "report.md").write_text("\n".join(lines + ["まだデータがありません。"]) + "\n", encoding="utf-8")
         return
@@ -226,6 +231,8 @@ def main():
     df = sc.merge(sp[["detected_at_utc", "ticker", "mentions", "mentions_24h_ago"]],
                   on=["detected_at_utc", "ticker"], how="left")
     df["day"] = pd.to_datetime(df.detected_at_utc, utc=True).dt.tz_convert("Asia/Tokyo").dt.tz_localize(None).dt.normalize()
+    if PERIOD == "M":
+        df["day"] = df["day"].dt.to_period("M").dt.to_timestamp()
     done = df.dropna(subset=[MAIN])
     n_all, n_done = len(df), len(done)
 
@@ -253,6 +260,9 @@ def main():
     strata = ([(f"データ元：{k}", g) for k, g in done.groupby("source")]
               + [(f"増え方：{k}", g) for k, g in done.groupby("bucket")]
               + [(f"見つけた曜日：{wdn[k]}", g) for k, g in done.groupby("wd")])
+    yrs = pd.to_datetime(done.detected_at_utc, utc=True).dt.year
+    if yrs.nunique() > 1:
+        strata += [(f"年：{k}", g) for k, g in done.groupby(yrs)]
     st = [stats(g[MAIN]) for _, g in strata]
     adj = holm([x.get("p", float("nan")) if x["n"] else float("nan") for x in st])
     lines += ["## 層別（どこで差が出ているか）", "", *HEAD]
@@ -271,11 +281,11 @@ def main():
         img, k = p_chart(done)
         lines += ["### p管理図", img, ""]
         if k:
-            issues.append(f"p管理図で管理限界を外れた日が{k}日：その日の火種を個別に確認する。")
+            issues.append(f"p管理図で管理限界を外れた{UNIT}が{k}回：その時期の火種を個別に確認する。")
         img, k = imr_chart(done)
         lines += ["### I-MR管理図", img, ""]
         if k:
-            issues.append(f"I-MR管理図で管理限界を外れた日が{k}日：相場全体の急変か、ルールの効き方が変わった兆候。")
+            issues.append(f"I-MR管理図で管理限界を外れた{UNIT}が{k}回：相場全体の急変か、ルールの効き方が変わった兆候。")
     img, pr = pareto(done)
     if img:
         lines += ["### パレート図", img, ""]

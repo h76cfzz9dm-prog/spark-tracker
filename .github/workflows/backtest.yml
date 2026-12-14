@@ -1,0 +1,44 @@
+name: wiki-backtest
+
+on:
+  workflow_dispatch:   # 手動で1回だけ動かす過去10年の検証
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spark
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt beautifulsoup4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk
+      - name: ウィキペディアの閲覧数を集める
+        run: python backtest/fetch.py /tmp/wiki
+      - name: 火種と採点
+        run: python backtest/backtest.py /tmp/wiki backtest/results
+      - name: レポート
+        env:
+          REPORT_DIR: backtest/results
+          SPARKS_PATH: /tmp/wiki/sparks.csv
+          PERIOD: M
+          REPORT_TITLE: 過去10年の検証（ウィキペディア閲覧数の急増＝注目の火種）
+        run: python spark/report.py
+      - name: 結果を保存
+        run: |
+          cp /tmp/wiki/sparks.csv backtest/results/sparks.csv
+          cp /tmp/wiki/sp500.csv backtest/results/sp500.csv
+          git config user.name "spark-bot"
+          git config user.email "spark-bot@users.noreply.github.com"
+          git add backtest
+          git diff --cached --quiet || git commit -m "backtest: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q || true
+          git push
