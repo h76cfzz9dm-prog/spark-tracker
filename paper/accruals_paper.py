@@ -35,9 +35,10 @@ def constituents():
     h = requests.get(url, headers=UA, timeout=60).json()["parse"]["text"]
     out = []
     for tr in BeautifulSoup(h, "html.parser").find("table", {"id": "constituents"}).find_all("tr")[1:]:
-        td = tr.find_all("td")
-        if td:
-            out.append(td[0].get_text(strip=True).replace(".", "-"))
+        td = [c.get_text(strip=True) for c in tr.find_all("td")]
+        # 車関連は買わない（自動車メーカー・自動車部品・タイヤ）。過去検証との違いはこの除外だけ
+        if td and not any(k in td[3] for k in ("Automobile", "Automotive", "Tires", "Motorcycle")):
+            out.append(td[0].replace(".", "-"))
     return out
 
 
