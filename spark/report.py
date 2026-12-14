@@ -206,7 +206,7 @@ def main():
     sp = pd.read_csv(sp_path)
     df = sc.merge(sp[["detected_at_utc", "ticker", "mentions", "mentions_24h_ago"]],
                   on=["detected_at_utc", "ticker"], how="left")
-    df["day"] = pd.to_datetime(df.detected_at_utc).dt.tz_convert("Asia/Tokyo").dt.tz_localize(None).dt.normalize()
+    df["day"] = pd.to_datetime(df.detected_at_utc, utc=True).dt.tz_convert("Asia/Tokyo").dt.tz_localize(None).dt.normalize()
     done = df.dropna(subset=[MAIN])
     n_all, n_done = len(df), len(done)
 
@@ -226,7 +226,7 @@ def main():
     lines += ["## 層別（どこで差が出ているか）", "", *HEAD]
     done = done.assign(growth=done.mentions / done.mentions_24h_ago.clip(lower=1))
     done = done.assign(bucket=done.growth.apply(bucket),
-                       wd=pd.to_datetime(done.detected_at_utc).dt.tz_convert("Asia/Tokyo").dt.dayofweek)
+                       wd=pd.to_datetime(done.detected_at_utc, utc=True).dt.tz_convert("Asia/Tokyo").dt.dayofweek)
     for name, g in done.groupby("source"):
         lines.append(stats_row(f"データ元：{name}", stats(g[MAIN])))
     for name, g in done.groupby("bucket"):
