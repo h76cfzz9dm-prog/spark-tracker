@@ -38,6 +38,11 @@ jobs:
         run: |
           python paper/gold_paper.py
           python paper/mix_report.py
+      - name: 12か月で最も弱い株
+        run: |
+          python paper/loser_paper.py score
+          python paper/loser_paper.py pick
+          python paper/loser_paper.py report
       - name: 保存
         run: |
           git config user.name "spark-bot"

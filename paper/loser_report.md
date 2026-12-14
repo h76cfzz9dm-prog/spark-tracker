@@ -1,0 +1,6 @@
+# 12か月で最も弱い株：仮想運用レポート
+
+更新：2026-12-14 13:28 UTC
+
+
+今週の10銘柄：FICO, RDDT, CSGP, FIS, BSX, COIN, PODD, INTU, SKYD, AXON
