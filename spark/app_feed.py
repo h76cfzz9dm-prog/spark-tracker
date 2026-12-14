@@ -49,10 +49,19 @@ def main():
         ok = [x for x in rows if x["ret"] is not None]
         ret = sum(x["w"] * x["ret"] for x in ok) / max(sum(x["w"] for x in ok), 1e-9) if ok else None
         spy = since("SPY", rec)
-        methods.append(dict(name=name, recorded=rec, ret=ret, spy=spy, diff=None if ret is None or spy is None else ret - spy,
-                            picks=sorted(rows, key=lambda x: -x["w"])))
+        # 日ごとの「S&P500との差」の推移（グラフ用）。記録日の次の取引日の始値から
+        path = []
+        d = O.index[O.index > pd.Timestamp(rec[:10])]
+        if len(d):
+            ws = pd.Series({t: v / tot for t, v in w.items() if t in C.columns})
+            rel = C[ws.index].loc[d[0]:] / O.loc[d[0], ws.index] - 1
+            port = (rel * ws).sum(axis=1) / ws[rel.columns].sum()
+            sp = C["SPY"].loc[d[0]:] / O.at[d[0], "SPY"] - 1
+            path = [dict(date=str(i.date()), diff=round(float(port[i] - sp[i]), 5)) for i in port.index]
+        methods.append(dict(name=name, short=name.split(" ")[0], recorded=rec, ret=ret, spy=spy, diff=None if ret is None or spy is None else ret - spy,
+                            path=path, picks=sorted(rows, key=lambda x: -x["w"])))
     gold_asset = str(gold["asset"])
-    methods.append(dict(name="金と株の勢い", recorded=str(gold["decided_at"]), holding=gold_asset,
+    methods.append(dict(name="金と株の勢い", short="金と株の勢い", path=[], recorded=str(gold["decided_at"]), holding=gold_asset,
                         ret=since(gold_asset, str(gold["decided_at"])), spy=since("SPY", str(gold["decided_at"])), picks=[]))
 
     base = json.load(open(P / "genre30_base.json"))
