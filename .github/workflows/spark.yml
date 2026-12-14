@@ -27,6 +27,9 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 火種を記録
         run: python spark/collect.py
+      - name: 監視銘柄のSNSを記録
+        run: python spark/watch.py
+        continue-on-error: true
       - name: 採点
         run: python spark/evaluate.py
         continue-on-error: true
