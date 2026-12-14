@@ -26,6 +26,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+import scipy.stats as sps
 
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "results"
@@ -57,20 +58,38 @@ def stats(x):
         rng = np.random.default_rng(0)
         means = rng.choice(x.values, (2000, n), replace=True).mean(axis=1)
         lo, hi = np.percentile(means, [2.5, 97.5])
-    return dict(n=n, win=(x > 0).mean(), mean=x.mean(), median=x.median(), sd=sd, t=t, lo=lo, hi=hi)
+    p = float(sps.ttest_1samp(x, 0).pvalue) if n > 1 and sd > 0 else float("nan")
+    # この平均の差が本物なら、t値2（おおよそ5%水準）に届くのに必要な件数
+    need = math.ceil((2 * sd / abs(x.mean())) ** 2) if n > 1 and x.mean() != 0 and sd > 0 else None
+    return dict(n=n, win=(x > 0).mean(), mean=x.mean(), median=x.median(), sd=sd, t=t, lo=lo, hi=hi, p=p, need=need)
 
 
-def stats_row(label, s):
+def holm(ps):
+    """ホルム法：たくさん比べたときに、偶然の「当たり」を割り引いたp値"""
+    idx = [i for i, p in enumerate(ps) if not math.isnan(p)]
+    order = sorted(idx, key=lambda i: ps[i])
+    adj, run = [float("nan")] * len(ps), 0.0
+    for k, i in enumerate(order):
+        run = max(run, min(1.0, (len(order) - k) * ps[i]))
+        adj[i] = run
+    return adj
+
+
+def stats_row(label, s, adj=None):
     if s["n"] == 0:
-        return f"| {label} | 0 | — | — | — | — | — | — |"
+        return f"| {label} | 0 | — | — | — | — | — | — | — | — |"
     ci = "—" if math.isnan(s["lo"]) else f"{s['lo']:+.2%}〜{s['hi']:+.2%}"
     sd = "—" if math.isnan(s["sd"]) else f"{s['sd']:.2%}"
     t = "—" if math.isnan(s["t"]) else f"{s['t']:+.2f}"
-    return f"| {label} | {s['n']} | {s['win']:.0%} | {pct(s['mean'])} | {pct(s['median'])} | {sd} | {t} | {ci} |"
+    p = "—" if math.isnan(s["p"]) else f"{s['p']:.3f}"
+    a = "—" if adj is None or math.isnan(adj) else (f"{adj:.3f}" + (" ★" if adj < 0.05 else ""))
+    return (f"| {label} | {s['n']} | {s['win']:.0%} | {pct(s['mean'])} | {pct(s['median'])} | {sd} | {t} | {ci}"
+            f" | {p} | {a} |")
 
 
-HEAD = ["| 区分 | 件数 | S&P500に勝った割合 | 平均 | 中央値 | ばらつき(標準偏差) | t値 | 平均の95%信頼区間 |",
-        "|---|---|---|---|---|---|---|---|"]
+HEAD = ["| 区分 | 件数 | S&P500に勝った割合 | 平均 | 中央値 | ばらつき(標準偏差) | t値 | 平均の95%信頼区間"
+        " | p値 | 多重比較を補正したp値 |",
+        "|---|---|---|---|---|---|---|---|---|---|"]
 
 
 def save(fig, name):
@@ -215,26 +234,32 @@ def main():
                ("S&P500より良い可能性が高い（95%信頼区間が0より上）。" if s["lo"] > 0 else
                 ("S&P500より悪い可能性が高い（95%信頼区間が0より下）。" if s["hi"] < 0 else
                  "S&P500との差は偶然の範囲（95%信頼区間が0をまたぐ）。")))
-    lines += ["## 結論", "", f"- 記録した火種 {n_all}件、5日後まで確定 {n_done}件", f"- {verdict}", ""]
+    lines += ["## 結論", "", f"- 記録した火種 {n_all}件、5日後まで確定 {n_done}件", f"- {verdict}"]
+    if s.get("need"):
+        lines.append(f"- 今の平均の差（{pct(s['mean'])}）が本物だと言えるには、確定がおよそ{s['need']:,}件必要"
+                     f"（今{n_done}件）。")
+    lines.append("")
 
     lines += ["## 成績（基本統計）", "", *HEAD]
     lines.append(stats_row("5日後（主な指標）", s))
     lines.append(stats_row("1日後", stats(df["vsSPY_1日"])))
     lines += ["", "- 「S&P500との差」は、同じタイミングでS&P500を持った場合より何%良かったか（往復コスト0.2%込み）。",
-              "- t値は、平均が0から偶然ずれただけかを見る目安。件数が多い状態で2〜3を超えれば偶然ではなさそう。", ""]
+              "- t値・p値は、平均が0から偶然ずれただけかを見る目安。p値0.05未満なら「偶然では起きにくい」。", ""]
 
-    lines += ["## 層別（どこで差が出ているか）", "", *HEAD]
     done = done.assign(growth=done.mentions / done.mentions_24h_ago.clip(lower=1))
     done = done.assign(bucket=done.growth.apply(bucket),
                        wd=pd.to_datetime(done.detected_at_utc, utc=True).dt.tz_convert("Asia/Tokyo").dt.dayofweek)
-    for name, g in done.groupby("source"):
-        lines.append(stats_row(f"データ元：{name}", stats(g[MAIN])))
-    for name, g in done.groupby("bucket"):
-        lines.append(stats_row(f"増え方：{name}", stats(g[MAIN])))
     wdn = "月火水木金土日"
-    for k, g in done.groupby("wd"):
-        lines.append(stats_row(f"見つけた曜日：{wdn[k]}", stats(g[MAIN])))
-    lines.append("")
+    strata = ([(f"データ元：{k}", g) for k, g in done.groupby("source")]
+              + [(f"増え方：{k}", g) for k, g in done.groupby("bucket")]
+              + [(f"見つけた曜日：{wdn[k]}", g) for k, g in done.groupby("wd")])
+    st = [stats(g[MAIN]) for _, g in strata]
+    adj = holm([x.get("p", float("nan")) if x["n"] else float("nan") for x in st])
+    lines += ["## 層別（どこで差が出ているか）", "", *HEAD]
+    lines += [stats_row(lab, x, a) for (lab, _), x, a in zip(strata, st, adj)]
+    lines += ["", f"- 層別では{len(strata)}通りを比べている。たくさん比べると、偶然1つくらいは差があるように見える"
+                  "（多重検定の問題）。そのため、ホルム法で補正したp値が0.05未満（★）のものだけを「差がありそう」とみなす。", ""]
+    sig = [lab for (lab, _), a in zip(strata, adj) if not math.isnan(a) and a < 0.05]
 
     issues = []
     if n_done >= 2:
@@ -260,6 +285,8 @@ def main():
         lines += ["### 散布図", img, ""]
         if abs(r) >= 0.3:
             issues.append(f"話題の増え方と成績に相関あり（r={r:+.2f}）：火種の条件（3倍以上）を見直す候補。")
+    if sig:
+        issues.append("補正後も差がありそうな区分：" + "、".join(sig) + "。条件の見直し候補（ただし変えるならv2として新しく記録）。")
     lines += ["## 見つかった課題", ""] + ([f"- {i}" for i in issues] or ["- 今のところ特になし（またはデータ不足）。"])
     lines += ["", "---", "実際の売買はしていません。投資の勧めではありません。"]
     (RES / "report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
