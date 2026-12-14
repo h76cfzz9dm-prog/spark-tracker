@@ -18,11 +18,12 @@ CONCEPTS = {
     "dei": ["EntityCommonStockSharesOutstanding"],
 }
 h = json.load(open(ROOT / "approaches/data/sp500_page.json"))["parse"]["text"]
-tickers = [tr.find_all("td")[0].get_text(strip=True).replace(".", "-")
-           for tr in BeautifulSoup(h, "html.parser").find("table", {"id": "constituents"}).find_all("tr")[1:]
-           if tr.find_all("td")]
-cik = {v["ticker"].replace(".", "-"): v["cik_str"] for v in
-       requests.get("https://www.sec.gov/files/company_tickers.json", headers=UA, timeout=30).json().values()}
+cik = {}
+for tr in BeautifulSoup(h, "html.parser").find("table", {"id": "constituents"}).find_all("tr")[1:]:
+    td = [c.get_text(strip=True) for c in tr.find_all("td")]
+    if len(td) >= 7 and td[6].isdigit():
+        cik[td[0].replace(".", "-")] = int(td[6])
+tickers = list(cik)
 rows, miss = [], []
 for t in tickers:
     if t not in cik:
@@ -33,7 +34,10 @@ for t in tickers:
         time.sleep(2)
     time.sleep(0.15)
     if r.status_code != 200:
-        miss.append(t); continue
+        miss.append(t)
+        if len(miss) == 5 and not rows:
+            raise SystemExit(f"SECに接続できません: {r.status_code} {r.text[:200]}")
+        continue
     facts = r.json().get("facts", {})
     for tax, names in CONCEPTS.items():
         for n in names:
