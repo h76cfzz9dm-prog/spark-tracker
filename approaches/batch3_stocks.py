@@ -104,6 +104,8 @@ CANDS = {
     "組3 低ボラ×割安×質": avg(("vol_60d", True), ("ey", False), ("roa", False)),
     "組4 52週高値に近い×利益の質": avg(("near_52wh", False), ("accr", True)),
 }
+if MODE == "lib":
+    raise SystemExit
 # データが足りず、探索期間にほとんど銘柄を選べない候補は外して記録する（試した数には数える）
 chk = [g["SIG"][w] for w in g["WR"].index if pd.Timestamp("2016-01-01") <= w < pd.Timestamp("2022-01-01")][::13]
 drop = []

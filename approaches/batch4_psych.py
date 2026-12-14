@@ -72,6 +72,8 @@ CANDS = {
     "心10 業種は強いのに出遅れ": rr("laggard", False),
     "心11 S&P500に入って1年以内": rr("new_add", False),
 }
+if MODE == "lib":
+    raise SystemExit
 chk = [g["SIG"][w] for w in g["WR"].index if pd.Timestamp("2016-01-01") <= w < pd.Timestamp("2022-01-01")][::13]
 drop = []
 for n, (fn, asc) in list(CANDS.items()):
