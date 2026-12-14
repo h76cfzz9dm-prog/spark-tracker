@@ -26,6 +26,7 @@ from bs4 import BeautifulSoup
 HERE = Path(__file__).resolve().parent
 PICKS, RES = HERE / "accruals_picks.csv", HERE / "accruals_results.csv"
 TOPN, COST = 10, 0.002
+CAR_HEAVY = {"NXPI", "ON"}   # 売上の大半が車載の半導体会社。ほかに見つかったらここに足す
 UA = {"User-Agent": "spark-tracker/1.0 (https://github.com/h76cfzz9dm-prog/spark-tracker; personal research)"}
 
 
@@ -37,7 +38,8 @@ def constituents():
     for tr in BeautifulSoup(h, "html.parser").find("table", {"id": "constituents"}).find_all("tr")[1:]:
         td = [c.get_text(strip=True) for c in tr.find_all("td")]
         # 車関連は買わない（自動車メーカー・自動車部品・タイヤ）。過去検証との違いはこの除外だけ
-        if td and not any(k in td[3] for k in ("Automobile", "Automotive", "Tires", "Motorcycle")):
+        if td and not any(k in td[3] for k in ("Automobile", "Automotive", "Tires", "Motorcycle")) \
+                and td[0] not in CAR_HEAVY:
             out.append(td[0].replace(".", "-"))
     return out
 
