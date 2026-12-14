@@ -3,7 +3,7 @@ import json
 import sys
 import time
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import pandas as pd
 import requests
@@ -37,7 +37,7 @@ def sp500():
         a = td[1].find("a")
         href = a.get("href", "") if a else ""
         rows.append((td[0].get_text(strip=True), td[1].get_text(strip=True),
-                     href.split("/wiki/")[-1] if href.startswith("/wiki/") else None))
+                     unquote(href.split("/wiki/")[-1]) if href.startswith("/wiki/") else None))
     return pd.DataFrame(rows, columns=["symbol", "name", "wiki"])
 
 
@@ -57,7 +57,7 @@ def main():
     store = OUT / "views.json"
     data = json.loads(store.read_text()) if store.exists() else {}
     for i, r in df.iterrows():
-        if r.symbol in data or not r.wiki:
+        if r.symbol in data or not isinstance(r.wiki, str) or not r.wiki:
             continue
         v = views(r.wiki)
         if v:
