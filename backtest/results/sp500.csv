@@ -1,0 +1,504 @@
+symbol,name,wiki
+MMM,3M,3M
+AOS,A. O. Smith,A._O._Smith
+ABT,Abbott Laboratories,Abbott_Laboratories
+ABBV,AbbVie,AbbVie
+ACN,Accenture,Accenture
+ADBE,Adobe Inc.,Adobe_Inc.
+AMD,Advanced Micro Devices,AMD
+AFL,Aflac,Aflac
+A,Agilent Technologies,Agilent_Technologies
+APD,Air Products,Air_Products
+ABNB,Airbnb,Airbnb
+AKAM,Akamai Technologies,Akamai_Technologies
+ALB,Albemarle Corporation,Albemarle_Corporation
+ARE,Alexandria Real Estate Equities,Alexandria_Real_Estate_Equities
+ALGN,Align Technology,Align_Technology
+ALLE,Allegion,Allegion
+LNT,Alliant Energy,Alliant_Energy
+ALL,Allstate,Allstate
+GOOGL,Alphabet Inc.(Class A),Alphabet_Inc.
+GOOG,Alphabet Inc.(Class C),Alphabet_Inc.
+MO,Altria,Altria
+AMZN,Amazon,Amazon_(company)
+AMCR,Amcor,Amcor
+AEE,Ameren,Ameren
+AEP,American Electric Power,American_Electric_Power
+AXP,American Express,American_Express
+AIG,American International Group,American_International_Group
+AMT,American Tower,American_Tower
+AWK,American Water Works,American_Water_Works
+AMP,Ameriprise Financial,Ameriprise_Financial
+AME,Ametek,Ametek
+AMGN,Amgen,Amgen
+APH,Amphenol,Amphenol
+ADI,Analog Devices,Analog_Devices
+AON,Aon plc,Aon_(company)
+APA,APA Corporation,APA_Corporation
+APO,Apollo Global Management,Apollo_Global_Management
+AAPL,Apple Inc.,Apple_Inc.
+AMAT,Applied Materials,Applied_Materials
+APP,AppLovin,AppLovin
+APTV,Aptiv,Aptiv
+ACGL,Arch Capital Group,Arch_Capital_Group
+ADM,Archer Daniels Midland,Archer_Daniels_Midland
+ARES,Ares Management,Ares_Management
+ANET,Arista Networks,Arista_Networks
+AJG,Arthur J. Gallagher & Co.,Arthur_J._Gallagher_&_Co.
+AIZ,Assurant,Assurant
+T,AT&T,AT&T
+ATO,Atmos Energy,Atmos_Energy
+ADSK,Autodesk,Autodesk
+ADP,Automatic Data Processing,ADP_(company)
+AZO,AutoZone,AutoZone
+AVY,Avery Dennison,Avery_Dennison
+AXON,Axon Enterprise,Axon_Enterprise
+BKR,Baker Hughes,Baker_Hughes
+BALL,Ball Corporation,Ball_Corporation
+BAC,Bank of America,Bank_of_America
+BAX,Baxter International,Baxter_International
+BDX,Becton Dickinson,BD_(company)
+BRK.B,Berkshire Hathaway,Berkshire_Hathaway
+BBY,Best Buy,Best_Buy
+BIIB,Biogen,Biogen
+BLK,BlackRock,BlackRock
+BX,Blackstone Inc.,Blackstone_Inc.
+XYZ,"Block, Inc.","Block,_Inc."
+BE,Bloom Energy,Bloom_Energy
+BNY,BNY Mellon,BNY
+BA,Boeing,Boeing
+BKNG,Booking Holdings,Booking_Holdings
+BSX,Boston Scientific,Boston_Scientific
+BMY,Bristol Myers Squibb,Bristol_Myers_Squibb
+AVGO,Broadcom,Broadcom
+BR,Broadridge Financial Solutions,Broadridge_Financial_Solutions
+BRO,Brown & Brown,Brown_&_Brown
+BF.B,Brown–Forman,Brown–Forman
+BG,Bunge Global,Bunge_Global
+BXP,"BXP, Inc.","BXP,_Inc."
+CHRW,C.H. Robinson,C.H._Robinson
+CDNS,Cadence Design Systems,Cadence_Design_Systems
+CPT,Camden Property Trust,Camden_Property_Trust
+COF,Capital One,Capital_One
+CAH,Cardinal Health,Cardinal_Health
+CCL,Carnival Corporation,Carnival_Corporation
+CARR,Carrier Global,Carrier_Global
+CVNA,Carvana,Carvana
+CASY,Casey's,Casey's
+CAT,Caterpillar Inc.,Caterpillar_Inc.
+CBOE,Cboe Global Markets,Cboe_Global_Markets
+CBRE,CBRE Group,CBRE_Group
+CDW,CDW Corporation,CDW
+COR,Cencora,Cencora
+CNC,Centene Corporation,Centene_Corporation
+CNP,CenterPoint Energy,CenterPoint_Energy
+CF,CF Industries,CF_Industries
+CRL,Charles River Laboratories,Charles_River_Laboratories
+SCHW,Charles Schwab Corporation,Charles_Schwab_Corporation
+CHTR,Charter Communications,Charter_Communications
+CVX,Chevron Corporation,Chevron_Corporation
+CMG,Chipotle Mexican Grill,Chipotle_Mexican_Grill
+CB,Chubb Limited,Chubb_Limited
+CHD,Church & Dwight,Church_&_Dwight
+CIEN,Ciena,Ciena
+CI,Cigna,Cigna
+CINF,Cincinnati Financial,Cincinnati_Financial
+CTAS,Cintas,Cintas
+CSCO,Cisco,Cisco
+C,Citigroup,Citigroup
+CFG,Citizens Financial Group,Citizens_Financial_Group
+CLX,Clorox,Clorox
+CME,CME Group,CME_Group
+CMS,CMS Energy,CMS_Energy
+KO,Coca-Cola Company (The),The_Coca-Cola_Company
+CTSH,Cognizant,Cognizant
+COHR,Coherent Corp.,Coherent_Corp.
+COIN,Coinbase,Coinbase
+CL,Colgate-Palmolive,Colgate-Palmolive
+CMCSA,Comcast,Comcast
+FIX,Comfort Systems USA,Comfort_Systems_USA
+COP,ConocoPhillips,ConocoPhillips
+ED,Consolidated Edison,Consolidated_Edison
+STZ,Constellation Brands,Constellation_Brands
+CEG,Constellation Energy,Constellation_Energy
+COO,Cooper Companies (The),The_Cooper_Companies
+CPRT,Copart,Copart
+GLW,Corning Inc.,Corning_Inc.
+CPAY,Corpay,Corpay
+CSGP,CoStar Group,CoStar_Group
+COST,Costco,Costco
+CRH,CRH plc,CRH_plc
+CRWD,CrowdStrike,CrowdStrike
+CCI,Crown Castle,Crown_Castle
+CSX,CSX Corporation,CSX_Corporation
+CMI,Cummins,Cummins
+CVS,CVS Health,CVS_Health
+DHR,Danaher Corporation,Danaher_Corporation
+DRI,Darden Restaurants,Darden_Restaurants
+DDOG,Datadog,Datadog
+DVA,DaVita,DaVita
+DECK,Deckers Brands,Deckers_Brands
+DE,Deere & Company,John_Deere
+DELL,Dell Technologies,Dell_Technologies
+DAL,Delta Air Lines,Delta_Air_Lines
+DVN,Devon Energy,Devon_Energy
+DXCM,Dexcom,Dexcom
+FANG,Diamondback Energy,Diamondback_Energy
+DLR,Digital Realty,Digital_Realty
+DG,Dollar General,Dollar_General
+DLTR,Dollar Tree,Dollar_Tree
+D,Dominion Energy,Dominion_Energy
+DPZ,Domino's,Domino's
+DASH,DoorDash,DoorDash
+DOV,Dover Corporation,Dover_Corporation
+DOW,Dow Inc.,Dow_Chemical_Company
+DHI,D. R. Horton,D._R._Horton
+DTE,DTE Energy,DTE_Energy
+DUK,Duke Energy,Duke_Energy
+DD,DuPont,DuPont
+ETN,Eaton Corporation,Eaton_Corporation
+EBAY,eBay Inc.,EBay
+ECHO,EchoStar,EchoStar
+ECL,Ecolab,Ecolab
+EIX,Edison International,Edison_International
+EW,Edwards Lifesciences,Edwards_Lifesciences
+ELV,Elevance Health,Elevance_Health
+EME,Emcor,Emcor
+EMR,Emerson Electric,Emerson_Electric
+ETR,Entergy,Entergy
+EOG,EOG Resources,EOG_Resources
+EQT,EQT Corporation,EQT_Corporation
+EFX,Equifax,Equifax
+EQIX,Equinix,Equinix
+ERIE,Erie Indemnity,Erie_Insurance_Group
+ESS,Essex Property Trust,Essex_Property_Trust
+EL,Estée Lauder Companies (The),The_Estée_Lauder_Companies
+EG,Everest Group,Everest_Group
+EVRG,Evergy,Evergy
+P,Everpure,Everpure
+ES,Eversource Energy,Eversource_Energy
+EXC,Exelon,Exelon
+EXE,Expand Energy,Expand_Energy
+EXPE,Expedia Group,Expedia_Group
+EXPD,Expeditors International,Expeditors_International
+EXR,Extra Space Storage,Extra_Space_Storage
+XOM,ExxonMobil,ExxonMobil
+FFIV,"F5, Inc.","F5,_Inc."
+FDS,FactSet,FactSet
+FICO,Fair Isaac,FICO
+FAST,Fastenal,Fastenal
+FRT,Federal Realty Investment Trust,Federal_Realty_Investment_Trust
+FDX,FedEx,FedEx
+FDXF,FedEx Freight,FedEx_Freight
+FERG,Ferguson Enterprises,Ferguson_Enterprises
+FIS,Fidelity National Information Services,FIS_(company)
+FITB,Fifth Third Bancorp,Fifth_Third_Bancorp
+FSLR,First Solar,First_Solar
+FE,FirstEnergy,FirstEnergy
+FISV,Fiserv,Fiserv
+FLEX,Flex Ltd.,Flex_Ltd.
+F,Ford Motor Company,Ford_Motor_Company
+FTNT,Fortinet,Fortinet
+FTV,Fortive,Fortive
+FOXA,Fox Corporation(Class A),Fox_Corporation
+FOX,Fox Corporation(Class B),Fox_Corporation
+BEN,Franklin Resources,Franklin_Templeton_Investments
+FCX,Freeport-McMoRan,Freeport-McMoRan
+GRMN,Garmin,Garmin
+IT,Gartner,Gartner
+GE,GE Aerospace,GE_Aerospace
+GEHC,GE HealthCare,GE_HealthCare
+GEV,GE Vernova,GE_Vernova
+GEN,Gen Digital,Gen_Digital
+GNRC,Generac,Generac
+GD,General Dynamics,General_Dynamics
+GIS,General Mills,General_Mills
+GM,General Motors,General_Motors
+GPC,Genuine Parts Company,Genuine_Parts_Company
+GILD,Gilead Sciences,Gilead_Sciences
+GPN,Global Payments,Global_Payments
+GL,Globe Life,Globe_Life
+GDDY,GoDaddy,GoDaddy
+GS,Goldman Sachs,Goldman_Sachs
+HAL,Halliburton,Halliburton
+HIG,Hartford (The),The_Hartford
+HAS,Hasbro,Hasbro
+HCA,HCA Healthcare,HCA_Healthcare
+DOC,Healthpeak Properties,Healthpeak_Properties
+HSIC,Henry Schein,Henry_Schein
+HSY,Hershey Company (The),The_Hershey_Company
+HPE,Hewlett Packard Enterprise,Hewlett_Packard_Enterprise
+HLT,Hilton Worldwide,Hilton_Worldwide
+HD,Home Depot (The),Home_Depot
+HONA,Honeywell Aerospace,Honeywell_Aerospace
+HON,Honeywell Technologies,Honeywell
+HRL,Hormel Foods,Hormel_Foods
+HST,Host Hotels & Resorts,Host_Hotels_&_Resorts
+HWM,Howmet Aerospace,Howmet_Aerospace
+HPQ,HP Inc.,HP_Inc.
+HUBB,Hubbell Incorporated,Hubbell_Incorporated
+HUM,Humana,Humana
+HBAN,Huntington Bancshares,Huntington_Bancshares
+HII,Huntington Ingalls Industries,Huntington_Ingalls_Industries
+IBM,IBM,IBM
+IEX,IDEX Corporation,IDEX_Corporation
+IDXX,Idexx Laboratories,Idexx_Laboratories
+ITW,Illinois Tool Works,Illinois_Tool_Works
+ILMN,"Illumina, Inc.","Illumina,_Inc."
+INCY,Incyte,Incyte
+IR,Ingersoll Rand,Ingersoll_Rand
+PODD,Insulet Corporation,
+INTC,Intel,Intel
+IBKR,Interactive Brokers,Interactive_Brokers
+ICE,Intercontinental Exchange,Intercontinental_Exchange
+IFF,International Flavors & Fragrances,International_Flavors_&_Fragrances
+IP,International Paper,International_Paper
+INTU,Intuit,Intuit
+ISRG,Intuitive Surgical,Intuitive_Surgical
+IVZ,Invesco,Invesco
+INVH,Invitation Homes,Invitation_Homes
+IQV,IQVIA,IQVIA
+IRM,Iron Mountain,Iron_Mountain_(company)
+JBHT,J.B. Hunt,J.B._Hunt
+JBL,Jabil,Jabil
+JKHY,Jack Henry & Associates,Jack_Henry_&_Associates
+J,Jacobs Solutions,Jacobs_Solutions
+JNJ,Johnson & Johnson,Johnson_&_Johnson
+JCI,Johnson Controls,Johnson_Controls
+JPM,JPMorgan Chase,JPMorgan_Chase
+KDP,Keurig Dr Pepper,Keurig_Dr_Pepper
+KEY,KeyCorp,KeyCorp
+KEYS,Keysight Technologies,Keysight_Technologies
+KMB,Kimberly-Clark,Kimberly-Clark
+KIM,Kimco Realty,Kimco_Realty
+KMI,Kinder Morgan,Kinder_Morgan
+KKR,KKR & Co.,Kohlberg_Kravis_Roberts
+KLAC,KLA Corporation,KLA_Corporation
+KHC,Kraft Heinz,Kraft_Heinz
+KR,Kroger,Kroger
+LHX,L3Harris,L3Harris
+LH,Labcorp,Labcorp
+LRCX,Lam Research,Lam_Research
+LVS,Las Vegas Sands,Las_Vegas_Sands
+LDOS,Leidos,Leidos
+LEN,Lennar,Lennar
+LII,Lennox International,Lennox_International
+LLY,Lilly (Eli),Eli_Lilly_and_Company
+LIN,Linde plc,Linde_plc
+LYV,Live Nation Entertainment,Live_Nation_Entertainment
+LMT,Lockheed Martin,Lockheed_Martin
+L,Loews Corporation,Loews_Corporation
+LOW,Lowe's,Lowe's
+LULU,Lululemon Athletica,Lululemon
+LITE,Lumentum,Lumentum
+LYB,LyondellBasell,LyondellBasell
+MTB,M&T Bank,M&T_Bank
+MPC,Marathon Petroleum,Marathon_Petroleum
+MAR,Marriott International,Marriott_International
+MRSH,Marsh McLennan,Marsh_McLennan
+MLM,Martin Marietta Materials,Martin_Marietta_Materials
+MRVL,Marvell Technology,Marvell_Technology
+MAS,Masco,Masco
+MA,Mastercard,Mastercard
+MKC,McCormick & Company,McCormick_&_Company
+MCD,McDonald's,McDonald's
+MCK,McKesson,McKesson
+MDT,Medtronic,Medtronic
+MRK,Merck & Co.,Merck_&_Co.
+META,Meta Platforms,Meta_Platforms
+MET,MetLife,MetLife
+MTD,Mettler Toledo,Mettler_Toledo
+MGM,MGM Resorts,MGM_Resorts
+MCHP,Microchip Technology,Microchip_Technology
+MU,Micron Technology,Micron_Technology
+MSFT,Microsoft,Microsoft
+MAA,Mid-America Apartment Communities,Mid-America_Apartment_Communities
+MRNA,Moderna,Moderna
+MDLZ,Mondelez International,Mondelez_International
+MPWR,Monolithic Power Systems,Monolithic_Power_Systems
+MNST,Monster Beverage,Monster_Beverage
+MCO,Moody's Corporation,Moody's_Corporation
+MS,Morgan Stanley,Morgan_Stanley
+MOS,Mosaic Company (The),The_Mosaic_Company
+MSI,Motorola Solutions,Motorola_Solutions
+MSCI,MSCI,MSCI
+NDAQ,"Nasdaq, Inc.","Nasdaq,_Inc."
+NTAP,NetApp,NetApp
+NFLX,Netflix,"Netflix,_Inc."
+NEM,Newmont,Newmont
+NWSA,News Corp(Class A),News_Corp
+NWS,News Corp(Class B),News_Corp
+NEE,NextEra Energy,NextEra_Energy
+NKE,"Nike, Inc.","Nike,_Inc."
+NI,NiSource,NiSource
+NDSN,Nordson Corporation,Nordson_Corporation
+NSC,Norfolk Southern,Norfolk_Southern_Railway
+NTRS,Northern Trust,Northern_Trust
+NOC,Northrop Grumman,Northrop_Grumman
+NCLH,Norwegian Cruise Line Holdings,Norwegian_Cruise_Line_Holdings
+NRG,NRG Energy,NRG_Energy
+NUE,Nucor,Nucor
+NVDA,Nvidia,Nvidia
+NVR,"NVR, Inc.","NVR,_Inc."
+NXPI,NXP Semiconductors,NXP_Semiconductors
+ORLY,O'Reilly Automotive,O'Reilly_Auto_Parts
+OXY,Occidental Petroleum,Occidental_Petroleum
+OKTA,"Okta, Inc.","Okta,_Inc."
+ODFL,Old Dominion,Old_Dominion_Freight_Line
+OMC,Omnicom Group,Omnicom_Group
+ON,ON Semiconductor,Onsemi
+OKE,Oneok,Oneok
+ORCL,Oracle Corporation,Oracle_Corporation
+OTIS,Otis Worldwide,Otis_Worldwide
+PCAR,Paccar,Paccar
+PKG,Packaging Corporation of America,Packaging_Corporation_of_America
+PLTR,Palantir Technologies,Palantir_Technologies
+PANW,Palo Alto Networks,Palo_Alto_Networks
+PH,Parker Hannifin,Parker_Hannifin
+PAYX,Paychex,Paychex
+PYPL,PayPal,PayPal
+PNR,Pentair,Pentair
+PEP,PepsiCo,PepsiCo
+PFE,Pfizer,Pfizer
+PCG,PG&E Corporation,PG&E
+PM,Philip Morris International,Philip_Morris_International
+PSX,Phillips 66,Phillips_66
+PNW,Pinnacle West Capital,Pinnacle_West_Capital
+PNC,PNC Financial Services,PNC_Financial_Services
+PPG,PPG Industries,PPG_Industries
+PPL,PPL Corporation,PPL_Corporation
+PFG,Principal Financial Group,Principal_Financial_Group
+PG,Procter & Gamble,Procter_&_Gamble
+PGR,Progressive Corporation,Progressive_Corporation
+PLD,Prologis,Prologis
+PRU,Prudential Financial,Prudential_Financial
+PTC,PTC Inc.,PTC_Inc.
+PEG,Public Service Enterprise Group,Public_Service_Enterprise_Group
+PSA,Public Storage,Public_Storage
+PHM,PulteGroup,PulteGroup
+Q,Qnity Electronics,Qnity_Electronics
+QCOM,Qualcomm,Qualcomm
+PWR,Quanta Services,Quanta_Services
+DGX,Quest Diagnostics,Quest_Diagnostics
+RL,Ralph Lauren Corporation,Ralph_Lauren_Corporation
+RJF,Raymond James Financial,Raymond_James_Financial
+RDDT,Reddit,Reddit
+O,Realty Income,Realty_Income
+REG,Regency Centers,Regency_Centers
+REGN,Regeneron Pharmaceuticals,Regeneron_Pharmaceuticals
+RF,Regions Financial Corporation,Regions_Financial_Corporation
+RSG,Republic Services,Republic_Services
+RMD,ResMed,ResMed
+RVTY,Revvity,Revvity
+HOOD,Robinhood Markets,Robinhood_(company)
+RKT,Rocket Companies,Rocket_Companies
+ROK,Rockwell Automation,Rockwell_Automation
+ROL,"Rollins, Inc.","Rollins,_Inc."
+ROP,Roper Technologies,Roper_Technologies
+ROST,Ross Stores,Ross_Stores
+RCL,Royal Caribbean Group,Royal_Caribbean_Group
+RTX,RTX Corporation,RTX_Corporation
+SPGI,S&P Global,S&P_Global
+CRM,Salesforce,Salesforce
+SNDK,Sandisk,Sandisk
+SBAC,SBA Communications,SBA_Communications
+SLB,Schlumberger,Schlumberger
+STX,Seagate Technology,Seagate_Technology
+SRE,Sempra,Sempra
+NOW,ServiceNow,ServiceNow
+SN,SharkNinja,SharkNinja
+SHW,Sherwin-Williams,Sherwin-Williams
+SPG,Simon Property Group,Simon_Property_Group
+SKYD,Skydance,Skydance
+SWKS,Skyworks Solutions,Skyworks_Solutions
+SJM,J.M. Smucker Company (The),The_J.M._Smucker_Company
+SW,Smurfit Westrock,Smurfit_Westrock
+SNA,Snap-on,Snap-on
+SOLV,Solventum,Solventum
+SO,Southern Company,Southern_Company
+LUV,Southwest Airlines,Southwest_Airlines
+SWK,Stanley Black & Decker,Stanley_Black_&_Decker
+SBUX,Starbucks,Starbucks
+STT,State Street Corporation,State_Street_Corporation
+STLD,Steel Dynamics,Steel_Dynamics
+STE,Steris,Steris
+SYK,Stryker Corporation,Stryker_Corporation
+SMCI,Supermicro,Supermicro
+SYF,Synchrony Financial,Synchrony_Financial
+SNPS,Synopsys,Synopsys
+SYY,Sysco,Sysco
+TMUS,T-Mobile US,T-Mobile_US
+TROW,T. Rowe Price,T._Rowe_Price
+TTWO,Take-Two Interactive,Take-Two_Interactive
+TPR,"Tapestry, Inc.","Tapestry,_Inc."
+TRGP,Targa Resources,Targa_Resources
+TGT,Target Corporation,Target_Corporation
+TEL,TE Connectivity,TE_Connectivity
+TDY,Teledyne Technologies,Teledyne_Technologies
+TER,Teradyne,Teradyne
+TSLA,"Tesla, Inc.","Tesla,_Inc."
+TXN,Texas Instruments,Texas_Instruments
+TPL,Texas Pacific Land Corporation,Texas_Pacific_Land_Corporation
+TXT,Textron,Textron
+TMO,Thermo Fisher Scientific,Thermo_Fisher_Scientific
+TJX,TJX Companies,TJX_Companies
+TKO,TKO Group Holdings,TKO_Group_Holdings
+TSCO,Tractor Supply,Tractor_Supply
+TT,Trane Technologies,Trane_Technologies
+TDG,TransDigm Group,TransDigm_Group
+TRV,Travelers Companies (The),The_Travelers_Companies
+TRMB,Trimble Inc.,Trimble_Inc.
+TFC,Truist Financial,Truist_Financial
+TWLO,Twilio,Twilio
+TYL,Tyler Technologies,Tyler_Technologies
+TSN,Tyson Foods,Tyson_Foods
+USB,U.S. Bancorp,U.S._Bancorp
+UBER,Uber,Uber
+UDR,"UDR, Inc.","UDR,_Inc."
+ULTA,Ulta Beauty,Ulta_Beauty
+UNP,Union Pacific Corporation,Union_Pacific_Corporation
+UAL,United Airlines Holdings,United_Airlines_Holdings
+UPS,United Parcel Service,United_Parcel_Service
+URI,United Rentals,United_Rentals
+UNH,UnitedHealth Group,UnitedHealth_Group
+UHS,Universal Health Services,Universal_Health_Services
+VLO,Valero Energy,Valero_Energy
+VEEV,Veeva Systems,Veeva_Systems
+VTR,Ventas,Ventas_(company)
+VLTO,Veralto,Veralto
+VRSN,Verisign,Verisign
+VRSK,Verisk Analytics,Verisk_Analytics
+VZ,Verizon,Verizon
+VRTX,Vertex Pharmaceuticals,Vertex_Pharmaceuticals
+VRT,Vertiv,Vertiv
+VTRS,Viatris,Viatris
+VICI,Vici Properties,Vici_Properties
+V,Visa Inc.,Visa_Inc.
+VST,Vistra Corp.,Vistra_Corp
+VMRK,Vivmark Residential,Vivmark_Residential
+VMC,Vulcan Materials Company,Vulcan_Materials_Company
+VYLR,Vylor,Vylor
+WRB,W. R. Berkley Corporation,W._R._Berkley_Corporation
+GWW,W. W. Grainger,W._W._Grainger
+WAB,Wabtec,Wabtec
+WMT,Walmart,Walmart
+DIS,Walt Disney Company (The),The_Walt_Disney_Company
+WM,Waste Management,"Waste_Management,_Inc."
+WAT,Waters Corporation,Waters_Corporation
+WEC,WEC Energy Group,WEC_Energy_Group
+WFC,Wells Fargo,Wells_Fargo
+WELL,Welltower,Welltower
+WST,West Pharmaceutical Services,West_Pharmaceutical_Services
+WDC,Western Digital,Western_Digital
+WY,Weyerhaeuser,Weyerhaeuser
+WSM,"Williams-Sonoma, Inc.","Williams-Sonoma,_Inc."
+WMB,Williams Companies,Williams_Companies
+WTW,Willis Towers Watson,Willis_Towers_Watson
+WDAY,"Workday, Inc.","Workday,_Inc."
+WYNN,Wynn Resorts,Wynn_Resorts
+XEL,Xcel Energy,Xcel_Energy
+XYL,Xylem Inc.,Xylem_Inc.
+YUM,Yum! Brands,Yum!_Brands
+ZBRA,Zebra Technologies,Zebra_Technologies
+ZBH,Zimmer Biomet,Zimmer_Biomet
+ZTS,Zoetis,Zoetis
