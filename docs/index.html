@@ -1,2 +1,88 @@
-<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AIトレード実験</title>
-<p>アプリの画面はここに入ります（仕様書をもとに作成予定）。データ：<a href="data/app.json">data/app.json</a></p>
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>SPARK · AIトレード実験</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#06080c" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="spark192.png" />
+    <link rel="icon" href="spark192.png" />
+    <link rel="stylesheet" href="spark.css" />
+    <script defer src="spark.js"></script>
+  </head>
+  <body class="phone">
+    <div class="scr">
+      <header class="hdr">
+        <div class="logo">SP<b>A</b>RK</div>
+        <button id="refresh" class="live" aria-label="再読み込み">
+          更新中…
+        </button>
+      </header>
+      <div id="notice" role="status"></div>
+      <main>読み込み中…</main>
+    </div>
+    <nav class="tab">
+      <button data-page="0" class="t">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path
+            d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"
+          /></svg
+        >ホーム
+      </button>
+      <button data-page="1" class="t">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M4 6h16M4 12h10M4 18h6" /></svg
+        >ルール
+      </button>
+      <button data-page="2" class="t">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="8" />
+          <circle cx="12" cy="12" r="3" /></svg
+        >+30%狙い
+      </button>
+      <button data-page="3" class="t">
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg
+        >SNS・動き
+      </button>
+    </nav>
+  </body>
+</html>

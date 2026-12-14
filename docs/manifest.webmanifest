@@ -1,0 +1,21 @@
+{
+  "name": "SPARK AIトレード実験",
+  "short_name": "SPARK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06080c",
+  "theme_color": "#06080c",
+  "icons": [
+    {
+      "src": "spark192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "spark512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
