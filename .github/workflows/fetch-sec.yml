@@ -1,0 +1,32 @@
+name: fetch-sec-facts
+
+on:
+  workflow_dispatch:   # SEC EDGARから決算データを取ってくる
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spark
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pandas beautifulsoup4
+      - name: 取得
+        run: python approaches/fetch_sec.py
+      - name: 保存
+        run: |
+          git config user.name "spark-bot"
+          git config user.email "spark-bot@users.noreply.github.com"
+          git add approaches/data
+          git diff --cached --quiet || git commit -m "SEC EDGARの決算データを取得"
+          git pull --rebase -q || true
+          git push
