@@ -1,0 +1,32 @@
+name: fetch-sp500-history
+
+on:
+  workflow_dispatch:   # S&P500の構成銘柄の変更履歴（ウィキペディア）を取ってくる
+
+permissions:
+  contents: write
+
+concurrency:
+  group: spark
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 取得
+        run: |
+          mkdir -p approaches/data
+          curl -sf -A "spark-tracker/1.0 (https://github.com/h76cfzz9dm-prog/spark-tracker; personal research) curl" \
+            "https://en.wikipedia.org/w/api.php?action=parse&page=List_of_S%26P_500_companies&prop=text&format=json&formatversion=2" \
+            -o approaches/data/sp500_page.json
+      - name: 保存
+        run: |
+          git config user.name "spark-bot"
+          git config user.email "spark-bot@users.noreply.github.com"
+          git add approaches/data
+          git diff --cached --quiet || git commit -m "S&P500の変更履歴を取得"
+          git pull --rebase -q || true
+          git push
