@@ -55,6 +55,8 @@ jobs:
           python paper/fetch_prices.py /tmp/appr
           python paper/theory_paper.py /tmp/appr pick
           python paper/theory_paper.py - report
+          python paper/genre30.py rule /tmp/appr
+          python paper/genre30.py report
       - name: 12か月で最も弱い株
         run: |
           python paper/loser_paper.py score
