@@ -132,4 +132,12 @@ g["CANDS"] = {
 g["FEATS"] = list(F.keys())                      # 新3 機械学習：株価12＋決算8の特徴
 cov = pd.DataFrame({k: F[k].notna().sum(axis=1) for k in FUND}).iloc[::250]
 print("各特徴の銘柄数（約1年ごと）\n", cov.to_string())
+if sys.argv[2] == "confirm_extra":
+    # 繰り上げ確認：探索で基準を満たした3位を、新1が確認で不合格だった後に追加で確認する（試した数に数える）
+    import json
+    g["OUT"] = OUT / "extra"
+    g["OUT"].mkdir(exist_ok=True)
+    json.dump({"selected": ["文献3 稼ぐ力（粗利÷総資産）"], "rule": "探索で基準を満たした3位を繰り上げ。新1・文献4に続く3つ目の確認"},
+              open(g["OUT"] / "selection.json", "w"), ensure_ascii=False, indent=1)
+    g["MODE"] = "confirm"
 exec("names = list(CANDS)" + tail, g)
