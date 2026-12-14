@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>SPARK 見た目のイメージ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06080c; --card:#0d1118; --card2:#121823; --line:rgba(255,255,255,.07);
+  --text:#eef2f8; --sub:#8a94a6; --dim:#556070;
+  --up:#2cf5a0; --down:#ff4d6d; --accent:#5ad8ff; --gold:#ffc94d; --violet:#a78bfa;
+  --mono:'JetBrains Mono','DejaVu Sans Mono',monospace; --sans:'Noto Sans JP','Noto Sans CJK JP',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#020305;font-family:var(--sans);color:var(--text);padding:40px 40px 50px;width:1390px}
+.top{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.top h1{font-size:26px;font-weight:900;letter-spacing:.02em}
+.top p{color:var(--sub);font-size:14px}
+.row{display:flex;gap:40px}
+.cap{color:var(--sub);font-size:13px;margin:14px 0 0 6px;font-weight:500}
+.phone{width:390px;height:844px;border-radius:52px;background:var(--bg);position:relative;overflow:hidden;
+  border:1px solid #1c2230;box-shadow:0 0 0 10px #0b0d12,0 0 0 11px #222a38,0 40px 80px rgba(0,0,0,.6)}
+.phone::before{content:"";position:absolute;inset:0;
+  background:radial-gradient(420px 300px at 80% -40px,rgba(90,216,255,.20),transparent 70%),
+             radial-gradient(360px 260px at -40px 120px,rgba(167,139,250,.14),transparent 70%);
+  pointer-events:none}
+.phone::after{content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:24px 24px;mask-image:linear-gradient(#000,transparent 45%)}
+.scr{position:relative;z-index:1;padding:54px 20px 0;height:100%}
+.status{display:flex;justify-content:space-between;font:600 14px var(--mono);color:#cfd6e2;margin:-38px 8px 18px}
+.hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.logo{font:800 20px var(--mono);letter-spacing:.18em}
+.logo b{color:var(--accent)}
+.live{display:flex;align-items:center;gap:7px;font:600 11px var(--mono);color:var(--up);
+  background:rgba(44,245,160,.08);border:1px solid rgba(44,245,160,.25);padding:5px 10px;border-radius:99px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--up);box-shadow:0 0 10px var(--up),0 0 2px var(--up)}
+.hero{background:linear-gradient(160deg,rgba(90,216,255,.10),rgba(13,17,24,.9) 45%);border:1px solid var(--line);border-radius:24px;padding:18px 18px 14px;margin-bottom:14px}
+.lbl{font-size:11px;color:var(--sub);letter-spacing:.08em;font-weight:500}
+.big{font:800 36px var(--mono);letter-spacing:-.02em;margin:4px 0 2px}
+.pill{display:inline-flex;align-items:center;gap:4px;font:700 12px var(--mono);padding:4px 9px;border-radius:99px}
+.pill.dn{color:var(--down);background:rgba(255,77,109,.12)}
+.pill.up{color:var(--up);background:rgba(44,245,160,.12)}
+.spark{display:block;margin-top:10px}
+.best{display:flex;justify-content:space-between;align-items:center;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;color:var(--sub)}
+.best b{color:var(--up);font:800 15px var(--mono)}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:16px 4px 10px}
+.sec h2{font-size:15px;font-weight:700}
+.sec span{font-size:11px;color:var(--dim)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:6px 14px}
+.m{display:grid;grid-template-columns:1fr 96px 58px;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.m:last-child{border-bottom:0}
+.m .n{font-size:13px;font-weight:500;white-space:nowrap}
+.m .n small{display:block;color:var(--dim);font-size:10px;font-weight:400;margin-top:1px}
+.bar{position:relative;height:8px;background:rgba(255,255,255,.04);border-radius:99px}
+.bar::before{content:"";position:absolute;left:34%;top:-4px;bottom:-4px;width:1px;background:rgba(255,255,255,.25)}
+.bar i{position:absolute;top:0;bottom:0;border-radius:99px}
+.bar i.u{left:34%;background:linear-gradient(90deg,rgba(44,245,160,.35),var(--up));box-shadow:0 0 12px rgba(44,245,160,.5)}
+.bar i.d{right:66%;background:linear-gradient(270deg,rgba(255,77,109,.35),var(--down));box-shadow:0 0 12px rgba(255,77,109,.5)}
+.v{font:700 13px var(--mono);text-align:right}
+.v.u{color:var(--up)}.v.d{color:var(--down)}
+.alert{display:flex;gap:12px;align-items:center;margin-top:12px;padding:12px 14px;border-radius:18px;
+  background:linear-gradient(90deg,rgba(255,201,77,.14),rgba(255,201,77,.03));border:1px solid rgba(255,201,77,.3)}
+.alert .ic{width:30px;height:30px;border-radius:10px;background:rgba(255,201,77,.18);display:grid;place-items:center;color:var(--gold);font:800 16px var(--mono)}
+.alert p{font-size:12px;color:#f3e3b8}.alert p b{color:var(--gold);font-family:var(--mono)}
+.tab{position:absolute;left:14px;right:14px;bottom:22px;height:66px;border-radius:24px;z-index:2;
+  background:rgba(16,21,30,.75);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-around;align-items:center}
+.t{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;color:var(--dim)}
+.t.on{color:var(--accent)}
+.t.on svg{filter:drop-shadow(0 0 6px rgba(90,216,255,.8))}
+/* 画面2 */
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 10px;text-align:center}
+.sc .who{font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px;display:inline-block}
+.who.you{color:var(--accent);background:rgba(90,216,255,.12)}
+.who.rule{color:var(--violet);background:rgba(167,139,250,.12)}
+.who.ai{color:var(--gold);background:rgba(255,201,77,.12)}
+.sc .wr{font:800 26px var(--mono);margin:8px 0 2px}
+.sc .base{font-size:10px;color:var(--dim)}
+.chips{display:flex;gap:6px;margin-bottom:12px;overflow:hidden}
+.chip{white-space:nowrap;font-size:11px;padding:6px 11px;border-radius:99px;border:1px solid var(--line);color:var(--sub)}
+.chip.on{color:#001018;background:var(--accent);border-color:var(--accent);font-weight:700}
+.race{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:10px}
+.race .h{display:flex;justify-content:space-between;align-items:center}
+.tk{font:800 18px var(--mono);letter-spacing:.02em}
+.tk small{font:500 11px var(--sans);color:var(--sub);margin-left:6px;letter-spacing:0}
+.track{position:relative;height:30px;margin:14px 0 4px}
+.track .ln{position:absolute;left:0;right:0;top:13px;height:4px;border-radius:99px;
+  background:linear-gradient(90deg,rgba(255,77,109,.55),rgba(255,255,255,.08) 40%,rgba(255,255,255,.08) 60%,rgba(44,245,160,.55))}
+.track .z{position:absolute;left:40%;top:5px;width:1px;height:20px;background:rgba(255,255,255,.3)}
+.track .me{position:absolute;top:7px;width:16px;height:16px;border-radius:50%;margin-left:-8px;border:3px solid var(--bg)}
+.track .me.u{background:var(--up);box-shadow:0 0 14px var(--up)}
+.track .me.d{background:var(--down);box-shadow:0 0 14px var(--down)}
+.ends{display:flex;justify-content:space-between;font:600 10px var(--mono);color:var(--dim)}
+.ends .l{color:var(--down)}.ends .r{color:var(--up)}
+.meta{display:flex;justify-content:space-between;margin-top:8px;font-size:11px;color:var(--sub)}
+.meta b{font-family:var(--mono);color:var(--text)}
+/* 画面3 */
+.heat{display:grid;grid-template-columns:56px 1fr 64px;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.heat:last-child{border-bottom:0}
+.x{font:800 20px var(--mono)}
+.x.hot{color:var(--gold);text-shadow:0 0 14px rgba(255,201,77,.6)}
+.x.warm{color:var(--accent)}.x.calm{color:var(--dim)}
+.bb{height:6px;border-radius:99px;overflow:hidden;display:flex;background:rgba(255,255,255,.05);margin-top:6px}
+.bb .b1{background:var(--up)}.bb .b2{background:var(--down)}
+.hn{font:700 14px var(--mono)}.hn small{font:400 10px var(--sans);color:var(--dim);margin-left:6px}
+.ph{font:600 11px var(--mono);color:var(--sub);text-align:right}
+.tl{position:relative;padding-left:20px}
+.tl::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),rgba(255,255,255,.05))}
+.ev{position:relative;padding:8px 0 10px}
+.ev::before{content:"";position:absolute;left:-19px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.ev .d{font:600 10px var(--mono);color:var(--dim)}
+.ev .w{display:flex;justify-content:space-between;align-items:baseline;margin-top:2px}
+.ev p{font-size:11px;color:var(--sub);margin-top:3px}
+</style></head><body>
+<div class="top"><h1>SPARK — 見た目のイメージ</h1><p>暗い画面に光る数字。上がる＝緑、下がる＝赤、主役は水色。数字は等幅フォント。（画面の数字は見本）</p></div>
+<div class="row">
+
+<!-- 画面1 ホーム -->
+<div><div class="phone"><div class="scr">
+  <div class="status"><span>8:35</span><span>●●● 94%</span></div>
+  <div class="hdr"><div class="logo">SP<b>A</b>RK</div><div class="live"><span class="dot"></span>LIVE · 12分前</div></div>
+  <div class="hero">
+    <div class="lbl">S&amp;P500（SPY）</div>
+    <div class="big">697.43</div>
+    <span class="pill dn">▼ 1.11% 今日</span>
+    <svg class="spark" width="310" height="34" viewBox="0 0 310 46" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#5ad8ff" stop-opacity=".35"/><stop offset="1" stop-color="#5ad8ff" stop-opacity="0"/></linearGradient></defs>
+      <path d="M0 18 L30 14 L60 20 L90 12 L120 16 L150 9 L180 13 L210 8 L240 15 L270 24 L310 32 L310 46 L0 46Z" fill="url(#g1)"/>
+      <path d="M0 18 L30 14 L60 20 L90 12 L120 16 L150 9 L180 13 L210 8 L240 15 L270 24 L310 32" fill="none" stroke="#5ad8ff" stroke-width="2"/></svg>
+    <div class="best"><span>今週いちばん：あなた枠（日曜の8ルール）</span><b>+1.24%</b></div>
+  </div>
+  <div class="sec"><h2>S&amp;P500との差</h2><span>記録日から</span></div>
+  <div class="card">
+    <div class="m"><div class="n">あなた枠<small>VRSN・APA・CRWD ほか</small></div><div class="bar"><i class="u" style="width:52%"></i></div><div class="v u">+1.24%</div></div>
+    <div class="m"><div class="n">12か月で最も弱い株<small>FICO・RDDT ほか</small></div><div class="bar"><i class="u" style="width:40%"></i></div><div class="v u">+0.94%</div></div>
+    <div class="m"><div class="n">利益の質<small>LITE・ECHO ほか</small></div><div class="bar"><i class="u" style="width:36%"></i></div><div class="v u">+0.85%</div></div>
+        <div class="m"><div class="n">論理B<small>8の仕組み</small></div><div class="bar"><i class="d" style="width:13%"></i></div><div class="v d">−0.31%</div></div>
+  </div>
+  <div class="alert"><div class="ic">!</div><p>大きな動き <b>0件</b>・SNSが普段の3倍超 <b>1銘柄（SNDK）</b></p></div>
+</div>
+<div class="tab">
+  <div class="t on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>ルール</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>+30%</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>SNS</div>
+</div></div><div class="cap">① ホーム：今日の相場と、各ルールがS&amp;P500に勝っているか</div></div>
+
+<!-- 画面2 +30%狙い -->
+<div><div class="phone"><div class="scr">
+  <div class="status"><span>8:35</span><span>●●● 94%</span></div>
+  <div class="hdr"><div class="logo">+30<b>%</b></div><div class="live"><span class="dot"></span>LIVE</div></div>
+  <div class="score">
+    <div class="sc"><span class="who you">あなた</span><div class="wr">0/5</div><div class="base">決着待ち</div></div>
+    <div class="sc"><span class="who rule">ルール</span><div class="wr">0/15</div><div class="base">決着待ち</div></div>
+    <div class="sc"><span class="who ai">AI</span><div class="wr">—</div><div class="base">12/21 開始</div></div>
+  </div>
+  <div class="chips"><span class="chip on">すべて</span><span class="chip">半導体・電子部品</span><span class="chip">IT</span><span class="chip">エネルギー</span></div>
+  <div class="race"><div class="h"><div class="tk">VRSN<small>IT</small></div><span class="who you" style="font-size:10px;padding:3px 8px;border-radius:99px">あなた</span></div>
+    <div class="track"><div class="ln"></div><div class="z"></div><div class="me u" style="left:42.6%"></div></div>
+    <div class="ends"><span class="l">−20%</span><span>0</span><span class="r">+30%</span></div>
+    <div class="meta"><span>今 <b style="color:var(--up)">+1.3%</b></span><span>最高 <b>+1.3%</b> / 最低 <b>0.0%</b></span><span>期限 <b>6/15</b></span></div></div>
+  <div class="race"><div class="h"><div class="tk">SNDK<small>IT</small></div><span class="who you" style="font-size:10px;padding:3px 8px;border-radius:99px">あなた</span></div>
+    <div class="track"><div class="ln"></div><div class="z"></div><div class="me d" style="left:38.8%"></div></div>
+    <div class="ends"><span class="l">−20%</span><span>0</span><span class="r">+30%</span></div>
+    <div class="meta"><span>今 <b style="color:var(--down)">−0.6%</b></span><span>最高 <b>+0.4%</b> / 最低 <b>−1.2%</b></span><span>期限 <b>6/15</b></span></div></div>
+  <div class="race"><div class="h"><div class="tk">PTC<small>IT</small></div><span class="who rule" style="font-size:10px;padding:3px 8px;border-radius:99px">ルール</span></div>
+    <div class="track"><div class="ln"></div><div class="z"></div><div class="me u" style="left:40.2%"></div></div>
+    <div class="ends"><span class="l">−20%</span><span>0</span><span class="r">+30%</span></div>
+    <div class="meta"><span>今 <b style="color:var(--up)">+0.1%</b></span><span>最高 <b>+0.8%</b> / 最低 <b>−0.4%</b></span><span>期限 <b>6/15</b></span></div></div>
+</div>
+<div class="tab">
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>ルール</div>
+  <div class="t on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>+30%</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>SNS</div>
+</div></div><div class="cap">② +30%狙い：−20%〜+30%のレースで、今どこにいるか</div></div>
+
+<!-- 画面3 SNS・動き -->
+<div><div class="phone"><div class="scr">
+  <div class="status"><span>8:35</span><span>●●● 94%</span></div>
+  <div class="hdr"><div class="logo">SIG<b>N</b>AL</div><div class="live"><span class="dot"></span>3時間ごと</div></div>
+  <div class="sec" style="margin-top:0"><h2>SNSの熱さ</h2><span>普段の何倍か</span></div>
+  <div class="card">
+    <div class="heat"><div class="x hot">×4.2</div><div><div class="hn">SNDK<small>強気20 / 弱気0</small></div><div class="bb"><i class="b1" style="width:100%"></i></div></div><div class="ph">123件/時</div></div>
+    <div class="heat"><div class="x warm">×1.8</div><div><div class="hn">CRWD<small>強気7 / 弱気3</small></div><div class="bb"><i class="b1" style="width:70%"></i><i class="b2" style="width:30%"></i></div></div><div class="ph">9.4件/時</div></div>
+    <div class="heat"><div class="x calm">×1.0</div><div><div class="hn">VRSN<small>強気4 / 弱気0</small></div><div class="bb"><i class="b1" style="width:100%"></i></div></div><div class="ph">0.03件/時</div></div>
+    <div class="heat"><div class="x calm">×0.7</div><div><div class="hn">APA<small>強気2 / 弱気2</small></div><div class="bb"><i class="b1" style="width:50%"></i><i class="b2" style="width:50%"></i></div></div><div class="ph">0.2件/時</div></div>
+  </div>
+  <div class="sec"><h2>大きな動き</h2><span>1日±7% / 5日±15%</span></div>
+  <div class="card" style="padding:10px 14px"><div class="tl">
+    <div class="ev"><div class="d">2027-01-08（例）</div><div class="w"><span class="hn">SNDK</span><span class="pill up">▲ 8.4% 1日</span></div><p>2日前からSNSが普段の4倍。決算予想の上方修正（8-K）</p></div>
+    <div class="ev"><div class="d">2027-01-05（例）</div><div class="w"><span class="hn">APA</span><span class="pill dn">▼ 7.1% 1日</span></div><p>原油の急落。SNSの兆しはなし</p></div>
+  </div></div>
+</div>
+<div class="tab">
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg>ルール</div>
+  <div class="t"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg>+30%</div>
+  <div class="t on"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>SNS</div>
+</div></div><div class="cap">③ SNS・動き：熱くなっている銘柄と、大きく動いた理由</div></div>
+
+</div></body></html>
