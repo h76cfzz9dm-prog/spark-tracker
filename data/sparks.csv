@@ -151,3 +151,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-15T19:34:13+00:00,EWY,stocktwits_new,,,v1
 2026-12-15T19:34:13+00:00,XLF,stocktwits_new,,,v1
 2026-12-15T19:34:13+00:00,HUBS,stocktwits_new,,,v1
+2026-12-15T22:00:18+00:00,SSTK,apewisdom,15,4,v1
+2026-12-15T22:00:18+00:00,BMNR,stocktwits_new,,,v1
+2026-12-15T22:00:18+00:00,TDOC,stocktwits_new,,,v1
+2026-12-15T22:00:18+00:00,AGNC,stocktwits_new,,,v1
+2026-12-15T22:00:18+00:00,KR,stocktwits_new,,,v1
+2026-12-15T22:00:18+00:00,TGTX,stocktwits_new,,,v1
