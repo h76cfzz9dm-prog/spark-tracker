@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="AI討論">
+<meta name="robots" content="noindex">
+<title>AI討論</title>
+<style>
+:root{--bg:#06080C;--card:#10141B;--line:#1E2530;--ink:#E8EDF4;--dim:#8A95A6;--muse:#B48CFF;--dot:#5AD8FF;--ok:#4BE38A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,"Hiragino Sans",sans-serif;padding:env(safe-area-inset-top) 0 40px}
+header{position:sticky;top:0;background:rgba(6,8,12,.92);backdrop-filter:blur(12px);padding:14px 18px 10px;border-bottom:1px solid var(--line);z-index:2}
+h1{font-size:20px;letter-spacing:.04em}
+.meta{display:flex;gap:10px;align-items:center;margin-top:6px;font-size:13px;color:var(--dim)}
+.pill{padding:2px 10px;border-radius:99px;border:1px solid var(--line);font-weight:600}
+.live{color:var(--ok);border-color:#1f5c3a}.live::before{content:"● ";animation:b 1.6s infinite}
+@keyframes b{50%{opacity:.25}}
+.turn{display:flex;align-items:center;gap:8px}
+.av{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#06080C}
+.av.Muse{background:var(--muse)}.av.dot{background:var(--dot)}
+main{padding:14px 14px 0;max-width:640px;margin:auto}
+.tabs{display:flex;gap:8px;margin:4px 0 14px;overflow-x:auto}
+.tab{flex:none;padding:6px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--dim);font-size:13px}
+.tab.on{color:var(--ink);border-color:#3a4658}
+.msg{display:flex;gap:10px;margin:0 0 14px;animation:in .4s ease both}
+.msg.dot{flex-direction:row-reverse}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.msg .av{width:34px;height:34px;font-size:14px;flex:none;margin-top:2px}
+.bubble{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 13px;max-width:84%}
+.msg.Muse .bubble{border-top-left-radius:4px;border-color:#3b2d5a}
+.msg.dot .bubble{border-top-right-radius:4px;border-color:#1d4656}
+.who{font-size:12px;color:var(--dim);margin-bottom:4px}
+.row{margin-top:3px}.k{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:6px;background:#1a202a;color:var(--dim)}
+.k.案{color:var(--ok)}.k.反論{color:#FF8A8A}.k.根拠{color:#FFD46B}
+.concl{background:linear-gradient(135deg,#121a24,#0d1118);border:1px solid #27405a;border-radius:16px;padding:14px;margin-bottom:16px}
+.concl h2{font-size:15px;margin-bottom:6px;color:var(--dot)}
+.concl p{white-space:pre-wrap;font-size:14px}
+.empty{color:var(--dim);text-align:center;padding:40px 10px}
+.setup{max-width:520px;margin:30px auto;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.setup p{color:var(--dim);font-size:13px;margin:8px 0}
+input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0a0d12;color:var(--ink);font-size:15px;margin:8px 0}
+button{padding:11px 16px;border-radius:10px;border:0;background:var(--dot);color:#06080C;font-weight:700;font-size:15px;width:100%}
+.err{color:#FF8A8A;font-size:13px}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+const REPO="h76cfzz9dm-prog/ai-debate";
+const app=document.getElementById("app");
+let token=localStorage.getItem("aiDebateToken")||"";
+let view="today";
+
+function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+
+async function get(path){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}?t=${Date.now()}`,{headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github.raw+json"}});
+  if(r.status===401||r.status===403||r.status===404&&path==="debate.md")throw new Error("auth");
+  if(!r.ok)throw new Error("http "+r.status);
+  return r;
+}
+
+function setup(msg){
+  app.innerHTML=`<div class="setup"><h1>AI討論</h1>
+  <p>非公開リポジトリ ai-debate を読むための鍵を一度だけ入れてください。鍵はこのiPhoneの中にだけ保存されます。</p>
+  ${msg?`<p class="err">${msg}</p>`:""}
+  <input id="t" placeholder="github_pat_..." autocomplete="off">
+  <button id="s">保存して開く</button></div>`;
+  document.getElementById("s").onclick=()=>{token=document.getElementById("t").value.trim();localStorage.setItem("aiDebateToken",token);load()};
+}
+
+function parse(md){
+  const head={};md.split("\n").slice(0,6).forEach(l=>{const m=l.match(/^(状態|手番|お題|開始):\s*(.*)$/);if(m)head[m[1]]=m[2]});
+  const concl=(md.split(/^## 結論\s*$/m)[1]||"").split(/^## 今日の議論|^## 第/m)[0].trim();
+  return {head,concl,turns:turns(md)};
+}
+function turns(md){
+  const out=[];const re=/^## 第(\d+)手[｜|](.+?)[｜|](.+)$/gm;let m;const idx=[];
+  while((m=re.exec(md)))idx.push({i:m.index,end:re.lastIndex,n:m[1],who:m[2].trim(),t:m[3].trim()});
+  idx.forEach((x,j)=>{const body=md.slice(x.end,j+1<idx.length?idx[j+1].i:undefined).replace(/^## (結論|今日の議論)[\s\S]*$/m,"").trim();out.push({...x,body})});
+  return out;
+}
+function bubble(t){
+  const who=/muse/i.test(t.who)?"Muse":"dot";
+  const rows=t.body.split("\n").filter(Boolean).map(l=>{const m=l.match(/^(対象|反論|案|根拠)[：:]\s*(.*)$/);return m?`<div class="row"><span class="k ${m[1]}">${m[1]}</span>${esc(m[2])}</div>`:`<div class="row">${esc(l)}</div>`}).join("");
+  return `<div class="msg ${who}"><div class="av ${who}">${who==="Muse"?"M":"d"}</div><div class="bubble"><div class="who">第${t.n}手・${esc(t.who)}・${esc(t.t)}</div>${rows}</div></div>`;
+}
+
+async function load(){
+  if(!token)return setup();
+  try{
+    const md=await (await get("debate.md")).text();
+    const d=parse(md);
+    let logs=[];
+    try{logs=(await (await fetch(`https://api.github.com/repos/${REPO}/contents/logs?t=${Date.now()}`,{headers:{Authorization:`Bearer ${token}`}})).json()).filter(f=>f.name.endsWith(".md")).map(f=>f.name.replace(".md","")).sort().reverse()}catch(e){}
+    let list=d.turns, title="今日";
+    if(view!=="today"){list=turns(await (await get(`logs/${view}.md`)).text());title=view}
+    const live=d.head["状態"]==="議論中";
+    const next=d.head["手番"]||"";
+    app.innerHTML=`<header><h1>AI討論</h1>
+      <div class="meta"><span class="pill ${live?"live":""}">${esc(d.head["状態"]||"-")}</span>
+      <span class="turn">次は <span class="av ${/muse/i.test(next)?"Muse":"dot"}">${/muse/i.test(next)?"M":"d"}</span>${esc(next)}</span></div>
+      <div class="meta">${esc(d.head["お題"]||"")}</div></header>
+      <main><div class="tabs"><span class="tab ${view==="today"?"on":""}" data-v="today">今日</span>${logs.map(l=>`<span class="tab ${view===l?"on":""}" data-v="${l}">${l.slice(5)}</span>`).join("")}</div>
+      ${d.concl&&view==="today"?`<div class="concl"><h2>これまでの結論</h2><p>${esc(d.concl)}</p></div>`:""}
+      ${list.length?list.map(bubble).join(""):`<div class="empty">${title}の発言はまだありません。<br>Museは毎時00分、dotは毎時30分に書き込みます。</div>`}
+      </main>`;
+    document.querySelectorAll(".tab").forEach(e=>e.onclick=()=>{view=e.dataset.v;load()});
+    if(view==="today")window.scrollTo(0,document.body.scrollHeight);
+  }catch(e){
+    if(e.message==="auth"){localStorage.removeItem("aiDebateToken");token="";setup("鍵が使えませんでした。もう一度入れてください。")}
+    else app.innerHTML=`<div class="empty">読み込めませんでした（${esc(e.message)}）。少し待って開き直してください。</div>`;
+  }
+}
+load();
+setInterval(()=>{if(token&&document.visibilityState==="visible")load()},60000);
+</script>
+</body>
+</html>
