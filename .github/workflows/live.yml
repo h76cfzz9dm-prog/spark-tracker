@@ -3,15 +3,13 @@ name: app-live
 # 時刻指定の自動実行が不安定なので、1回起動したら約3時間、15分ごとに自分で繰り返す方式にする。
 # 起動のきっかけ：spark-tracker（3時間ごと）が終わったとき／保険の時刻指定／手動
 on:
-  workflow_run:
-    workflows: ["spark-tracker"]
-    types: [completed]
   schedule:
     - cron: "4 */3 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: live
@@ -20,25 +18,35 @@ concurrency:
 jobs:
   loop:
     runs-on: ubuntu-latest
-    timeout-minutes: 200
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt pyarrow
-      - name: 15分ごとにSNSとアプリ用データを更新（12回＝約3時間）
+      - name: 15分ごとにSNSとアプリ用データを更新（22回＝約5時間半）。3時間ごとに火種の記録も起動
         env:
           SPARK_SALT: ${{ secrets.SPARK_SALT }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "spark-bot"
           git config user.email "spark-bot@users.noreply.github.com"
-          for i in $(seq 1 12); do
+          api="https://api.github.com/repos/${{ github.repository }}/actions/workflows"
+          for i in $(seq 1 22); do
+            if [ "$i" = 1 ] || [ "$i" = 12 ]; then
+              curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$api/spark.yml/dispatches" -d '{"ref":"main"}' || true
+            fi
             git pull --rebase -q || true
             python spark/watch.py || true
             python spark/app_feed.py || true
             git add data/watch.csv data/st_msgs.csv docs/data
             git diff --cached --quiet || git commit -q -m "live: $(date -u +%Y-%m-%dT%H:%MZ)"
             for k in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
-            [ "$i" -lt 12 ] && sleep 840
+            if [ "$i" -lt 22 ]; then sleep 840; fi
           done
+      - name: 次の回を起動（時刻指定に頼らず続ける）
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/live.yml/dispatches" -d '{"ref":"main"}'
