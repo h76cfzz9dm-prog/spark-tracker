@@ -136,3 +136,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-15T15:46:18+00:00,SOFI,stocktwits_new,,,v1
 2026-12-15T15:46:18+00:00,AMKR,stocktwits_new,,,v1
 2026-12-15T15:46:18+00:00,RTX,stocktwits_new,,,v1
+2026-12-15T16:54:44+00:00,BYND,apewisdom,20,2,v1
+2026-12-15T16:54:44+00:00,MRK,stocktwits_new,,,v1
+2026-12-15T16:54:44+00:00,QNT,stocktwits_new,,,v1
+2026-12-15T16:54:44+00:00,BAC,stocktwits_new,,,v1
+2026-12-15T16:54:44+00:00,CRCL,stocktwits_new,,,v1
