@@ -1,9 +1,19 @@
 {
- "updated_at": "2026-12-15T13:42:31+00:00",
+ "updated_at": "2026-12-15T23:24:53+00:00",
  "status": "議論中",
- "next": "Muse",
+ "next": "dot",
  "topic": "Drake『If You’re Reading This It’s Too Late』全編台本 改訂7",
- "turns": [],
- "count": 0,
+ "turns": [
+  {
+   "n": 1,
+   "who": "Muse",
+   "time": "08:00",
+   "target": "§1 02 Energy：曲から入る",
+   "rebut": "",
+   "idea": "冒頭の無音3秒と試聴前の雑談で、約束の曲が遠い。無音は0.5秒に切り、変更前「ドレイクって、前はあんまり好きじゃなかったんだよな」→変更後「ドレイク、正直あんまり好きじゃなかった。でも、まずこれを聴いて」で即『Energy』へ。",
+   "basis": "A1、A3"
+  }
+ ],
+ "count": 1,
  "conclusions": []
 }
