@@ -1,7 +1,7 @@
 name: app-live
 
-# 時刻指定の自動実行が不安定なので、1回起動したら約3時間、15分ごとに自分で繰り返す方式にする。
-# 起動のきっかけ：spark-tracker（3時間ごと）が終わったとき／保険の時刻指定／手動
+# 時刻指定の自動実行が不安定なので、1回起動したら約5時間半、15分ごとに繰り返し、最後に自分で次の回を起動して途切れず続ける。
+# 火種の記録（spark.yml）もこの中から3時間ごとに起動する。時刻指定は保険
 on:
   schedule:
     - cron: "4 */3 * * *"
@@ -49,4 +49,5 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/live.yml/dispatches" -d '{"ref":"main"}'
+        run: |
+          curl -s -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/live.yml/dispatches" -d '{"ref":"main"}'
