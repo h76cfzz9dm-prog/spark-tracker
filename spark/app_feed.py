@@ -84,7 +84,8 @@ def main():
     if wp.exists():
         wdf = pd.read_csv(wp)
         for t, x in wdf.groupby("ticker"):
-            cur = x.iloc[-1]; avg = x.per_hour.iloc[:-1].tail(56).mean()  # 直前7日（3時間ごと×56回）の平均
+            ts = pd.to_datetime(x.ts_utc, utc=True); cur = x.iloc[-1]
+            avg = x.per_hour[(ts < ts.iloc[-1]) & (ts >= ts.iloc[-1] - pd.Timedelta(days=7))].mean()  # 直前7日の平均
             sns.append(dict(t=t, per_hour=cur.per_hour, avg7d=avg, ratio=cur.per_hour / avg if avg and avg > 0 else None,
                             bull=int(cur.bull), bear=int(cur.bear), watchers=cur.watchers, at=cur.ts_utc))
     sp = pd.read_csv(ROOT / "data" / "sparks.csv").tail(15).iloc[::-1].to_dict("records")

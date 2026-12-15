@@ -2,8 +2,7 @@ name: app-live
 
 on:
   schedule:
-    - cron: "*/15 14-21 * * 1-5"   # 米国の取引時間（UTC 14〜21時）は15分ごと
-    - cron: "41 */3 * * *"          # それ以外も3時間ごと（SNS・火種の反映）
+    - cron: "4,19,34,49 * * * *"   # 一日中15分ごと（SNSの投稿を取りこぼさないため。株価も更新）
   workflow_dispatch:
 
 permissions:
@@ -23,13 +22,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt pyarrow
+      - name: 監視銘柄のSNSを記録
+        run: python spark/watch.py
+        continue-on-error: true
+        env:
+          SPARK_SALT: ${{ secrets.SPARK_SALT }}
       - name: アプリ用データを作る
         run: python spark/app_feed.py
       - name: 保存
         run: |
           git config user.name "spark-bot"
           git config user.email "spark-bot@users.noreply.github.com"
-          git add docs/data
+          git add data/watch.csv data/st_msgs.csv docs/data
           git diff --cached --quiet || git commit -q -m "app: $(date -u +%Y-%m-%dT%H:%MZ)"
           git pull --rebase -q || true
           git push
