@@ -21,15 +21,49 @@
     <script defer src="spark.js"></script>
   </head>
   <body class="phone">
+    <div class="intro" aria-hidden="true">
+      <div class="logo">
+        <svg
+          viewBox="0 0 28 32"
+          width="27"
+          height="32"
+          fill="currentColor"
+          aria-hidden="true"
+        >
+          <path d="M18 0 2 19h10L9 32l17-20H16z" /></svg
+        >SPARK
+      </div>
+    </div>
+    <div id="pull" aria-hidden="true">ϟ</div>
     <div class="scr">
       <header class="hdr">
-        <div class="logo">SP<b>A</b>RK</div>
+        <div class="logo">
+          <svg
+            viewBox="0 0 28 32"
+            width="27"
+            height="32"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M18 0 2 19h10L9 32l17-20H16z" /></svg
+          >SPARK
+        </div>
         <button id="refresh" class="live" aria-label="再読み込み">
           更新中…
         </button>
       </header>
+      <button
+        id="tape"
+        aria-pressed="false"
+        aria-label="銘柄のスクロールを一時停止・再開"
+        hidden
+      ></button>
       <div id="notice" role="status"></div>
-      <main>読み込み中…</main>
+      <main>
+        <div class="skeleton" aria-label="読み込み中">
+          <i></i><i></i><i></i><i></i>
+        </div>
+      </main>
     </div>
     <nav class="tab">
       <button data-page="0" class="t">
