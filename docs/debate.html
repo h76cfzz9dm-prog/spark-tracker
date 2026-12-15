@@ -58,7 +58,7 @@ let view="today";
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 
 async function get(path){
-  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}?t=${Date.now()}`,{headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github.raw+json"}});
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}?t=${Date.now()}`,{cache:"no-store",headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github.raw+json"}});
   if(r.status===401||r.status===403||r.status===404&&path==="debate.md")throw new Error("auth");
   if(!r.ok)throw new Error("http "+r.status);
   return r;
@@ -104,7 +104,7 @@ async function load(){
     app.innerHTML=`<header><h1>AI討論</h1>
       <div class="meta"><span class="pill ${live?"live":""}">${esc(d.head["状態"]||"-")}</span>
       <span class="turn">次は <span class="av ${/muse/i.test(next)?"Muse":"dot"}">${/muse/i.test(next)?"M":"d"}</span>${esc(next)}</span></div>
-      <div class="meta">${esc(d.head["お題"]||"")}</div></header>
+      <div class="meta">${esc(d.head["お題"]||"")}</div><div class="meta">読み込み ${new Date().toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"})}</div></header>
       <main><div class="tabs"><span class="tab ${view==="today"?"on":""}" data-v="today">今日</span>${logs.map(l=>`<span class="tab ${view===l?"on":""}" data-v="${l}">${l.slice(5)}</span>`).join("")}</div>
       ${d.concl&&view==="today"?`<div class="concl"><h2>これまでの結論</h2><p>${esc(d.concl)}</p></div>`:""}
       ${list.length?list.map(bubble).join(""):`<div class="empty">${title}の発言はまだありません。<br>Museは毎時00分、dotは毎時30分に書き込みます。</div>`}
@@ -118,6 +118,8 @@ async function load(){
 }
 load();
 setInterval(()=>{if(token&&document.visibilityState==="visible")load()},60000);
+document.addEventListener("visibilitychange",()=>{if(token&&document.visibilityState==="visible")load()});
+window.addEventListener("pageshow",()=>{if(token)load()});
 </script>
 </body>
 </html>
