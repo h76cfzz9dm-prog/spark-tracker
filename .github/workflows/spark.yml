@@ -30,6 +30,8 @@ jobs:
       - name: 監視銘柄のSNSを記録
         run: python spark/watch.py
         continue-on-error: true
+        env:
+          SPARK_SALT: ${{ secrets.SPARK_SALT }}
       - name: アプリ用データを作る
         run: python spark/app_feed.py
         continue-on-error: true
