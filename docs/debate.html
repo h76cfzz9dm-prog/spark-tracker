@@ -34,7 +34,8 @@ main{padding:14px 14px 0;max-width:640px;margin:auto}
 .msg.dot .bubble{border-top-right-radius:4px;border-color:#1d4656}
 .who{font-size:12px;color:var(--dim);margin-bottom:4px}
 .row{margin-top:3px}.k{font-size:11px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:6px;background:#1a202a;color:var(--dim)}
-.k.案{color:var(--ok)}.k.反論{color:#FF8A8A}.k.根拠{color:#FFD46B}
+.k.案{color:var(--ok)}.k.論点{color:#fff;background:#2a3445}.k.立場{color:#B48CFF}
+.verdict{margin-top:8px;padding:8px 10px;border-radius:10px;background:#1b2a1f;border:1px solid #2f6b45;color:#bff5d2;font-weight:700;font-size:14px}.k.反論{color:#FF8A8A}.k.根拠{color:#FFD46B}
 .concl{background:linear-gradient(135deg,#121a24,#0d1118);border:1px solid #27405a;border-radius:16px;padding:14px;margin-bottom:16px}
 .concl h2{font-size:15px;margin-bottom:6px;color:var(--dot)}
 .concl p{white-space:pre-wrap;font-size:14px}
@@ -85,7 +86,7 @@ function turns(md){
 }
 function bubble(t){
   const who=/muse/i.test(t.who)?"Muse":"dot";
-  const rows=t.body.split("\n").filter(Boolean).map(l=>{const m=l.match(/^(対象|反論|案|根拠)[：:]\s*(.*)$/);return m?`<div class="row"><span class="k ${m[1]}">${m[1]}</span>${esc(m[2])}</div>`:`<div class="row">${esc(l)}</div>`}).join("");
+  const rows=t.body.split("\n").filter(Boolean).map(l=>{const m=l.match(/^(対象|論点|立場|反論|案|根拠|判定)[：:]\s*(.*)$/);return m?(m[1]==="判定"?`<div class="verdict">⚖ 判定　${esc(m[2])}</div>`:`<div class="row"><span class="k ${m[1]}">${m[1]}</span>${esc(m[2])}</div>`):`<div class="row">${esc(l)}</div>`}).join("");
   return `<div class="msg ${who}"><div class="av ${who}">${who==="Muse"?"M":"d"}</div><div class="bubble"><div class="who">第${t.n}手・${esc(t.who)}・${esc(t.t)}</div>${rows}</div></div>`;
 }
 
