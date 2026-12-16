@@ -34,7 +34,23 @@ def main():
     tick = sorted(set().union(*[set(w) for _, _, w in sets]) | set(gp.ticker) | {"SPY", "GLD"})
     start = pd.Timestamp(min([s[1][:10] for s in sets] + [gp.recorded_at_utc.min()[:10]])) - pd.Timedelta(days=7)
     px = yf.download(tick, start=start, auto_adjust=True, progress=False)
-    O, C = px["Open"], px["Close"].ffill()
+    O, C = px["Open"].copy(), px["Close"].copy()
+    # Yahoo の日足が直近の取引日だけ空（NaN）で返ることがある。その日は1時間足から始値と終値を作って埋める
+    holes = [d for d in C.index[-5:] if C.loc[d].isna().mean() > 0.5]
+    if holes:
+        try:
+            h = yf.download(tick, period="7d", interval="1h", auto_adjust=True, progress=False)
+            hd = h.index.tz_convert("America/New_York").date if h.index.tz is not None else h.index.date
+            for d in holes:
+                m = hd == d.date()
+                if m.any():
+                    ho, hc = h["Open"][m], h["Close"][m]
+                    O.loc[d] = O.loc[d].fillna(ho.bfill().iloc[0])
+                    C.loc[d] = C.loc[d].fillna(hc.ffill().iloc[-1])
+        except Exception as e:
+            print("1時間足での穴埋めに失敗:", e)
+    C = C.dropna(how="all").ffill()
+    O = O.loc[C.index]
     lastp, prevp = C.iloc[-1], C.iloc[-2]
 
     def since(t, rec):
