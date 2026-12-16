@@ -172,3 +172,13 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-16T00:39:55+00:00,MO,stocktwits_new,,,v1
 2026-12-16T00:39:55+00:00,ANTZ,stocktwits_new,,,v1
 2026-12-16T00:39:55+00:00,BABA,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,SOXX,apewisdom,18,6,v1
+2026-12-16T03:05:52+00:00,NYT,apewisdom,16,4,v1
+2026-12-16T03:05:52+00:00,PBYI,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,COIN,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,CIBR,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,UPST,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,UNG,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,RPGL,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,NEM,stocktwits_new,,,v1
+2026-12-16T03:05:52+00:00,HELP,stocktwits_new,,,v1
