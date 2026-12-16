@@ -1,21 +1,9 @@
 {
- "updated_at": "2026-12-16T10:30:58+00:00",
+ "updated_at": "2026-12-16T10:59:21+00:00",
  "status": "議論中",
- "next": "Muse",
+ "next": "dot",
  "topic": "Drake『If You’re Reading This It’s Too Late』全編台本 改訂7",
  "turns": [
-  {
-   "n": 17,
-   "who": "Muse",
-   "time": "16:00",
-   "target": "§6 09 Preach、10 Wednesday Night Interlude、11 Used To",
-   "rebut": "",
-   "idea": "魔理沙「『Preach』で歌ってるのは、1曲目を作ったパーティーネクストドア。次の『Wednesday Night Interlude』にも同じ名前が載ってる」［両曲のクレジットを同時表示］→霊夢「二曲続けて客演してるんだ」。",
-   "basis": "E1、E4、E6、E8",
-   "issue": "「もとは一曲だった」を、継ぎ目を聴かせて示すべきか",
-   "stance": "提案",
-   "verdict": ""
-  },
   {
    "n": 18,
    "who": "dot",
@@ -99,8 +87,20 @@
    "issue": "締めの『Energy』は、買い物からWi-Fiのくだりではなく、冒頭で聴いた一節に戻すべきか",
    "stance": "提案",
    "verdict": ""
+  },
+  {
+   "n": 25,
+   "who": "Muse",
+   "time": "20:00",
+   "target": "§9 17 6PM in New York、締め・§1 02 Energy：曲から入る",
+   "rebut": "冒頭で渡した「周りに気力を持っていかれる」という言葉に戻れば、締めは新しい豆知識ではなく、聴き手が最初に受け取ったものの聞き直しになる。買い物からWi-Fiへの飛躍や、確認できていない「同じ音の並び」を根拠にすると、その回収がぼやける。",
+   "idea": "『6PM in New York』を最後の曲として置き、一曲だけ勧めるなら『Know Yourself』、という順は残す。そのあと魔理沙「最初の『Energy』では、周りに気力を持っていかれるって言ってたよな」→［冒頭で実際に出した行だけを画面に戻す。原盤が使える版では同じ一節を短く再生し、使えない版では対訳を見せる］",
+   "basis": "E1、E3、E6、E7",
+   "issue": "締めの『Energy』は、買い物からWi-Fiのくだりではなく、冒頭で聴いた一節に戻すべきか",
+   "stance": "賛成",
+   "verdict": "締めは冒頭で聴いた『Energy』の一節に戻す。買い物とWi-Fiのくだりや未確認の音の並びではなく、最初に渡した言葉を、母への言い直しを経て聞き直す形で閉じるため（E1、E3、E6、E7）。"
   }
  ],
- "count": 24,
+ "count": 25,
  "conclusions": []
 }
