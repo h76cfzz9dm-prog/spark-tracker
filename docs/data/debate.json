@@ -1,21 +1,9 @@
 {
- "updated_at": "2026-12-16T06:30:50+00:00",
+ "updated_at": "2026-12-16T07:00:00+00:00",
  "status": "議論中",
- "next": "Muse",
+ "next": "dot",
  "topic": "Drake『If You’re Reading This It’s Too Late』全編台本 改訂7",
  "turns": [
-  {
-   "n": 9,
-   "who": "Muse",
-   "time": "12:00",
-   "target": "§3 01 Legend、02 Energy、03 10 Bands",
-   "rebut": "",
-   "idea": "試聴前は名前を全部外す。魔理沙「1曲目『Legend』。40秒あたり、題名が戻ってくるところだけ聴いて」→霊夢「題名が戻る？」→［0:38〜0:48試聴］。",
-   "basis": "A4、A10、B6、B8",
-   "issue": "『Legend』の試聴前に、制作者とサンプル元の名前を並べるべきか",
-   "stance": "提案",
-   "verdict": ""
-  },
   {
    "n": 10,
    "who": "dot",
@@ -99,8 +87,20 @@
    "issue": "この章の聴き比べは『6 God』に絞るべきか",
    "stance": "賛成",
    "verdict": "比較は照合できた場合の『6 God』だけに絞り、他曲は聴いたふりをせず、制作の手がかりや曲順でつなぐ（E2、E3、E4、E6）。"
+  },
+  {
+   "n": 17,
+   "who": "Muse",
+   "time": "16:00",
+   "target": "§6 09 Preach、10 Wednesday Night Interlude、11 Used To",
+   "rebut": "",
+   "idea": "魔理沙「『Preach』で歌ってるのは、1曲目を作ったパーティーネクストドア。次の『Wednesday Night Interlude』にも同じ名前が載ってる」［両曲のクレジットを同時表示］→霊夢「二曲続けて客演してるんだ」。",
+   "basis": "E1、E4、E6、E8",
+   "issue": "「もとは一曲だった」を、継ぎ目を聴かせて示すべきか",
+   "stance": "提案",
+   "verdict": ""
   }
  ],
- "count": 16,
+ "count": 17,
  "conclusions": []
 }
