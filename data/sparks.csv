@@ -182,3 +182,12 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-16T03:05:52+00:00,RPGL,stocktwits_new,,,v1
 2026-12-16T03:05:52+00:00,NEM,stocktwits_new,,,v1
 2026-12-16T03:05:52+00:00,HELP,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,LUNR,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,BE,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,TLT,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,QCOM,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,LU,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,LEU,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,DRAM,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,DKNG,stocktwits_new,,,v1
+2026-12-16T05:46:02+00:00,CSCO,stocktwits_new,,,v1
