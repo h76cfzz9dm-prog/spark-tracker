@@ -191,3 +191,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-16T05:46:02+00:00,DRAM,stocktwits_new,,,v1
 2026-12-16T05:46:02+00:00,DKNG,stocktwits_new,,,v1
 2026-12-16T05:46:02+00:00,CSCO,stocktwits_new,,,v1
+2026-12-16T08:13:15+00:00,TSM,apewisdom,15,5,v1
+2026-12-16T08:13:15+00:00,IREN,stocktwits_new,,,v1
+2026-12-16T08:13:15+00:00,IBIT,stocktwits_new,,,v1
+2026-12-16T08:13:15+00:00,GBTC,stocktwits_new,,,v1
+2026-12-16T08:13:15+00:00,JD,stocktwits_new,,,v1
+2026-12-16T08:13:15+00:00,AMD,stocktwits_new,,,v1
