@@ -302,3 +302,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-17T17:29:03+00:00,LKNCY,stocktwits_new,,,v1
 2026-12-17T17:56:31+00:00,INOD,stocktwits_new,,,v1
 2026-12-17T17:56:31+00:00,MGNI,stocktwits_new,,,v1
+2026-12-17T19:54:46+00:00,RUN,stocktwits_new,,,v1
+2026-12-17T19:54:46+00:00,PINS,stocktwits_new,,,v1
+2026-12-17T19:54:46+00:00,DIS,stocktwits_new,,,v1
+2026-12-17T19:54:46+00:00,ZM,stocktwits_new,,,v1
+2026-12-17T19:54:46+00:00,IBB,stocktwits_new,,,v1
