@@ -57,14 +57,14 @@ body{padding:0;background:white;color:#152334}#app,#sheet{display:none!important
 #paper section+section{break-before:page}#paper article{white-space:pre-wrap;margin-bottom:10pt;orphans:3;widows:3}
 #paper strong{display:block;font-size:11pt;color:#134861;border-top:1px solid #b0bbc8;padding:5pt 0;break-after:avoid}
 }
-</style>
+#openX,#closeX,.tabs button,#tools button{width:auto}#tools button{font-size:14px;margin:2px 5px 7px 0;min-height:44px}#tools{margin-bottom:14px}#sub:not(:empty){padding:14px;background:#111923;border-radius:14px}#sub :is(select,input,textarea){width:100%;background:#090f19;color:white;font-size:16px;border:1px solid #456;padding:10px;border-radius:10px;margin:6px 0}#sub textarea{height:90px}#story,.memo{white-space:pre-wrap;overflow-wrap:anywhere}#story{line-height:1.85}#back{float:right}#sub h2{font-size:16px;line-height:46px}#sub p,.memo{font-size:14px;color:#bcd3eb;margin:8px 0}header{padding-top:max(10px,env(safe-area-inset-top))}#sheet button{width:auto}</style>
 </head>
 <body>
 <div id="app"></div>
 <dialog id="sheet" aria-label="議論を書き出す">
 <button id="closeX">閉じる</button><h2>書き出し</h2>
 <select id="scope" aria-label="対象">
-<option value="one">表示中の議論</option><option value="all">動画議論の全履歴</option><option value="summary">これまでの結論</option>
+<option value="one">表示中の記録</option><option value="all">動画議論の全履歴</option><option value="summary">これまでの結論</option>
 <option value="session">CBR｜進行メモ</option><option value="daily">CBR｜日報一覧</option><option value="reviews">CBR｜Duetの判断一覧</option><option value="decisions">CBR｜保存済みの全議論</option></select>
 <p id="msg" role="status"></p>
 <div id="output" hidden><button id="pdf">PDF・印刷</button><button id="share">メモに共有</button>
@@ -163,21 +163,80 @@ by('share').onclick=async()=>{try{await navigator.share({title:fileTitle,text:pl
 by('copy').onclick=async()=>{try{await navigator.clipboard.writeText(plain);by('msg').textContent='コピーしました'}catch{by('preview').select();by('msg').textContent='選択した本文をコピーしてください'}};
 by('txt').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',plain],{type:'text/plain;charset=utf-8'}));a.download=fileTitle+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)};
 
+const topics=['初回操作','部品照合','設計条件','初見テスト','変更レビュー','根拠の取得','変更の影響','総括'];
+let editing=false;
+function controls(raw,field){
+ const path='themes/cbr/session.md', home=by('tools'), prefix='themes/cbr/';
+ const options=topics.map((x,i)=>'<option>'+esc(x)+'</option>').join('');
+ home.innerHTML=`<button id="hist">CBR履歴</button><button id="edit">議題変更・参加</button><div id="sub"></div>`;
+ const sub=by('sub');
+ function openPane(s){editing=true;sub.innerHTML='<button id="back">閉じる</button>'+s;by('back').onclick=()=>{editing=false;load()}}
+ by('hist').onclick=()=>{
+  openPane('<h2>記録を読む</h2><select id="kind"><option value="decisions">議題別の会話</option><option value="daily">日報</option><option value="reviews">夜間レビュー</option></select><div id="files"></div><div id="story"></div>');
+  async function list(){
+   const dir=prefix+by('kind').value, box=by('files'),story=by('story');
+   story.innerHTML='';box.textContent='読込中…';
+   try{
+    const days=(await folder(dir)).filter(s=>/^\d{4}-\d\d-\d\d(\.md)?$/.test(s)).reverse();
+    if(dir!==prefix+by('kind').value)return;
+    box.textContent=days.length?'':'まだ記録がありません';
+    function entry(node,path,label){
+     const btn=document.createElement('button');btn.textContent=label;node.append(btn);
+     btn.onclick=async()=>{story.textContent='読込中…';try{
+       if(path.endsWith('.md')){
+        const text=await(await get(path)).text();story.textContent=text;
+        by('openX').onclick=()=>{selected={md:raw,text,title:label,concl:''};by('scope').value='one';sheet.showModal();prepare()};
+       }else{
+        const names=(await folder(path)).filter(x=>/^\d+\.md$/.test(x));story.textContent='';
+        for(const name of names)entry(story,path+'/'+name,label+' ／ '+name.slice(0,-3));
+       }
+     }catch{story.textContent='取得できませんでした'}}
+    }
+    for(const day of days)entry(box,dir+'/'+day,day.replace(/\.md$/,''));
+   }catch(e){box.textContent=e.message==='http 404'?'保存先はまだありません。初回の議題終了後に確認してください。':'取得できませんでした'}
+  }
+  by('kind').onchange=list;list()
+ };
+ by('edit').onclick=()=>{
+  openPane(`<h2>議論に参加</h2><select id="mode"><option value="本人コメント">次の手番に意見を送る</option><option value="次の議題">次の4手の議題を予約</option></select><select hidden id="pick"><option value="">自由入力</option>${options}</select><textarea id="note" maxlength="280" placeholder="確認したいこと、改善案など"></textarea><p>選んだ欄の内容を更新します。読み取り専用の鍵なら、下に書き込み用の鍵を今回だけ入力してください。</p><input type="password" id="writekey" autocomplete="off" placeholder="今回だけ使う鍵（任意）"><button id="saveNote">非公開で保存</button><p role="status" id="response"></p>`);
+  const init=()=>{by('pick').hidden=by('mode').value==='本人コメント';const x=field(by('mode').value);by('note').value=['なし','—'].includes(x)?'':x};
+  by('mode').onchange=init;init();by('pick').onchange=()=>by('note').value=by('pick').value;
+  by('saveNote').onclick=async()=>{
+   const key=by('mode').value,val=by('note').value.trim().replace(/\s+/g,' '),msg=by('response'),btn=by('saveNote');
+   if(!val){msg.textContent='内容を入力してください';return}
+   const headers={Authorization:'Bearer '+(by('writekey').value.trim()||token),Accept:'application/vnd.github+json'};
+   by('writekey').value='';btn.disabled=true;
+   try{
+    const url='https://api.github.com/repos/'+REPO+'/contents/'+path;
+    const r=await fetch(url,{headers,cache:'no-store'});if(!r.ok)throw Error('access');
+    const d=await r.json();const original=new TextDecoder().decode(Uint8Array.from(atob(d.content),c=>c.charCodeAt(0)));
+    if(original!==raw)throw Error('conflict');
+    const line=key+': '+val,re=new RegExp('^'+key+':.*$','m');
+    const next=re.test(raw)?raw.replace(re,()=>line):raw.replace(/^本人コメント:.*$/m,m=>m+'\n'+line);
+    if(next===raw){msg.textContent='変更はありません';return}
+    const content=btoa(Array.from(new TextEncoder().encode(next),n=>String.fromCharCode(n)).join(''));
+    const w=await fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'CBR discussion input',sha:d.sha,content})});
+    if(!w.ok)throw Error(w.status===409?'conflict':'access');editing=false;await load()
+   }catch(e){msg.textContent=e.message==='conflict'?'会話が更新されました。入力をコピーし、閉じて再度お試しください。':'保存を確認できません。通信とai-debateのContents書き込み権限を確認してください。'}finally{btn.disabled=false}
+  }
+ }
+}
+
 async function showCBR(){
  const raw=await(await get('themes/cbr/session.md')).text();
- if(view!=='cbr'||sheet.open)return;
+ if(view!=='cbr'||sheet.open||editing)return;
  const field=k=>raw.split('\n').find(l=>l.startsWith(k+':'))?.split(':').slice(1).join(':').trim()||'—';
  const number=field('議題'), notes=raw.split('## 直近の要約')[1]?.split('## 今回の発言')[0].trim()||'';
  const body=raw.split('## 今回の発言').at(-1).trim();
  const turns=[...body.matchAll(/^(?:\d{4}-\d{2}-\d{2} +)?(\d\d:\d\d) +(Muse|dot)[｜|：:]([\s\S]*?)(?=^(?:\d{4}-\d{2}-\d{2} +)?\d\d:\d\d +(?:Muse|dot)[｜|：:]|(?![\s\S]))/gmi)];
  const rows=turns.map((m,i)=>bubble({who:m[2],t:m[1],n:i+1,body:m[3].trim()})).join('');
- app.innerHTML='<header><button id="openX">書き出し</button><h1>CBR 改善会議</h1><div class="meta">'+esc(field('日付'))+'　議題 '+esc(number)+'　'+esc(field('状態'))+'</div><div class="meta">次は '+esc(field('手番'))+'　最終記録 '+esc(field('最終枠'))+'</div></header><main><div class="tabs"><span class="tab on">CBR</span><button class="tab" id="video">動画の履歴</button></div>'+(notes?'<div class="concl"><h2>今日のまとめ</h2><p>'+esc(notes)+'</p></div>':'')+(rows||'<div class="concl"><p>'+esc(body||'次の発言を待っています')+'</p></div>')+'</main>';
- by('video').onclick=()=>{view='today';load()};
+ app.innerHTML='<header><button id="openX">書き出し</button><h1>CBR 改善会議</h1><div class="meta">'+esc(field('日付'))+'　議題 '+esc(number)+'　'+esc(field('状態'))+'</div><div class="meta">次は '+esc(field('手番'))+'　最終記録 '+esc(field('最終枠'))+'</div></header><main><div class="tabs"><span class="tab on">CBR</span><button class="tab" id="video">動画の履歴</button></div>'+'<div id="tools"></div><div class="memo">'+['現在の議題','本人コメント','次の議題'].filter(k=>!['—','なし'].includes(field(k))).map(k=>k+'　'+esc(field(k))).join('\n')+'</div>'+(notes?'<div class="concl"><h2>今日のまとめ</h2><p>'+esc(notes)+'</p></div>':'')+(rows||'<div class="concl"><p>'+esc(body||'次の発言を待っています')+'</p></div>')+'</main>';
+ controls(raw,field);by('video').onclick=()=>{editing=false;view='today';load()};
  by('openX').onclick=()=>{selected={md:raw,text:raw,title:'CBR '+field('日付'),concl:notes};by('scope').value='one';sheet.showModal();prepare()};
 }
 
 async function load(){
-  if(sheet.open)return;
+  if(sheet.open||editing)return;
   if(!token)return setup();
   try{
     if(view==="cbr")return await showCBR();
