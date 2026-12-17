@@ -45,10 +45,33 @@ main{padding:14px 14px 0;max-width:640px;margin:auto}
 input{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0a0d12;color:var(--ink);font-size:15px;margin:8px 0}
 button{padding:11px 16px;border-radius:10px;border:0;background:var(--dot);color:#06080C;font-weight:700;font-size:15px;width:100%}
 .err{color:#FF8A8A;font-size:13px}
+#paper{display:none}
+#openX,#sheet button,#scope{font:600 14px system-ui;color:#aeeaff;background:#162536;border:1px solid #344c66;border-radius:13px;min-height:44px;padding:8px 13px}
+#openX,#closeX{float:right}#sheet{margin:auto;width:min(94vw,480px);padding:20px;background:#10141b;color:#eef2f8;border:1px solid #344154;border-radius:22px;max-height:87dvh}
+#sheet::backdrop{background:#000b}#scope,#preview{width:100%;margin:14px 0}#sheet p{color:#bfcbdb;font-size:13px;margin:8px 0}#sheet button{margin:3px}#preview{height:21vh;font:16px/1.6 system-ui;color:inherit;background:#080c12;padding:10px;border:0}
+@page{size:A4;margin:16mm}
+@media print{
+body{padding:0;background:white;color:#152334}#app,#sheet{display:none!important}
+#paper{display:block;font:10pt/1.58 "Hiragino Sans","Noto Sans CJK JP",sans-serif;overflow-wrap:anywhere}
+#paper h2{font-size:17pt;border-bottom:2px solid #177286;margin-bottom:12pt;break-after:avoid}
+#paper section+section{break-before:page}#paper article{white-space:pre-wrap;margin-bottom:10pt;orphans:3;widows:3}
+#paper strong{display:block;font-size:11pt;color:#134861;border-top:1px solid #b0bbc8;padding:5pt 0;break-after:avoid}
+}
 </style>
 </head>
 <body>
 <div id="app"></div>
+<dialog id="sheet" aria-label="議論を書き出す">
+<button id="closeX">閉じる</button><h2>書き出し</h2>
+<select id="scope" aria-label="対象">
+<option value="one">表示中の議論</option><option value="all">動画議論の全履歴</option><option value="summary">これまでの結論</option>
+<option value="session">CBR｜進行メモ</option><option value="daily">CBR｜日報一覧</option><option value="reviews">CBR｜Duetの判断一覧</option><option value="decisions">CBR｜保存済みの全議論</option></select>
+<p id="msg" role="status"></p>
+<div id="output" hidden><button id="pdf">PDF・印刷</button><button id="share">メモに共有</button>
+<button id="copy">全文コピー</button><button id="txt">テキスト保存</button></div>
+<p>PDFは印刷プレビューを広げて共有 →「ファイルに保存」。メモは共有先で「メモ」を選択。</p>
+<textarea id="preview" readonly aria-label="本文"></textarea></dialog>
+<div id="paper"></div>
 <script>
 const REPO="h76cfzz9dm-prog/ai-debate";
 const app=document.getElementById("app");
@@ -90,18 +113,69 @@ function bubble(t){
   return `<div class="msg ${who}"><div class="av ${who}">${who==="Muse"?"M":"d"}</div><div class="bubble"><div class="who">第${t.n}手・${esc(t.who)}・${esc(t.t)}</div>${rows}</div></div>`;
 }
 
+const by=id=>document.getElementById(id), sheet=by('sheet');
+let selected, serial=0, plain='', fileTitle='';
+async function folder(path){
+ const list=await (await get(path)).json();
+ if(!Array.isArray(list)||list.length>=1000)throw Error('limit');
+ return list.map(f=>f.name).sort((a,b)=>a.localeCompare(b,'ja',{numeric:true}));
+}
+async function prepare(){
+ const n=++serial, k=by('scope').value;
+ by('output').hidden=true;by('msg').textContent='読み込み中…';by('preview').value='';
+ const entries=[],root='themes/cbr/';
+ const push=(title,s)=>{if(s.trim())entries.push([title,s.trim()])};
+ const read=async p=>{if(n!==serial)throw Error('cancel');return (await get(p)).text()};
+ try{
+ if(k==='one')push(selected.title,selected.text);
+ else if(k==='summary')push('これまでの結論',selected.concl);
+ else if(k==='all'){
+  for(const f of await folder('logs'))if(/^\d{4}-\d\d-\d\d\.md$/.test(f))push(f.slice(0,-3),await read('logs/'+f));
+  push('進行中の議論と結論',selected.md);
+ }else if(k==='session')push('CBR 進行メモ',await read(root+'session.md'));
+ else{
+  const dir=root+k;
+  for(const f of await folder(dir)){
+   if(k==='decisions'&&/^\d{4}-\d\d-\d\d$/.test(f)){
+    for(const g of await folder(dir+'/'+f))if(/^\d+\.md$/.test(g))push('CBR '+f+' ／ '+g.slice(0,-3),await read(dir+'/'+f+'/'+g));
+   }else if(/^\d{4}-\d\d-\d\d\.md$/.test(f))push('CBR '+f.slice(0,-3),await read(dir+'/'+f));
+  }
+ }
+ if(n!==serial)return;
+ if(!entries.length){by('msg').textContent='保存済みの記録がありません';return}
+ fileTitle='AI討論 '+(k==='one'?selected.title:by('scope').selectedOptions[0].text);
+ const clean=s=>s.replace(/^#{1,6} +/gm,'');
+ plain=entries.map(([t,s])=>t+'\n\n'+clean(s)).join('\n\n────────────\n\n');
+ by('preview').value=plain;
+ by('paper').innerHTML=entries.map(([t,s])=>'<section><h2>'+esc(t)+'</h2>'+s.split(/(?=^## )/m).map(x=>{
+ const lines=x.trim().split('\n'),title=/^## /.test(lines[0])?'<strong>'+esc(clean(lines.shift()))+'</strong>':'';
+ return '<article>'+title+esc(clean(lines.join('\n').trim()))+'</article>';
+ }).join('')+'</section>').join('');
+ by('msg').textContent=entries.length+'件 ／ '+plain.length.toLocaleString()+'文字';
+ by('output').hidden=false;
+ }catch(e){if(n===serial)by('msg').textContent=e.message==='http 404'?'保存先が未作成、または読み取り権限がありません。':'取得できなかったため書き出しを中止しました。再度お試しください。'}
+}
+by('scope').onchange=prepare;
+by('closeX').onclick=()=>sheet.close();
+sheet.onclose=()=>{serial++;by('paper').replaceChildren();plain='';by('preview').value=''};
+by('pdf').onclick=()=>{if(window.print)window.print();else by('msg').textContent='Safariで開いて印刷してください'};
+by('share').onclick=async()=>{try{await navigator.share({title:fileTitle,text:plain})}catch(e){if(e.name!=='AbortError')by('msg').textContent='全文コピーからメモに貼り付けてください'}};
+by('copy').onclick=async()=>{try{await navigator.clipboard.writeText(plain);by('msg').textContent='コピーしました'}catch{by('preview').select();by('msg').textContent='選択した本文をコピーしてください'}};
+by('txt').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',plain],{type:'text/plain;charset=utf-8'}));a.download=fileTitle+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)};
+
 async function load(){
+  if(sheet.open)return;
   if(!token)return setup();
   try{
     const md=await (await get("debate.md")).text();
     const d=parse(md);
     let logs=[];
-    try{logs=(await (await fetch(`https://api.github.com/repos/${REPO}/contents/logs?t=${Date.now()}`,{headers:{Authorization:`Bearer ${token}`}})).json()).filter(f=>f.name.endsWith(".md")).map(f=>f.name.replace(".md","")).sort().reverse()}catch(e){}
-    let list=d.turns, title="今日";
-    if(view!=="today"){list=turns(await (await get(`logs/${view}.md`)).text());title=view}
+    try{logs=(await (await fetch(`https://api.github.com/repos/${REPO}/contents/logs?t=${Date.now()}`,{headers:{Authorization:`Bearer ${token}`}})).json()).filter(f=>/^\d{4}-\d\d-\d\d\.md$/.test(f.name)).map(f=>f.name.replace(".md","")).sort().reverse()}catch(e){}
+    let raw=md,list=d.turns, title="今日";
+    if(view!=="today"){raw=await (await get(`logs/${view}.md`)).text();list=turns(raw);title=view}
     const live=d.head["状態"]==="議論中";
     const next=d.head["手番"]||"";
-    app.innerHTML=`<header><h1>AI討論</h1>
+    app.innerHTML=`<header><button id="openX">書き出し</button><h1>AI討論</h1>
       <div class="meta"><span class="pill ${live?"live":""}">${esc(d.head["状態"]||"-")}</span>
       <span class="turn">次は <span class="av ${/muse/i.test(next)?"Muse":"dot"}">${/muse/i.test(next)?"M":"d"}</span>${esc(next)}</span></div>
       <div class="meta">${esc(d.head["お題"]||"")}</div><div class="meta">読み込み ${new Date().toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"})}</div></header>
@@ -109,6 +183,7 @@ async function load(){
       ${d.concl&&view==="today"?`<div class="concl"><h2>これまでの結論</h2><p>${esc(d.concl)}</p></div>`:""}
       ${list.length?list.map(bubble).join(""):`<div class="empty">${title}の発言はまだありません。<br>Museは毎時00分、dotは毎時30分に書き込みます。</div>`}
       </main>`;
+    by('openX').onclick=()=>{selected={md,text:raw,concl:d.concl,title:title==='今日'?'進行中の議論':title};by('scope').value='one';sheet.showModal();prepare()};
     document.querySelectorAll(".tab").forEach(e=>e.onclick=()=>{view=e.dataset.v;load()});
     if(view==="today")window.scrollTo(0,document.body.scrollHeight);
   }catch(e){
@@ -123,3 +198,4 @@ window.addEventListener("pageshow",()=>{if(token)load()});
 </script>
 </body>
 </html>
+
