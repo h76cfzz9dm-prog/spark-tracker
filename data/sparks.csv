@@ -289,3 +289,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-17T12:23:10+00:00,TMUS,stocktwits_new,,,v1
 2026-12-17T12:23:10+00:00,ASAN,stocktwits_new,,,v1
 2026-12-17T12:23:10+00:00,SHAZ,stocktwits_new,,,v1
+2026-12-17T14:49:19+00:00,WOLF,stocktwits_new,,,v1
+2026-12-17T14:49:19+00:00,JNJ,stocktwits_new,,,v1
+2026-12-17T14:49:19+00:00,KYTX,stocktwits_new,,,v1
+2026-12-17T14:49:19+00:00,BIOA,stocktwits_new,,,v1
+2026-12-17T14:49:19+00:00,IONQ,stocktwits_new,,,v1
