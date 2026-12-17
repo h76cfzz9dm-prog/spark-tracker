@@ -56,10 +56,14 @@
   },
   "tokyo_stale": false,
   "journey": [
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg?v=202612180036",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg?v=202612180036",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg?v=202612180036",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg?v=202612180036"
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-05.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-06.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-07.jpg?v=202612180050",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-08.jpg?v=202612180050"
   ],
   "music_b": {
     "title": "Simony",
