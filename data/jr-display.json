@@ -110,5 +110,40 @@
         "sec": 259
       }
     ]
-  }
+  },
+  "tokyo_events": [
+    {
+      "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
+      "venue": "MIKKAL Gallery",
+      "start": "2026-11-19",
+      "end": "2026-12-21",
+      "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "name": "「curatorʼs vol.7 牡丹靖佳『夜の帳』」",
+      "venue": "GALLERY TAGA 2",
+      "start": "2026-11-19",
+      "end": "2026-12-19",
+      "url": "https://www.tokyoartbeat.com/events/-/Curators-Vol7-Yasuyoshi-Botan-Night-Veil/3616-D940/2026-11-19",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=GALLERY+TAGA+2+%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "name": "たじまひろえ 「檸檬の約束」",
+      "venue": "one room gallery",
+      "start": "2026-11-01",
+      "end": "2026-12-27",
+      "url": "https://www.tokyoartbeat.com/events/-/Hiroe-Tajima-Lemon-Promise/one-room-gallery/2026-11-01",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=one+room+gallery+%E6%9D%B1%E4%BA%AC"
+    }
+  ]
 }
