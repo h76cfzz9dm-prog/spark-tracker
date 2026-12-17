@@ -76,7 +76,7 @@ body{padding:0;background:white;color:#152334}#app,#sheet{display:none!important
 const REPO="h76cfzz9dm-prog/ai-debate";
 const app=document.getElementById("app");
 let token=localStorage.getItem("aiDebateToken")||"";
-let view="today";
+let view="cbr";
 
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 
@@ -131,7 +131,7 @@ async function prepare(){
  else if(k==='summary')push('これまでの結論',selected.concl);
  else if(k==='all'){
   for(const f of await folder('logs'))if(/^\d{4}-\d\d-\d\d\.md$/.test(f))push(f.slice(0,-3),await read('logs/'+f));
-  push('進行中の議論と結論',selected.md);
+  push('動画の議論と結論',await read('debate.md'));
  }else if(k==='session')push('CBR 進行メモ',await read(root+'session.md'));
  else{
   const dir=root+k;
@@ -163,10 +163,24 @@ by('share').onclick=async()=>{try{await navigator.share({title:fileTitle,text:pl
 by('copy').onclick=async()=>{try{await navigator.clipboard.writeText(plain);by('msg').textContent='コピーしました'}catch{by('preview').select();by('msg').textContent='選択した本文をコピーしてください'}};
 by('txt').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF',plain],{type:'text/plain;charset=utf-8'}));a.download=fileTitle+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)};
 
+async function showCBR(){
+ const raw=await(await get('themes/cbr/session.md')).text();
+ if(view!=='cbr'||sheet.open)return;
+ const field=k=>raw.split('\n').find(l=>l.startsWith(k+':'))?.split(':').slice(1).join(':').trim()||'—';
+ const number=field('議題'), notes=raw.split('## 直近の要約')[1]?.split('## 今回の発言')[0].trim()||'';
+ const body=raw.split('## 今回の発言').at(-1).trim();
+ const turns=[...body.matchAll(/^(?:\d{4}-\d{2}-\d{2} +)?(\d\d:\d\d) +(Muse|dot)[｜|：:]([\s\S]*?)(?=^(?:\d{4}-\d{2}-\d{2} +)?\d\d:\d\d +(?:Muse|dot)[｜|：:]|(?![\s\S]))/gmi)];
+ const rows=turns.map((m,i)=>bubble({who:m[2],t:m[1],n:i+1,body:m[3].trim()})).join('');
+ app.innerHTML='<header><button id="openX">書き出し</button><h1>CBR 改善会議</h1><div class="meta">'+esc(field('日付'))+'　議題 '+esc(number)+'　'+esc(field('状態'))+'</div><div class="meta">次は '+esc(field('手番'))+'　最終記録 '+esc(field('最終枠'))+'</div></header><main><div class="tabs"><span class="tab on">CBR</span><button class="tab" id="video">動画の履歴</button></div>'+(notes?'<div class="concl"><h2>今日のまとめ</h2><p>'+esc(notes)+'</p></div>':'')+(rows||'<div class="concl"><p>'+esc(body||'次の発言を待っています')+'</p></div>')+'</main>';
+ by('video').onclick=()=>{view='today';load()};
+ by('openX').onclick=()=>{selected={md:raw,text:raw,title:'CBR '+field('日付'),concl:notes};by('scope').value='one';sheet.showModal();prepare()};
+}
+
 async function load(){
   if(sheet.open)return;
   if(!token)return setup();
   try{
+    if(view==="cbr")return await showCBR();
     const md=await (await get("debate.md")).text();
     const d=parse(md);
     let logs=[];
@@ -179,13 +193,13 @@ async function load(){
       <div class="meta"><span class="pill ${live?"live":""}">${esc(d.head["状態"]||"-")}</span>
       <span class="turn">次は <span class="av ${/muse/i.test(next)?"Muse":"dot"}">${/muse/i.test(next)?"M":"d"}</span>${esc(next)}</span></div>
       <div class="meta">${esc(d.head["お題"]||"")}</div><div class="meta">読み込み ${new Date().toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"})}</div></header>
-      <main><div class="tabs"><span class="tab ${view==="today"?"on":""}" data-v="today">今日</span>${logs.map(l=>`<span class="tab ${view===l?"on":""}" data-v="${l}">${l.slice(5)}</span>`).join("")}</div>
+      <main><div class="tabs"><span class="tab" data-v="cbr">CBR</span><span class="tab ${view==="today"?"on":""}" data-v="today">動画</span>${logs.map(l=>`<span class="tab ${view===l?"on":""}" data-v="${l}">${l.slice(5)}</span>`).join("")}</div>
       ${d.concl&&view==="today"?`<div class="concl"><h2>これまでの結論</h2><p>${esc(d.concl)}</p></div>`:""}
       ${list.length?list.map(bubble).join(""):`<div class="empty">${title}の発言はまだありません。<br>Museは毎時00分、dotは毎時30分に書き込みます。</div>`}
       </main>`;
     by('openX').onclick=()=>{selected={md,text:raw,concl:d.concl,title:title==='今日'?'進行中の議論':title};by('scope').value='one';sheet.showModal();prepare()};
     document.querySelectorAll(".tab").forEach(e=>e.onclick=()=>{view=e.dataset.v;load()});
-    if(view==="today")window.scrollTo(0,document.body.scrollHeight);
+    
   }catch(e){
     if(e.message==="auth"){localStorage.removeItem("aiDebateToken");token="";setup("鍵が使えませんでした。もう一度入れてください。")}
     else app.innerHTML=`<div class="empty">読み込めませんでした（${esc(e.message)}）。少し待って開き直してください。</div>`;
