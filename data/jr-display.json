@@ -56,10 +56,10 @@
   },
   "tokyo_stale": false,
   "journey": [
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg"
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg?v=202612180027",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg?v=202612180027",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg?v=202612180027",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg?v=202612180027"
   ],
   "music_b": {
     "title": "Simony",
