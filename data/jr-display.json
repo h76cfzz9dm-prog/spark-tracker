@@ -60,5 +60,55 @@
     "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-17-03.jpg",
     "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-17-04.jpg",
     "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-17-05.jpg"
-  ]
+  ],
+  "music_b": {
+    "title": "Simony",
+    "artist": "Cult Of The Damned",
+    "date": "2026-04-15",
+    "url": "https://cultofthedamned.bandcamp.com/album/simony",
+    "cover": "https://f4.bcbits.com/img/a0624772015_10.jpg",
+    "source": "Bandcamp",
+    "tracks": [
+      {
+        "name": "EXT. CAR PARK - NIGHT",
+        "sec": 300
+      },
+      {
+        "name": "DEET",
+        "sec": 202
+      },
+      {
+        "name": "MEDICINE MAN",
+        "sec": 195
+      },
+      {
+        "name": "CAPITAL POUND SIGN",
+        "sec": 198
+      },
+      {
+        "name": "CREEKIN",
+        "sec": 243
+      },
+      {
+        "name": "COVENANT",
+        "sec": 233
+      },
+      {
+        "name": "SAPNIN",
+        "sec": 238
+      },
+      {
+        "name": "AND THEN SOME",
+        "sec": 191
+      },
+      {
+        "name": "THE NEXT MOVE",
+        "sec": 300
+      },
+      {
+        "name": "SLUM LAWDS",
+        "sec": 259
+      }
+    ]
+  }
 }
