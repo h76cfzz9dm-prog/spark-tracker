@@ -300,3 +300,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-17T17:29:03+00:00,ANET,stocktwits_new,,,v1
 2026-12-17T17:29:03+00:00,GTBIF,stocktwits_new,,,v1
 2026-12-17T17:29:03+00:00,LKNCY,stocktwits_new,,,v1
+2026-12-17T17:56:31+00:00,INOD,stocktwits_new,,,v1
+2026-12-17T17:56:31+00:00,MGNI,stocktwits_new,,,v1
