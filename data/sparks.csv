@@ -262,3 +262,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-16T23:31:41+00:00,NVDL,stocktwits_new,,,v1
 2026-12-16T23:31:41+00:00,PYPL,stocktwits_new,,,v1
 2026-12-16T23:31:41+00:00,ALM,stocktwits_new,,,v1
+2026-12-17T01:48:02+00:00,ABCL,stocktwits_new,,,v1
+2026-12-17T01:48:02+00:00,ENPH,stocktwits_new,,,v1
