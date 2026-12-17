@@ -51,7 +51,8 @@
     "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
     "source": "Tokyo Art Beat",
     "category": "event",
-    "hours_verified": false
+    "hours_verified": false,
+    "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_stale": false,
   "journey": [
