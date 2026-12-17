@@ -22,5 +22,29 @@
     "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A0%88%E4%BD%90%E7%A5%9E%E7%A4%BE%20%E5%B3%B6%E6%A0%B9%E7%9C%8C%E5%87%BA%E9%9B%B2%E5%B8%82%E4%BD%90%E7%94%B0%E7%94%BA%E9%A0%88%E4%BD%90730",
     "date": "2026-12-18",
     "type": "real"
+  },
+  "2026-12-18-05.jpg": {
+    "name": "雲海の石門とオーロラ",
+    "maps_url": null,
+    "date": "2026-12-18",
+    "type": "fantasy"
+  },
+  "2026-12-18-06.jpg": {
+    "name": "浮遊島と惑星",
+    "maps_url": null,
+    "date": "2026-12-18",
+    "type": "fantasy"
+  },
+  "2026-12-18-07.jpg": {
+    "name": "雲海の石門",
+    "maps_url": null,
+    "date": "2026-12-18",
+    "type": "fantasy"
+  },
+  "2026-12-18-08.jpg": {
+    "name": "巨大樹の森",
+    "maps_url": null,
+    "date": "2026-12-18",
+    "type": "fantasy"
   }
 }
