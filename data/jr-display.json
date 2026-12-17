@@ -7,7 +7,33 @@
     "date": "2026-12-09",
     "url": "https://radiojuicy.bandcamp.com/album/first-impressions",
     "cover": "https://f4.bcbits.com/img/a3974287839_10.jpg",
-    "source": "Bandcamp"
+    "source": "Bandcamp",
+    "tracks": [
+      {
+        "name": "Dadida",
+        "sec": 193
+      },
+      {
+        "name": "The Way I Am",
+        "sec": 223
+      },
+      {
+        "name": "Cocoa",
+        "sec": 158
+      },
+      {
+        "name": "Guitar Court",
+        "sec": 197
+      },
+      {
+        "name": "Station",
+        "sec": 166
+      },
+      {
+        "name": "Jésus",
+        "sec": 194
+      }
+    ]
   },
   "music_stale": false,
   "knowledge": {
