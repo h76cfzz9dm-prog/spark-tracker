@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T02:10:36.308234+09:00",
+  "music": {
+    "title": "First Impressions",
+    "artist": "Keeth",
+    "date": "2026-12-09",
+    "url": "https://radiojuicy.bandcamp.com/album/first-impressions",
+    "cover": "https://f4.bcbits.com/img/a3974287839_10.jpg",
+    "source": "Bandcamp"
+  },
+  "music_stale": false,
+  "knowledge": {
+    "title": "Insentient “cognition”?",
+    "date": "2023-3-4",
+    "url": "https://doi.org/10.51291/2377-7478.1780",
+    "source": "Crossref"
+  },
+  "knowledge_stale": false,
+  "tokyo": {
+    "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
+    "venue": "MIKKAL Gallery",
+    "start": "2026-11-19",
+    "end": "2026-12-21",
+    "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
+    "source": "Tokyo Art Beat",
+    "category": "event",
+    "hours_verified": false
+  },
+  "tokyo_stale": false
+}
