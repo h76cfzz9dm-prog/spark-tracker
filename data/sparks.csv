@@ -273,3 +273,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-17T04:37:43+00:00,ADUR,stocktwits_new,,,v1
 2026-12-17T04:37:43+00:00,P,stocktwits_new,,,v1
 2026-12-17T04:37:43+00:00,FSLR,stocktwits_new,,,v1
+2026-12-17T07:17:18+00:00,ALAB,stocktwits_new,,,v1
+2026-12-17T07:17:18+00:00,FPS,stocktwits_new,,,v1
+2026-12-17T07:17:18+00:00,ARM,stocktwits_new,,,v1
+2026-12-17T07:17:18+00:00,XE,stocktwits_new,,,v1
