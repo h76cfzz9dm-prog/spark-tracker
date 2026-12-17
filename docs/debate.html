@@ -198,7 +198,7 @@ function controls(raw,field){
   by('kind').onchange=list;list()
  };
  by('edit').onclick=()=>{
-  openPane(`<h2>議論に参加</h2><select id="mode"><option value="本人コメント">次の手番に意見を送る</option><option value="次の議題">次の4手の議題を予約</option></select><select hidden id="pick"><option value="">自由入力</option>${options}</select><textarea id="note" maxlength="280" placeholder="確認したいこと、改善案など"></textarea><p>選んだ欄の内容を更新します。読み取り専用の鍵なら、下に書き込み用の鍵を今回だけ入力してください。</p><input type="password" id="writekey" autocomplete="off" placeholder="今回だけ使う鍵（任意）"><button id="saveNote">非公開で保存</button><p role="status" id="response"></p>`);
+  openPane(`<h2>議論に参加</h2><select id="mode"><option value="本人コメント">次の手番に意見を送る</option><option value="次の議題">決着後の議題を予約</option></select><select hidden id="pick"><option value="">自由入力</option>${options}</select><textarea id="note" maxlength="280" placeholder="確認したいこと、改善案など"></textarea><p>選んだ欄の内容を更新します。読み取り専用の鍵なら、下に書き込み用の鍵を今回だけ入力してください。</p><input type="password" id="writekey" autocomplete="off" placeholder="今回だけ使う鍵（任意）"><button id="saveNote">非公開で保存</button><p role="status" id="response"></p>`);
   const init=()=>{by('pick').hidden=by('mode').value==='本人コメント';const x=field(by('mode').value);by('note').value=['なし','—'].includes(x)?'':x};
   by('mode').onchange=init;init();by('pick').onchange=()=>by('note').value=by('pick').value;
   by('saveNote').onclick=async()=>{
