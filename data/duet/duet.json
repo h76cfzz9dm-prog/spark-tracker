@@ -1,773 +1,1883 @@
 {
-  "area": "新宿周辺",
-  "updated_at": "2026-12-17T23:28:22.856160+09:00",
+  "updated_at": "2026-12-17T23:32:42.522037+09:00",
   "backgrounds": {
     "izakaya": "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/duet/izakaya.jpg",
     "restaurant": "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/duet/restaurant.jpg",
     "kissaten": "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/duet/kissaten.jpg"
   },
   "display_rules": {
-    "mon_thu_sun": "各カテゴリ1軒ずつ日替わり（定休日除外、プール一巡まで重複なし）",
-    "fri": "居酒屋20件（定休日除外）",
-    "sat": "喫茶店10件＋個人料理屋10件（定休日除外）",
-    "fetch": "1日3回取得想定"
+    "mon_thu": "weekdayから各カテゴリ1軒ずつ日替わり（23区内、埼玉寄り・千葉寄り除外、練馬可。定休日除外、プール一巡まで重複なし）",
+    "fri": "friday_shinjuku_izakayaからチェーン3件＋個人経営3件（新宿付近、定休日除外、予備から補充）",
+    "sat": "saturdayの喫茶店10件＋個人料理屋10件（定休日除外）",
+    "sun": "weekdayから各1軒",
+    "fetch": "1日3回取得想定",
+    "rating": "rating=元の値、rating_source=出典、rating_normalized=Google換算（食べログは4.3+(値-3.5)*0.8）。表示は元の値と出典推奨"
   },
-  "izakaya": [
-    {
-      "name": "もつ煮込み専門店沼田",
-      "rating": 4.79,
-      "reviews": 29,
-      "address": "東京都新宿区新宿3-6-3 2F",
-      "hours": {
-        "mon": "17:00-23:00",
-        "tue": "17:00-23:00",
-        "wed": "17:00-23:00",
-        "thu": "17:00-23:00",
-        "fri": "17:00-23:00",
-        "sat": "16:00-23:00",
-        "sun": "16:00-23:00"
+  "weekday": {
+    "izakaya": [
+      {
+        "name": "やさいや",
+        "category": "izakaya",
+        "area": "渋谷",
+        "rating": 5.0,
+        "reviews": 18,
+        "rating_source": "google",
+        "rating_normalized": 5.0,
+        "address": "東京都渋谷区渋谷1-25-10",
+        "hours": {
+          "mon": "18:00-00:00",
+          "tue": "18:00-00:00",
+          "wed": "18:00-00:00",
+          "thu": "18:00-00:00",
+          "fri": "18:00-00:00",
+          "sat": "18:00-00:00",
+          "sun": "18:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%95%E3%81%84%E3%82%84%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B71-25-10",
+        "note": "のんべい横丁の小規模店・おばんざい/鴨鍋。places detailsで住所・時間・評価確認（食べログ掲載は18:00-23:00・不定休との情報もあり要確認）。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%81%A4%E7%85%AE%E8%BE%BC%E3%81%BF%E5%B0%82%E9%96%80%E5%BA%97%E6%B2%BC%E7%94%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-6-3%202F",
-      "note": "新宿三丁目・もつ煮込み専門。評価はplaces details。"
-    },
-    {
-      "name": "ささもと 新宿店",
-      "rating": 4.44,
-      "reviews": 16,
-      "address": "東京都新宿区西新宿1-2-7 思い出横丁",
-      "hours": {
-        "mon": "15:30-23:00",
-        "tue": "15:30-23:00",
-        "wed": "15:30-23:00",
-        "thu": "15:30-23:00",
-        "fri": "15:30-23:00",
-        "sat": "15:30-23:00",
-        "sun": null
+      {
+        "name": "もつ煮込み専門店沼田",
+        "category": "izakaya",
+        "area": "新宿三丁目",
+        "rating": 4.79,
+        "reviews": 29,
+        "rating_source": "google",
+        "rating_normalized": 4.79,
+        "address": "東京都新宿区新宿3-6-3 2F",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "16:00-23:00",
+          "sun": "16:00-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%81%A4%E7%85%AE%E8%BE%BC%E3%81%BF%E5%B0%82%E9%96%80%E5%BA%97%E6%B2%BC%E7%94%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-6-3%202F",
+        "note": "小規模・もつ煮込み専門。既存pool.jsonより、評価はplaces details。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%95%E3%82%82%E3%81%A8%20%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-7%20%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
-      "note": "思い出横丁・もつ焼き老舗。評価はplaces details。"
-    },
-    {
-      "name": "鳥園",
-      "rating": 4.14,
-      "reviews": 44,
-      "address": "東京都新宿区西新宿1-2-4",
-      "hours": {
-        "mon": "11:30-23:30",
-        "tue": "11:30-23:30",
-        "wed": "11:30-23:30",
-        "thu": "11:30-23:30",
-        "fri": "11:30-23:45",
-        "sat": "11:30-23:45",
-        "sun": "11:30-23:30"
+      {
+        "name": "居酒屋 にしんば",
+        "category": "izakaya",
+        "area": "下北沢",
+        "rating": 3.53,
+        "reviews": 417,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.32,
+        "address": "東京都世田谷区北沢2-9-20",
+        "hours": {
+          "mon": "16:00-00:00",
+          "tue": "16:00-00:00",
+          "wed": "16:00-00:00",
+          "thu": "16:00-00:00",
+          "fri": "16:00-00:00",
+          "sat": "14:00-00:00",
+          "sun": "14:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%AB%E3%81%97%E3%82%93%E3%81%B0%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-9-20",
+        "note": "老舗・海鮮。特集記事で平日/土日祝の時間と住所確認、定休・ 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E5%9C%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-4",
-      "note": "思い出横丁・焼き鳥。評価はplaces details。"
-    },
-    {
-      "name": "茶茶花",
-      "rating": 3.77,
-      "reviews": 26,
-      "address": "東京都新宿区歌舞伎町1-1-1",
-      "hours": {
-        "mon": "17:00-23:00",
-        "tue": "17:00-23:00",
-        "wed": "17:00-23:00",
-        "thu": "17:00-23:00",
-        "fri": "17:00-23:00",
-        "sat": "12:00-14:30/17:00-23:00",
-        "sun": "12:00-14:30/17:00-22:30"
+      {
+        "name": "青二才",
+        "category": "izakaya",
+        "area": "中野",
+        "rating": 3.52,
+        "reviews": 761,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.32,
+        "address": "東京都中野区中野3-35-7 松井ビル1F",
+        "hours": {
+          "mon": "17:00-01:00",
+          "tue": "17:00-01:00",
+          "wed": "17:00-01:00",
+          "thu": "17:00-01:00",
+          "fri": "17:00-01:00",
+          "sat": "16:00-01:00",
+          "sun": "16:00-01:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E4%BA%8C%E6%89%8D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E3-35-7%20%E6%9D%BE%E4%BA%95%E3%83%93%E3%83%AB1F",
+        "note": "個人・日本酒バル。特集記事で確認、定休・ 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E8%8C%B6%E8%8A%B1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-1-1",
-      "note": "歌舞伎町・おばんざい一軒家。評価はplaces details。"
-    },
-    {
-      "name": "池林房",
-      "rating": 3.46,
-      "reviews": 330,
-      "address": "東京都新宿区新宿3-8-7 吉川新宿ビル1F",
-      "hours": {
-        "mon": null,
-        "tue": "17:00-01:00",
-        "wed": "17:00-01:00",
-        "thu": "17:00-01:00",
-        "fri": "17:00-02:00",
-        "sat": "17:00-02:00",
-        "sun": "17:00-01:00"
+      {
+        "name": "日がさ雨がさ",
+        "category": "izakaya",
+        "area": "四谷三丁目",
+        "rating": 3.51,
+        "reviews": 257,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.31,
+        "address": "東京都新宿区四谷3-9-11 四谷シンコービル7F",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "17:00-23:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E3%81%8C%E3%81%95%E9%9B%A8%E3%81%8C%E3%81%95%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E5%9B%9B%E8%B0%B73-9-11%20%E5%9B%9B%E8%B0%B7%E3%82%B7%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%93%E3%83%AB7F",
+        "note": "個人・日本酒バー/そば。食べログ（店更新）で確認、月に数回月曜休あり。 評価は食べログ。"
       },
-      "closed_days": [
-        "mon"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%A0%E6%9E%97%E6%88%BF%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-8-7%20%E5%90%89%E5%B7%9D%E6%96%B0%E5%AE%BF%E3%83%93%E3%83%AB1F",
-      "note": "新宿三丁目・老舗居酒屋。評価は食べログ検索結果。"
-    },
-    {
-      "name": "もつ焼き ウッチャン 新宿思い出横丁",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区西新宿1-2-7 穂波ビル",
-      "hours": {
-        "mon": "16:00-23:00",
-        "tue": "16:00-23:00",
-        "wed": "16:00-23:00",
-        "thu": "16:00-23:00",
-        "fri": "16:00-23:00",
-        "sat": "16:00-23:00",
-        "sun": "16:00-23:00"
+      {
+        "name": "酒場 ふくろ",
+        "category": "izakaya",
+        "area": "池袋",
+        "rating": 3.49,
+        "reviews": 953,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都豊島区西池袋1-14-2 1F・2F・3F",
+        "hours": {
+          "mon": "08:30-23:00",
+          "tue": "08:30-23:00",
+          "wed": "08:30-23:00",
+          "thu": "08:30-23:00",
+          "fri": "08:30-23:00",
+          "sat": "08:30-23:00",
+          "sun": "12:00-19:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92%E5%A0%B4%20%E3%81%B5%E3%81%8F%E3%82%8D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E8%A5%BF%E6%B1%A0%E8%A2%8B1-14-2%201F%E3%83%BB2F%E3%83%BB3F",
+        "note": "昭和28年創業の老舗大衆酒場・個人店。食べログで住所・営業時間・評価確認。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%81%A4%E7%84%BC%E3%81%8D%20%E3%82%A6%E3%83%83%E3%83%81%E3%83%A3%E3%83%B3%20%E6%96%B0%E5%AE%BF%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-7%20%E7%A9%82%E6%B3%A2%E3%83%93%E3%83%AB",
-      "note": "思い出横丁・もつ焼き。定休日なし(食べログ)。"
-    },
-    {
-      "name": "カブト",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区西新宿1-2-11 思い出横丁",
-      "hours": {
-        "mon": "13:00-20:00",
-        "tue": "13:00-20:00",
-        "wed": "13:00-20:00",
-        "thu": "13:00-20:00",
-        "fri": "13:00-20:00",
-        "sat": "12:00-20:00",
-        "sun": null
+      {
+        "name": "居酒屋 越川",
+        "category": "izakaya",
+        "area": "阿佐ヶ谷",
+        "rating": 3.48,
+        "reviews": 316,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都杉並区阿佐ヶ谷南3-37-5 米倉ビル1F",
+        "hours": {
+          "mon": null,
+          "tue": "16:30-02:00",
+          "wed": "16:30-02:00",
+          "thu": "16:30-02:00",
+          "fri": "16:30-02:00",
+          "sat": "16:30-02:00",
+          "sun": "16:30-00:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E8%B6%8A%E5%B7%9D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%98%BF%E4%BD%90%E3%83%B6%E8%B0%B7%E5%8D%973-37-5%20%E7%B1%B3%E5%80%89%E3%83%93%E3%83%AB1F",
+        "note": "個人・昭和風居酒屋。特集記事で火〜土/日の時間確認、 評価は食べログ。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%96%E3%83%88%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-11%20%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
-      "note": "思い出横丁・うなぎ串焼き老舗。"
-    },
-    {
-      "name": "きくや",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区西新宿1-2-4",
-      "hours": {
-        "mon": "15:00-23:30",
-        "tue": "15:00-23:30",
-        "wed": "15:00-23:30",
-        "thu": "15:00-23:30",
-        "fri": "15:00-23:30",
-        "sat": "15:00-23:30",
-        "sun": "15:00-23:30"
+      {
+        "name": "竹子",
+        "category": "izakaya",
+        "area": "神楽坂",
+        "rating": 3.43,
+        "reviews": 577,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.24,
+        "address": "東京都新宿区神楽坂2-9",
+        "hours": {
+          "mon": "17:00-23:30",
+          "tue": "17:00-23:30",
+          "wed": "17:00-23:30",
+          "thu": "17:00-23:30",
+          "fri": "17:00-04:00",
+          "sat": "17:00-23:30",
+          "sun": "17:00-23:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%AB%B9%E5%AD%90%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%A5%9E%E6%A5%BD%E5%9D%822-9",
+        "note": "個人・コスパ系。特集記事で確認、定休・ 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8D%E3%81%8F%E3%82%84%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-4",
-      "note": "思い出横丁・もつ焼き。不定休。"
-    },
-    {
-      "name": "串焼BISTRO 福みみ 新宿店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-9-5 ゴールドビル2F",
-      "hours": {
-        "mon": "16:30-23:15",
-        "tue": "16:30-23:15",
-        "wed": "16:30-23:15",
-        "thu": "16:30-23:15",
-        "fri": "16:30-23:15",
-        "sat": "16:30-23:15",
-        "sun": "16:30-23:15"
+      {
+        "name": "魚真",
+        "category": "izakaya",
+        "area": "恵比寿",
+        "rating": 3.37,
+        "reviews": 780,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.2,
+        "address": "東京都渋谷区恵比寿南1-2-9 小林ビルB1F",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "17:00-23:00",
+          "sun": "17:00-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E7%9C%9F%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%81%B5%E6%AF%94%E5%AF%BF%E5%8D%971-2-9%20%E5%B0%8F%E6%9E%97%E3%83%93%E3%83%ABB1F",
+        "note": "魚屋母体の海鮮居酒屋。特集記事で時間・住所確認、曜日別定休未確認のため全曜日同時間で掲載。 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B2%E7%84%BCBISTRO%20%E7%A6%8F%E3%81%BF%E3%81%BF%20%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-9-5%20%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89%E3%83%93%E3%83%AB2F",
-      "note": "新宿三丁目・串焼き。不定休。"
-    },
-    {
-      "name": "日々晴々 新宿三丁目店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-6-9 山口ビル",
-      "hours": {
-        "mon": "17:00-23:00",
-        "tue": "17:00-23:00",
-        "wed": "17:00-23:00",
-        "thu": "17:00-23:00",
-        "fri": "17:00-23:00",
-        "sat": "15:00-23:00",
-        "sun": "15:00-23:00"
+      {
+        "name": "居酒屋 三茶一◯一",
+        "category": "izakaya",
+        "area": "三軒茶屋",
+        "rating": 3.16,
+        "reviews": 42,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.03,
+        "address": "東京都世田谷区太子堂3-14-4",
+        "hours": {
+          "mon": null,
+          "tue": "15:00-00:00",
+          "wed": "15:00-00:00",
+          "thu": "15:00-00:00",
+          "fri": "15:00-00:00",
+          "sat": "15:00-00:00",
+          "sun": "14:00-22:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E4%B8%89%E8%8C%B6%E4%B8%80%E2%97%AF%E4%B8%80%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%A4%AA%E5%AD%90%E5%A0%823-14-4",
+        "note": "個人・おでん/日本酒。places detailsで確認、 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%97%A5%E3%80%85%E6%99%B4%E3%80%85%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-6-9%20%E5%B1%B1%E5%8F%A3%E3%83%93%E3%83%AB",
-      "note": "新宿三丁目・寿司居酒屋。"
-    },
-    {
-      "name": "大衆酒場 新宿 春田屋",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-21-3",
-      "hours": {
-        "mon": "12:00-23:30",
-        "tue": "12:00-23:30",
-        "wed": "12:00-23:30",
-        "thu": "12:00-23:30",
-        "fri": "12:00-23:30",
-        "sat": "11:00-23:30",
-        "sun": "11:00-23:30"
+      {
+        "name": "居酒屋るるる",
+        "category": "izakaya",
+        "area": "幡ヶ谷",
+        "rating": 3.15,
+        "reviews": 24,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.02,
+        "address": "東京都渋谷区幡ヶ谷2-8-15 KODAビル102",
+        "hours": {
+          "mon": "17:00-00:00",
+          "tue": "17:00-00:00",
+          "wed": "17:00-00:00",
+          "thu": "17:00-00:00",
+          "fri": "17:00-00:00",
+          "sat": "17:00-00:00",
+          "sun": "17:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%82%8B%E3%82%8B%E3%82%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%B9%A1%E3%83%B6%E8%B0%B72-8-15%20KODA%E3%83%93%E3%83%AB102",
+        "note": "個人・串カツ等。places detailsで確認、 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%20%E6%96%B0%E5%AE%BF%20%E6%98%A5%E7%94%B0%E5%B1%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-21-3",
-      "note": "新宿東口・大衆酒場/立ち飲み。定休日なし。"
-    },
-    {
-      "name": "わらやき屋 新宿",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-15-11 アドホック新宿ビル8F",
-      "hours": {
-        "mon": "17:00-23:00",
-        "tue": "17:00-23:00",
-        "wed": "17:00-23:00",
-        "thu": "17:00-23:00",
-        "fri": "17:00-23:00",
-        "sat": "15:00-23:00",
-        "sun": "15:00-23:00"
+      {
+        "name": "カドヤ",
+        "category": "izakaya",
+        "area": "高円寺",
+        "rating": 3.12,
+        "reviews": 14,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.0,
+        "address": "東京都杉並区高円寺北2-20-4 カメタビル1F",
+        "hours": {
+          "mon": "17:30-02:00",
+          "tue": "17:30-02:00",
+          "wed": "17:30-02:00",
+          "thu": "17:30-02:00",
+          "fri": "17:30-02:00",
+          "sat": "17:30-02:00",
+          "sun": "17:30-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%89%E3%83%A4%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%AB%98%E5%86%86%E5%AF%BA%E5%8C%972-20-4%20%E3%82%AB%E3%83%A1%E3%82%BF%E3%83%93%E3%83%AB1F",
+        "note": "個人・串焼き、無休。特集記事で確認、 評価は食べログ（掲載保留表示あり、営業は特集記事で確認）。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%8F%E3%82%89%E3%82%84%E3%81%8D%E5%B1%8B%20%E6%96%B0%E5%AE%BF%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-15-11%20%E3%82%A2%E3%83%89%E3%83%9B%E3%83%83%E3%82%AF%E6%96%B0%E5%AE%BF%E3%83%93%E3%83%AB8F",
-      "note": "新宿三丁目・藁焼き(かつお等)。定休日無。"
-    },
-    {
-      "name": "やまと楽",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-5-4 レインボーヴィレッジ4F",
-      "hours": {
-        "mon": "11:00-15:00/17:00-22:00",
-        "tue": "11:00-15:00/17:00-22:00",
-        "wed": "17:00-22:00",
-        "thu": "11:00-15:00/17:00-22:00",
-        "fri": "11:00-15:00/17:00-22:00",
-        "sat": "11:00-15:00/17:00-22:00",
-        "sun": "11:00-15:00/17:00-22:00"
+      {
+        "name": "鶏料理酒場 あほうどり",
+        "category": "izakaya",
+        "area": "明大前",
+        "rating": 3.11,
+        "reviews": 55,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.99,
+        "address": "東京都世田谷区松原2-28-20 サンクレール1F",
+        "hours": {
+          "mon": "17:00-00:00",
+          "tue": "17:00-00:00",
+          "wed": "17:00-00:00",
+          "thu": "17:00-00:00",
+          "fri": "17:00-00:00",
+          "sat": "15:00-00:00",
+          "sun": "15:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%B6%8F%E6%96%99%E7%90%86%E9%85%92%E5%A0%B4%20%E3%81%82%E3%81%BB%E3%81%86%E3%81%A9%E3%82%8A%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E6%9D%BE%E5%8E%9F2-28-20%20%E3%82%B5%E3%83%B3%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%AB1F",
+        "note": "個人・鶏料理。不定休。食べログで確認、 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%84%E3%81%BE%E3%81%A8%E6%A5%BD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-5-4%20%E3%83%AC%E3%82%A4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%B4%E3%82%A3%E3%83%AC%E3%83%83%E3%82%B84F",
-      "note": "新宿三丁目・和食。水曜ランチ休み(夜営業)。"
-    },
-    {
-      "name": "丸安水産 新宿店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-35-9 永和商事ビル2F",
-      "hours": {
-        "mon": "12:00-00:00",
-        "tue": "12:00-00:00",
-        "wed": "12:00-00:00",
-        "thu": "12:00-00:00",
-        "fri": "12:00-02:00",
-        "sat": "12:00-01:00",
-        "sun": "12:00-00:00"
+      {
+        "name": "さかなの寄り処 てとら",
+        "category": "izakaya",
+        "area": "桜上水",
+        "rating": 3.07,
+        "reviews": 21,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.96,
+        "address": "東京都杉並区下高井戸1-19-7",
+        "hours": {
+          "mon": null,
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "17:00-23:00",
+          "sun": null
+        },
+        "closed_days": [
+          "mon",
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%8B%E3%81%AA%E3%81%AE%E5%AF%84%E3%82%8A%E5%87%A6%20%E3%81%A6%E3%81%A8%E3%82%89%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E4%B8%8B%E9%AB%98%E4%BA%95%E6%88%B81-19-7",
+        "note": "個人・魚中心。食べログで住所・営業時間・定休確認、 評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B8%E5%AE%89%E6%B0%B4%E7%94%A3%20%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-35-9%20%E6%B0%B8%E5%92%8C%E5%95%86%E4%BA%8B%E3%83%93%E3%83%AB2F",
-      "note": "新宿東南口・海鮮居酒屋。年中無休。"
-    },
-    {
-      "name": "トロ匠 新宿三丁目店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-7-5 新宿リカケイビル1F",
-      "hours": {
-        "mon": "12:00-05:00",
-        "tue": "12:00-05:00",
-        "wed": "12:00-05:00",
-        "thu": "12:00-05:00",
-        "fri": "12:00-05:00",
-        "sat": "12:00-05:00",
-        "sun": "12:00-05:00"
+      {
+        "name": "居酒屋山ちゃん",
+        "category": "izakaya",
+        "area": "千歳烏山",
+        "rating": 3.8,
+        "reviews": 10,
+        "rating_source": "google",
+        "rating_normalized": 3.8,
+        "address": "東京都世田谷区南烏山6-29-2",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "17:00-23:00",
+          "sun": "17:00-21:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E5%B1%B1%E3%81%A1%E3%82%83%E3%82%93%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8D%97%E7%83%8F%E5%B1%B16-29-2",
+        "note": "個人・小規模。places detailsで住所・営業時間確認、 評価はGoogle（FooTinder経由確認）。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E5%8C%A0%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-7-5%20%E6%96%B0%E5%AE%BF%E3%83%AA%E3%82%AB%E3%82%B1%E3%82%A4%E3%83%93%E3%83%AB1F",
-      "note": "新宿三丁目・鮮魚/レモンサワー。定休日無し。"
-    },
-    {
-      "name": "新宿 今井屋本店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-33-10 新宿モリエールビルB1F",
-      "hours": {
-        "mon": "17:00-23:00",
-        "tue": "17:00-23:00",
-        "wed": "17:00-23:00",
-        "thu": "17:00-23:00",
-        "fri": "17:00-23:00",
-        "sat": "11:30-14:30/17:00-23:00",
-        "sun": "11:30-14:30/17:00-23:00"
+      {
+        "name": "居酒屋 海 笹塚店",
+        "category": "izakaya",
+        "area": "笹塚",
+        "rating": 3.41,
+        "reviews": 2,
+        "rating_source": "ekiten",
+        "rating_normalized": 3.41,
+        "address": "東京都渋谷区笹塚2-16-4 アロービル",
+        "hours": {
+          "mon": "17:00-05:00",
+          "tue": "17:00-05:00",
+          "wed": null,
+          "thu": "17:00-05:00",
+          "fri": "17:00-05:00",
+          "sat": "17:00-05:00",
+          "sun": "17:00-05:00"
+        },
+        "closed_days": [
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%20%E6%B5%B7%20%E7%AC%B9%E5%A1%9A%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%AC%B9%E5%A1%9A2-16-4%20%E3%82%A2%E3%83%AD%E3%83%BC%E3%83%93%E3%83%AB",
+        "note": "小規模・海鮮。places detailsで確認（水曜掲載なし）、 食べログ/Google集計評価確認できずエキテン評価を採用（換算はそのまま）。"
+      }
+    ],
+    "kissaten": [
+      {
+        "name": "カフェ・ド・ランブル",
+        "category": "kissaten",
+        "area": "銀座",
+        "rating": 3.77,
+        "reviews": 1335,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.52,
+        "address": "東京都中央区銀座8-10-15 SBM BLDG 1F",
+        "hours": {
+          "mon": null,
+          "tue": "11:00-20:00",
+          "wed": "11:00-20:00",
+          "thu": "11:00-20:00",
+          "fri": "11:00-20:00",
+          "sat": "11:00-20:00",
+          "sun": "11:00-18:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E5%A4%AE%E5%8C%BA%E9%8A%80%E5%BA%A78-10-15%20SBM%20BLDG%201F",
+        "note": "1948年創業のコーヒー専門店、食べログ喫茶店百名店2026。営業時間は食べログとplaces detailsで一致、評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%20%E4%BB%8A%E4%BA%95%E5%B1%8B%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-33-10%20%E6%96%B0%E5%AE%BF%E3%83%A2%E3%83%AA%E3%82%A8%E3%83%BC%E3%83%AB%E3%83%93%E3%83%ABB1F",
-      "note": "新宿三丁目・焼き鳥。定休日なし。"
-    },
-    {
-      "name": "御苑 炉庵",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿2-9-20 問川ビル1F",
-      "hours": {
-        "mon": "11:30-14:30/17:30-22:45",
-        "tue": "11:30-14:30/17:30-22:45",
-        "wed": "11:30-14:30/17:30-22:45",
-        "thu": "11:30-14:30/17:30-22:45",
-        "fri": "11:30-14:30/17:30-22:45",
-        "sat": "17:30-22:45",
-        "sun": null
+      {
+        "name": "ラドリオ",
+        "category": "kissaten",
+        "area": "神保町",
+        "rating": 3.71,
+        "reviews": 1262,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.47,
+        "address": "東京都千代田区神田神保町1-3",
+        "hours": {
+          "mon": "11:30-22:30",
+          "tue": null,
+          "wed": "11:30-22:30",
+          "thu": "11:30-22:30",
+          "fri": "11:30-22:30",
+          "sat": "12:00-19:00",
+          "sun": "12:00-19:00"
+        },
+        "closed_days": [
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%89%E3%83%AA%E3%82%AA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8D%83%E4%BB%A3%E7%94%B0%E5%8C%BA%E7%A5%9E%E7%94%B0%E7%A5%9E%E4%BF%9D%E7%94%BA1-3",
+        "note": "1949年創業、ウィンナ・コーヒー発祥とされる老舗喫茶、食べログ喫茶店百名店2026。評価・営業時間は食べログ。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E8%8B%91%20%E7%82%89%E5%BA%B5%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF2-9-20%20%E5%95%8F%E5%B7%9D%E3%83%93%E3%83%AB1F",
-      "note": "新宿御苑前・炉端/日本料理。日祝定休。"
-    },
-    {
-      "name": "酒場845",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-10-5",
-      "hours": {
-        "mon": "13:00-02:00",
-        "tue": "13:00-02:00",
-        "wed": "13:00-02:00",
-        "thu": "13:00-02:00",
-        "fri": "13:00-02:00",
-        "sat": "13:00-02:00",
-        "sun": "13:00-00:00"
+      {
+        "name": "トロワ・シャンブル",
+        "category": "kissaten",
+        "area": "下北沢",
+        "rating": 3.7,
+        "reviews": 880,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.46,
+        "address": "東京都世田谷区代沢5-36-14 湯浅ビル2F",
+        "hours": {
+          "mon": "09:30-20:00",
+          "tue": "09:30-20:00",
+          "wed": "09:30-20:00",
+          "thu": "09:30-20:00",
+          "fri": "09:30-20:00",
+          "sat": "09:30-20:00",
+          "sun": "09:30-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%AD%E3%83%AF%E3%83%BB%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%96%E3%83%AB%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E4%BB%A3%E6%B2%A25-36-14%20%E6%B9%AF%E6%B5%85%E3%83%93%E3%83%AB2F",
+        "note": "1980年創業、食べログ喫茶店百名店2026。全席喫煙可。評価・営業時間は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%85%92%E5%A0%B4845%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-10-5",
-      "note": "新宿三丁目・おでんと日本酒。"
-    },
-    {
-      "name": "樽一 新宿本店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区歌舞伎町1-2-9 シタディーンセントラル新宿東京B1F",
-      "hours": {
-        "mon": "17:00-22:00",
-        "tue": "17:00-22:00",
-        "wed": "17:00-22:00",
-        "thu": "17:00-22:00",
-        "fri": "17:00-22:00",
-        "sat": "17:00-22:00",
-        "sun": null
+      {
+        "name": "ローヤル珈琲店 本店",
+        "category": "kissaten",
+        "area": "浅草",
+        "rating": 3.68,
+        "reviews": 1132,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.44,
+        "address": "東京都台東区浅草1-39-7",
+        "hours": {
+          "mon": "08:00-19:00",
+          "tue": "08:00-19:00",
+          "wed": "08:00-19:00",
+          "thu": "08:00-19:00",
+          "fri": "08:00-19:00",
+          "sat": "08:00-20:00",
+          "sun": "08:00-19:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%83%BC%E3%83%A4%E3%83%AB%E7%8F%88%E7%90%B2%E5%BA%97%20%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E6%B5%85%E8%8D%891-39-7",
+        "note": "1962年創業と紹介される老舗純喫茶、食べログ喫茶店百名店2026。評価・営業時間は食べログ。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%BD%E4%B8%80%20%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-2-9%20%E3%82%B7%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E6%96%B0%E5%AE%BF%E6%9D%B1%E4%BA%ACB1F",
-      "note": "歌舞伎町・鯨/日本酒の老舗居酒屋。やきとんまるやは新宿店確認できず差替。"
-    },
-    {
-      "name": "番番",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区西新宿1-4-17 宝徳ビルB1F,4F",
-      "hours": {
-        "mon": null,
-        "tue": "17:00-22:30",
-        "wed": "17:00-22:30",
-        "thu": "17:00-22:30",
-        "fri": "17:00-22:30",
-        "sat": "17:00-22:30",
-        "sun": "17:00-22:30"
+      {
+        "name": "珈琲亭 七つ森",
+        "category": "kissaten",
+        "area": "高円寺",
+        "rating": 3.66,
+        "reviews": 707,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.43,
+        "address": "東京都杉並区高円寺南2-20-20",
+        "hours": {
+          "mon": "10:30-23:00",
+          "tue": "10:30-23:00",
+          "wed": "10:30-23:00",
+          "thu": "10:30-23:00",
+          "fri": "10:30-23:00",
+          "sat": "10:30-23:00",
+          "sun": "10:30-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E4%BA%AD%20%E4%B8%83%E3%81%A4%E6%A3%AE%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%AB%98%E5%86%86%E5%AF%BA%E5%8D%972-20-20",
+        "note": "1978年創業、食べログ喫茶店百名店2026。営業時間はるるぶ(無休)。最寄りは新高円寺も近い。"
       },
-      "closed_days": [
-        "mon"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%95%AA%E7%95%AA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-4-17%20%E5%AE%9D%E5%BE%B3%E3%83%93%E3%83%ABB1F%2C4F",
-      "note": "西新宿・焼き鳥。歌舞伎町店に閉店情報があったため西新宿店を採用。"
-    }
-  ],
-  "kissaten": [
-    {
-      "name": "珈琲貴族エジンバラ",
-      "rating": 3.71,
-      "reviews": 1919,
-      "address": "東京都新宿区新宿3-2-4 新宿M&Eスクエアビル2F",
-      "hours": {
-        "mon": "00:00-24:00",
-        "tue": "00:00-24:00",
-        "wed": "00:00-24:00",
-        "thu": "00:00-24:00",
-        "fri": "00:00-24:00",
-        "sat": "00:00-24:00",
-        "sun": "00:00-24:00"
+      {
+        "name": "ギャラン",
+        "category": "kissaten",
+        "area": "上野",
+        "rating": 3.58,
+        "reviews": 1372,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.36,
+        "address": "東京都台東区上野6-14-4 2F",
+        "hours": {
+          "mon": "09:00-22:30",
+          "tue": "09:00-22:30",
+          "wed": "09:00-22:30",
+          "thu": "09:00-22:30",
+          "fri": "09:00-22:30",
+          "sat": "09:00-22:30",
+          "sun": "09:00-22:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-14-4%202F",
+        "note": "1977年創業の昭和レトロ純喫茶。食べログ(2026/09更新)で確認、8時開始とする掲載もあり要確認。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E8%B2%B4%E6%97%8F%E3%82%A8%E3%82%B8%E3%83%B3%E3%83%90%E3%83%A9%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-2-4%20%E6%96%B0%E5%AE%BFM%26E%E3%82%B9%E3%82%AF%E3%82%A8%E3%82%A2%E3%83%93%E3%83%AB2F",
-      "note": "1975年創業、24時間営業、食べログ喫茶店百名店2026。評価・営業時間は食べログで確認。"
-    },
-    {
-      "name": "自家焙煎珈琲 凡",
-      "rating": 3.7,
-      "reviews": 1158,
-      "address": "東京都新宿区新宿3-23-1 都里一ビルB1F",
-      "hours": {
-        "mon": "12:30-18:00",
-        "tue": "12:30-18:00",
-        "wed": "12:30-18:00",
-        "thu": "12:30-18:00",
-        "fri": "12:30-18:00",
-        "sat": "12:30-18:00",
-        "sun": "12:30-18:00"
+      {
+        "name": "喫茶gion",
+        "category": "kissaten",
+        "area": "阿佐ヶ谷",
+        "rating": 3.58,
+        "reviews": 614,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.36,
+        "address": "東京都杉並区阿佐谷北1-3-3 川染ビル1F",
+        "hours": {
+          "mon": "09:00-23:30",
+          "tue": "09:00-23:30",
+          "wed": "09:00-23:30",
+          "thu": "09:00-23:30",
+          "fri": "09:00-00:30",
+          "sat": "09:00-00:30",
+          "sun": "09:00-23:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6gion%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%98%BF%E4%BD%90%E8%B0%B7%E5%8C%971-3-3%20%E5%B7%9D%E6%9F%93%E3%83%93%E3%83%AB1F",
+        "note": "1980年創業、ブランコ席とクリームソーダ。営業時間は食べログ直近更新。無休。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E7%8F%88%E7%90%B2%20%E5%87%A1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-23-1%20%E9%83%BD%E9%87%8C%E4%B8%80%E3%83%93%E3%83%ABB1F",
-      "note": "1985年創業、食べログ喫茶店百名店2026。評価・営業時間は食べログで確認。紀伊國屋ビルにも別店舗あり。"
-    },
-    {
-      "name": "名曲・珈琲 新宿らんぶる",
-      "rating": 3.61,
-      "reviews": 1304,
-      "address": "東京都新宿区新宿3-31-3 1F・B1F",
-      "hours": {
-        "mon": "09:30-23:00",
-        "tue": "09:30-23:00",
-        "wed": "09:30-23:00",
-        "thu": "09:30-23:00",
-        "fri": "09:30-23:00",
-        "sat": "09:30-23:00",
-        "sun": "09:30-23:00"
+      {
+        "name": "トンボロ",
+        "category": "kissaten",
+        "area": "神楽坂",
+        "rating": 3.58,
+        "reviews": 426,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.36,
+        "address": "東京都新宿区神楽坂6-16",
+        "hours": {
+          "mon": "11:00-18:00",
+          "tue": "11:00-18:00",
+          "wed": null,
+          "thu": null,
+          "fri": "11:00-18:00",
+          "sat": "13:00-18:00",
+          "sun": "13:00-18:00"
+        },
+        "closed_days": [
+          "wed",
+          "thu"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%B3%E3%83%9C%E3%83%AD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%A5%9E%E6%A5%BD%E5%9D%826-16",
+        "note": "古民家の昭和レトロ喫茶、プリン。評価・営業時間は食べログ。現金のみとの情報あり。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E3%83%BB%E7%8F%88%E7%90%B2%20%E6%96%B0%E5%AE%BF%E3%82%89%E3%82%93%E3%81%B6%E3%82%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-31-3%201F%E3%83%BBB1F",
-      "note": "1950年創業の名曲喫茶、地下大空間。評価は食べログ、営業時間は食べログ/るるぶで確認（年末年始休業あり）。"
-    },
-    {
-      "name": "珈琲西武 本店",
-      "rating": 3.59,
-      "reviews": 674,
-      "address": "東京都新宿区歌舞伎町1-6-12 ハナミチTOKYO歌舞伎町2F",
-      "hours": {
-        "mon": "11:00-23:30",
-        "tue": "11:00-23:30",
-        "wed": "11:00-23:30",
-        "thu": "11:00-23:30",
-        "fri": "11:00-23:30",
-        "sat": "11:00-23:30",
-        "sun": "11:00-23:00"
+      {
+        "name": "スプーンハウス",
+        "category": "kissaten",
+        "area": "明大前",
+        "rating": 3.47,
+        "reviews": 202,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都世田谷区松原2-29-18",
+        "hours": {
+          "mon": "11:30-20:00",
+          "tue": null,
+          "wed": null,
+          "thu": "11:30-20:00",
+          "fri": "11:30-20:00",
+          "sat": "11:30-20:00",
+          "sun": "11:30-20:00"
+        },
+        "closed_days": [
+          "tue",
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%83%97%E3%83%BC%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E6%9D%BE%E5%8E%9F2-29-18",
+        "note": "マスター一人で切り盛り、銅板焼きホットケーキ。途中休憩ありとの口コミ。評価・営業時間は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E8%A5%BF%E6%AD%A6%20%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-6-12%20%E3%83%8F%E3%83%8A%E3%83%9F%E3%83%81TOKYO%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA2F",
-      "note": "1964年創業、2023年に歌舞伎町へ移転。評価・営業時間は食べログで確認。"
-    },
-    {
-      "name": "素多亜",
-      "rating": 3.55,
-      "reviews": 255,
-      "address": "東京都新宿区新宿3-17-24 スタービルB1F",
-      "hours": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": "14:00-19:00",
-        "sun": "14:00-19:00"
+      {
+        "name": "純喫茶ジンガロ",
+        "category": "kissaten",
+        "area": "中野",
+        "rating": 3.48,
+        "reviews": 221,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都中野区中野5-52-15 中野ブロードウェイ2F",
+        "hours": {
+          "mon": "12:00-19:00",
+          "tue": null,
+          "wed": "12:00-19:00",
+          "thu": "12:00-19:00",
+          "fri": "12:00-19:00",
+          "sat": "12:00-20:00",
+          "sun": "12:00-20:00"
+        },
+        "closed_days": [
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%94%E5%96%AB%E8%8C%B6%E3%82%B8%E3%83%B3%E3%82%AC%E3%83%AD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E5-52-15%20%E4%B8%AD%E9%87%8E%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A42F",
+        "note": "村上隆プロデュースの純喫茶テーマ店。営業時間は食べログ2026/03お店更新。"
       },
-      "closed_days": [
-        "mon",
-        "tue",
-        "wed",
-        "thu",
-        "fri"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%A0%E5%A4%9A%E4%BA%9C%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-17-24%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%93%E3%83%ABB1F",
-      "note": "土日午後のみ営業の炭火焙煎喫茶。places detailsと食べログで営業時間・評価を確認。"
-    },
-    {
-      "name": "但馬屋珈琲店 本店",
-      "rating": 3.54,
-      "reviews": 830,
-      "address": "東京都新宿区西新宿1-2-6 1F・2F",
-      "hours": {
-        "mon": "10:00-23:00",
-        "tue": "10:00-23:00",
-        "wed": "10:00-23:00",
-        "thu": "10:00-23:00",
-        "fri": "10:00-23:00",
-        "sat": "10:00-23:00",
-        "sun": "10:00-23:00"
+      {
+        "name": "ジャズ喫茶マサコ",
+        "category": "kissaten",
+        "area": "下北沢",
+        "rating": 3.45,
+        "reviews": 143,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.26,
+        "address": "東京都世田谷区北沢2-31-2 大久ビル2F",
+        "hours": {
+          "mon": "12:00-22:00",
+          "tue": "12:00-22:00",
+          "wed": "12:00-22:00",
+          "thu": null,
+          "fri": "12:00-22:00",
+          "sat": "12:00-22:00",
+          "sun": "12:00-22:00"
+        },
+        "closed_days": [
+          "thu"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A3%E3%82%BA%E5%96%AB%E8%8C%B6%E3%83%9E%E3%82%B5%E3%82%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-31-2%20%E5%A4%A7%E4%B9%85%E3%83%93%E3%83%AB2F",
+        "note": "1953年創業・2020年復活の伝説的ジャズ喫茶。評価・営業時間は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BD%86%E9%A6%AC%E5%B1%8B%E7%8F%88%E7%90%B2%E5%BA%97%20%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-6%201F%E3%83%BB2F",
-      "note": "新宿西口・思い出横丁角の自家焙煎喫茶。評価・営業時間は食べログで確認（定休日は元旦のみとの情報）。"
-    },
-    {
-      "name": "珈琲タイムス",
-      "rating": 3.54,
-      "reviews": 615,
-      "address": "東京都新宿区新宿3-35-11 タイムスビル1F",
-      "hours": {
-        "mon": "08:00-22:00",
-        "tue": "08:00-22:00",
-        "wed": "08:00-22:00",
-        "thu": "08:00-22:00",
-        "fri": "08:00-23:30",
-        "sat": "08:00-23:30",
-        "sun": "08:00-22:00"
+      {
+        "name": "名曲喫茶ネルケン",
+        "category": "kissaten",
+        "area": "高円寺",
+        "rating": 3.45,
+        "reviews": 166,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.26,
+        "address": "東京都杉並区高円寺南3-56-7",
+        "hours": {
+          "mon": "11:00-18:00",
+          "tue": "11:00-18:00",
+          "wed": null,
+          "thu": "11:00-18:00",
+          "fri": "11:00-18:00",
+          "sat": "11:00-18:00",
+          "sun": "11:00-18:00"
+        },
+        "closed_days": [
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E5%96%AB%E8%8C%B6%E3%83%8D%E3%83%AB%E3%82%B1%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%AB%98%E5%86%86%E5%AF%BA%E5%8D%973-56-7",
+        "note": "1955年創業の名曲喫茶。営業時間はおとなの週末2026年4月号(食べログは11:00-20:00と相違)。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%B9%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-35-11%20%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%B9%E3%83%93%E3%83%AB1F",
-      "note": "1967年創業、新宿駅東南口すぐ。評価・営業時間は食べログで確認。"
-    },
-    {
-      "name": "カフェ アルル",
-      "rating": 3.48,
-      "reviews": 319,
-      "address": "東京都新宿区新宿5-10-8 1F",
-      "hours": {
-        "mon": "11:30-21:00",
-        "tue": "11:30-21:00",
-        "wed": "11:30-21:00",
-        "thu": "11:30-21:00",
-        "fri": "11:30-21:00",
-        "sat": "11:30-21:00",
-        "sun": null
+      {
+        "name": "喫茶 ボタン",
+        "category": "kissaten",
+        "area": "東武練馬",
+        "rating": 3.42,
+        "reviews": 141,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.24,
+        "address": "東京都練馬区北町2-39-2",
+        "hours": {
+          "mon": "08:00-20:00",
+          "tue": "08:00-20:00",
+          "wed": "08:00-20:00",
+          "thu": "08:00-20:00",
+          "fri": "08:00-20:00",
+          "sat": "08:00-20:00",
+          "sun": "08:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%20%E3%83%9C%E3%82%BF%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%B7%B4%E9%A6%AC%E5%8C%BA%E5%8C%97%E7%94%BA2-39-2",
+        "note": "1964年創業の純喫茶、ゲームテーブルあり。評価・営業時間は食べログ、土日9時開始とする掲載もあり要確認。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%20%E3%82%A2%E3%83%AB%E3%83%AB%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF5-10-8%201F",
-      "note": "看板猫のいる1978年創業の純喫茶、全席喫煙可。places detailsと食べログで確認。候補のカフェ・ド・ムウは同電話番号・隣接住所でアルルと重複するレコードのため別店として数えず除外。"
-    },
-    {
-      "name": "ニーナナ喫茶",
-      "rating": 3.32,
-      "reviews": 141,
-      "address": "東京都新宿区歌舞伎町2-36-3 新宿Acb会館3F",
-      "hours": {
-        "mon": "11:00-06:00",
-        "tue": "11:00-06:00",
-        "wed": "11:00-06:00",
-        "thu": "11:00-06:00",
-        "fri": "11:00-06:00",
-        "sat": "11:00-06:00",
-        "sun": "11:00-06:00"
+      {
+        "name": "喫茶PONY",
+        "category": "kissaten",
+        "area": "経堂",
+        "rating": 3.4,
+        "reviews": 87,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.22,
+        "address": "東京都世田谷区経堂1-6-10 木原ビル2F",
+        "hours": {
+          "mon": "08:00-19:00",
+          "tue": null,
+          "wed": null,
+          "thu": "08:00-19:00",
+          "fri": "08:00-19:00",
+          "sat": "10:00-19:00",
+          "sun": "10:00-19:00"
+        },
+        "closed_days": [
+          "tue",
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6PONY%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E7%B5%8C%E5%A0%821-6-10%20%E6%9C%A8%E5%8E%9F%E3%83%93%E3%83%AB2F",
+        "note": "コーヒーとカレーの個人店。営業時間は公式Threads(2026-12)告知、食べログ掲載と相違あり。評価は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8B%E3%83%BC%E3%83%8A%E3%83%8A%E5%96%AB%E8%8C%B6%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA2-36-3%20%E6%96%B0%E5%AE%BFAcb%E4%BC%9A%E9%A4%A83F",
-      "note": "キャバレー跡地の喫茶、翌朝6時まで（急な定休あり）。評価・営業時間は食べログで確認。"
-    },
-    {
-      "name": "カフェテラスDOM（ドム）",
-      "rating": 3.21,
-      "reviews": 57,
-      "address": "東京都新宿区新宿1-30-7",
-      "hours": {
-        "mon": "11:30-17:00",
-        "tue": "11:30-17:00",
-        "wed": "11:30-17:00",
-        "thu": "11:30-17:00",
-        "fri": "11:30-17:00",
-        "sat": "11:30-17:00",
-        "sun": "11:30-17:00"
+      {
+        "name": "名曲喫茶ミニヨン",
+        "category": "kissaten",
+        "area": "荻窪",
+        "rating": 3.22,
+        "reviews": 55,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.08,
+        "address": "東京都杉並区荻窪4-31-3 マルイチビル2F",
+        "hours": {
+          "mon": "12:00-19:00",
+          "tue": "12:00-19:00",
+          "wed": null,
+          "thu": "12:00-19:00",
+          "fri": "12:00-19:00",
+          "sat": "12:00-19:00",
+          "sun": "12:00-19:00"
+        },
+        "closed_days": [
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E5%96%AB%E8%8C%B6%E3%83%9F%E3%83%8B%E3%83%A8%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E8%8D%BB%E7%AA%AA4-31-3%20%E3%83%9E%E3%83%AB%E3%82%A4%E3%83%81%E3%83%93%E3%83%AB2F",
+        "note": "1961年創業の名曲喫茶。評価・営業時間は食べログ。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%86%E3%83%A9%E3%82%B9DOM%EF%BC%88%E3%83%89%E3%83%A0%EF%BC%89%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF1-30-7",
-      "note": "新宿御苑近くの昭和レトロ喫茶、サイフォンコーヒー。places detailsと食べログで営業時間・評価を確認。"
-    }
-  ],
-  "restaurant": [
-    {
-      "name": "洋食アカシア新宿本店",
-      "rating": 4.38,
-      "reviews": 201,
-      "address": "東京都新宿区新宿3-22-10",
-      "hours": {
-        "mon": "11:00-20:30",
-        "tue": "11:00-20:30",
-        "wed": "11:00-20:30",
-        "thu": "11:00-20:30",
-        "fri": "11:00-21:00",
-        "sat": "11:00-21:00",
-        "sun": "11:00-21:00"
+      {
+        "name": "喫茶 宝石箱",
+        "category": "kissaten",
+        "area": "千歳烏山",
+        "rating": 3.2,
+        "reviews": 51,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.06,
+        "address": "東京都世田谷区南烏山4-18-18 小山マンション102",
+        "hours": {
+          "mon": "12:00-17:00",
+          "tue": null,
+          "wed": null,
+          "thu": "12:00-17:00",
+          "fri": "12:00-17:00",
+          "sat": "12:00-17:00",
+          "sun": "12:00-17:00"
+        },
+        "closed_days": [
+          "tue",
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%20%E5%AE%9D%E7%9F%B3%E7%AE%B1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8D%97%E7%83%8F%E5%B1%B14-18-18%20%E5%B0%8F%E5%B1%B1%E3%83%9E%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%B3102",
+        "note": "昭和レトロ・クリームソーダ10種。完全予約制との情報あり、公式Instagram要確認。評価は食べログ。"
+      }
+    ],
+    "restaurant": [
+      {
+        "name": "餃子坊 豚八戒",
+        "category": "restaurant",
+        "area": "阿佐ヶ谷",
+        "rating": 3.67,
+        "reviews": 1159,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.44,
+        "address": "東京都杉並区阿佐谷南3-37-5",
+        "hours": {
+          "mon": null,
+          "tue": "18:00-23:00",
+          "wed": "18:00-23:00",
+          "thu": "18:00-23:00",
+          "fri": "18:00-23:00",
+          "sat": "18:00-23:00",
+          "sun": null
+        },
+        "closed_days": [
+          "mon",
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%A4%83%E5%AD%90%E5%9D%8A%20%E8%B1%9A%E5%85%AB%E6%88%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%98%BF%E4%BD%90%E8%B0%B7%E5%8D%973-37-5",
+        "note": "阿佐ヶ谷の餃子専門店。餃子5種と火鍋。夜のみ、月・日定休。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%8B%E9%A3%9F%E3%82%A2%E3%82%AB%E3%82%B7%E3%82%A2%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-22-10",
-      "note": "新宿三丁目の老舗洋食。ロールキャベツシチュー。評価・時間はPlaces詳細。支店ありだが本店は個人経営系老舗として収録。"
-    },
-    {
-      "name": "すずや新宿本店",
-      "rating": 4.3,
-      "reviews": 403,
-      "address": "東京都新宿区歌舞伎町1-23-15 SUZUYAビル5F",
-      "hours": {
-        "mon": "11:00-23:00",
-        "tue": "11:00-23:00",
-        "wed": "11:00-23:00",
-        "thu": "11:00-23:00",
-        "fri": "11:00-23:00",
-        "sat": "11:00-23:00",
-        "sun": "11:00-23:00"
+      {
+        "name": "龍朋",
+        "category": "restaurant",
+        "area": "神楽坂",
+        "rating": 3.58,
+        "reviews": 4083,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.36,
+        "address": "東京都新宿区矢来町123 第一矢来ビルB1",
+        "hours": {
+          "mon": "11:00-20:45",
+          "tue": "11:00-20:45",
+          "wed": "11:00-20:45",
+          "thu": "11:00-20:45",
+          "fri": "11:00-20:45",
+          "sat": "11:00-20:45",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%BE%8D%E6%9C%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%9F%A2%E6%9D%A5%E7%94%BA123%20%E7%AC%AC%E4%B8%80%E7%9F%A2%E6%9D%A5%E3%83%93%E3%83%ABB1",
+        "note": "神楽坂の人気町中華。回鍋肉・チャーハン。日曜定休、月曜は不定休が多いため要確認。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%99%E3%81%9A%E3%82%84%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-23-15%20SUZUYA%E3%83%93%E3%83%AB5F",
-      "note": "歌舞伎町の老舗とんかつ。とんかつ茶づけ。無休。評価はWanderlog掲載値。"
-    },
-    {
-      "name": "岐阜屋",
-      "rating": 4.0,
-      "reviews": 966,
-      "address": "東京都新宿区西新宿1-2-1",
-      "hours": {
-        "mon": "09:00-01:00",
-        "tue": "09:00-01:00",
-        "wed": "09:00-01:00",
-        "thu": "09:00-01:00",
-        "fri": "09:00-02:00",
-        "sat": "09:00-02:00",
-        "sun": "09:00-01:00"
+      {
+        "name": "兆楽 宇田川町店",
+        "category": "restaurant",
+        "area": "渋谷",
+        "rating": 3.49,
+        "reviews": 2327,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都渋谷区宇田川町31-5",
+        "hours": {
+          "mon": "00:30-03:00/11:30-00:00",
+          "tue": "00:00-03:00",
+          "wed": "11:30-00:00",
+          "thu": "00:30-03:00/11:30-00:00",
+          "fri": "00:30-03:00/11:30-00:00",
+          "sat": "00:30-03:00/11:30-00:00",
+          "sun": "00:30-03:00/11:30-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%86%E6%A5%BD%20%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E5%AE%87%E7%94%B0%E5%B7%9D%E7%94%BA31-5",
+        "note": "渋谷の町中華。ルースチャーハン。定休日なし、早じまいあり。時間は食べログ表記そのまま。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%90%E9%98%9C%E5%B1%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-1",
-      "note": "思い出横丁の町中華。木耳玉子炒め・餃子。無休。評価はGoogle系掲載値（localjapan）。現金のみとの情報あり。"
-    },
-    {
-      "name": "らぁめん満来",
-      "rating": 3.8,
-      "reviews": null,
-      "address": "東京都新宿区西新宿1-4-10",
-      "hours": {
-        "mon": "11:00-23:00",
-        "tue": "11:00-23:00",
-        "wed": "11:00-23:00",
-        "thu": "11:00-23:00",
-        "fri": "11:00-23:00",
-        "sat": "11:00-23:00",
-        "sun": "11:00-23:00"
+      {
+        "name": "珉亭",
+        "category": "restaurant",
+        "area": "下北沢",
+        "rating": 3.49,
+        "reviews": 2133,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都世田谷区北沢2-8-8",
+        "hours": {
+          "mon": null,
+          "tue": "11:30-19:30",
+          "wed": "11:30-19:30",
+          "thu": "11:30-19:30",
+          "fri": "11:30-19:30",
+          "sat": "11:30-19:30",
+          "sun": "11:30-19:30"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%89%E4%BA%AD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-8-8",
+        "note": "下北沢の老舗町中華。赤いチャーハンとラーチャン。月曜定休（祝日の場合翌日）。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%81%81%E3%82%81%E3%82%93%E6%BA%80%E6%9D%A5%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-4-10",
-      "note": "西新宿の老舗ラーメン。厚切りチャーシュー・ざるらあめん。原則無休。評価はWanderlog掲載値、件数は未確認のためnull。"
-    },
-    {
-      "name": "光来",
-      "rating": 3.59,
-      "reviews": 808,
-      "address": "東京都新宿区西新宿7-14-12",
-      "hours": {
-        "mon": "11:00-15:00,17:00-21:00",
-        "tue": "11:00-15:00,17:00-21:00",
-        "wed": "11:00-15:00,17:00-21:00",
-        "thu": "11:00-15:00,17:00-21:00",
-        "fri": "11:00-15:00,17:00-21:00",
-        "sat": "11:00-15:00,17:00-21:00",
-        "sun": null
+      {
+        "name": "大盛軒",
+        "category": "restaurant",
+        "area": "東中野",
+        "rating": 3.49,
+        "reviews": 1174,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都中野区東中野1-51-1 村上ビル1F",
+        "hours": {
+          "mon": "11:00-22:00",
+          "tue": "11:00-22:00",
+          "wed": "11:00-22:00",
+          "thu": "11:00-22:00",
+          "fri": "11:00-22:00",
+          "sat": "11:00-22:00",
+          "sun": "11:00-22:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%9B%9B%E8%BB%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E6%9D%B1%E4%B8%AD%E9%87%8E1-51-1%20%E6%9D%91%E4%B8%8A%E3%83%93%E3%83%AB1F",
+        "note": "東中野の町中華。鉄板麺。定休日なし。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%85%89%E6%9D%A5%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF7-14-12",
-      "note": "西新宿の町中華・中華そば。製麺所直営。日曜・祝日定休、第2土曜も定休。評価は食べログ。"
-    },
-    {
-      "name": "利しり",
-      "rating": 3.57,
-      "reviews": 889,
-      "address": "東京都新宿区歌舞伎町2-27-7 やなぎビル1F",
-      "hours": {
-        "mon": "18:30-05:00",
-        "tue": "18:30-05:00",
-        "wed": "18:30-05:00",
-        "thu": "18:30-05:00",
-        "fri": "18:30-05:00",
-        "sat": "18:30-05:00",
-        "sun": null
+      {
+        "name": "中華屋 啓ちゃん",
+        "category": "restaurant",
+        "area": "荻窪",
+        "rating": 3.49,
+        "reviews": 704,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都杉並区天沼3-31-35",
+        "hours": {
+          "mon": null,
+          "tue": null,
+          "wed": "11:30-15:00/17:00-22:00",
+          "thu": "11:30-15:00/17:00-22:00",
+          "fri": "11:30-15:00/17:00-22:00",
+          "sat": "11:30-15:00/17:00-22:00",
+          "sun": "11:30-15:00/17:00-22:00"
+        },
+        "closed_days": [
+          "mon",
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E5%B1%8B%20%E5%95%93%E3%81%A1%E3%82%83%E3%82%93%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E5%A4%A9%E6%B2%BC3-31-35",
+        "note": "荻窪の町中華。木耳玉子定食・オムチャーハン。月・火定休。"
       },
-      "closed_days": [
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%88%A9%E3%81%97%E3%82%8A%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA2-27-7%20%E3%82%84%E3%81%AA%E3%81%8E%E3%83%93%E3%83%AB1F",
-      "note": "歌舞伎町の深夜ラーメン。オロチョンらーめん。日曜・祝日定休。評価は食べログ掲載値。"
-    },
-    {
-      "name": "王ろじ",
-      "rating": 3.49,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-17-21",
-      "hours": {
-        "mon": "11:15-14:00",
-        "tue": "11:15-14:00",
-        "wed": null,
-        "thu": "11:15-14:00",
-        "fri": "11:15-14:00",
-        "sat": "11:15-14:00",
-        "sun": "11:15-14:00"
+      {
+        "name": "尚チャンラーメン",
+        "category": "restaurant",
+        "area": "中野富士見町",
+        "rating": 3.48,
+        "reviews": 414,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都中野区本町5-33-15",
+        "hours": {
+          "mon": null,
+          "tue": "11:30-15:30/17:00-22:00",
+          "wed": "11:30-22:00",
+          "thu": "11:30-22:00",
+          "fri": "11:30-22:00",
+          "sat": "11:30-22:00",
+          "sun": "11:30-22:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B0%9A%E3%83%81%E3%83%A3%E3%83%B3%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E6%9C%AC%E7%94%BA5-33-15",
+        "note": "中野富士見町の町中華。定食が人気。月曜定休。他媒体には20:00閉店・火曜定休の情報もあり要確認。"
       },
-      "closed_days": [
-        "wed"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8E%8B%E3%82%8D%E3%81%98%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-17-21",
-      "note": "新宿三丁目の老舗とんかつ。とん丼（カツカレー）。水曜定休、昼のみ営業（食べログ最新掲載）。評価は食べログ、件数未確認。"
-    },
-    {
-      "name": "随園別館新宿店",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿2-7-4",
-      "hours": {
-        "mon": "11:00-15:00,17:00-22:00",
-        "tue": "11:00-15:00,17:00-22:00",
-        "wed": "11:00-15:00,17:00-22:00",
-        "thu": "11:00-15:00,17:00-22:00",
-        "fri": "11:00-15:00,17:00-22:00",
-        "sat": "11:00-22:00",
-        "sun": "11:00-22:00"
+      {
+        "name": "クロンボ",
+        "category": "restaurant",
+        "area": "高円寺",
+        "rating": 3.47,
+        "reviews": 339,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都杉並区高円寺南4-49-1",
+        "hours": {
+          "mon": "11:00-20:00",
+          "tue": "11:00-20:00",
+          "wed": "11:00-20:00",
+          "thu": "11:00-20:00",
+          "fri": "11:00-20:00",
+          "sat": "11:00-20:00",
+          "sun": "11:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%AD%E3%83%B3%E3%83%9C%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%AB%98%E5%86%86%E5%AF%BA%E5%8D%974-49-1",
+        "note": "高円寺の昔ながらの洋食。食べログは無休11:00-20:00だが、11:00-22:30・第1・3土曜定休とする情報もあり要確認。"
       },
-      "closed_days": [],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%9A%8F%E5%9C%92%E5%88%A5%E9%A4%A8%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF2-7-4",
-      "note": "新宿御苑前・新宿三丁目の老舗北京料理。水餃子・合菜戴帽。年末年始休。評価は出典確認できずnull。"
-    },
-    {
-      "name": "新宿割烹中嶋",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿3-32-5 日原ビルB1F",
-      "hours": {
-        "mon": null,
-        "tue": "11:30-14:00,17:30-21:00",
-        "wed": "11:30-14:00,17:30-21:00",
-        "thu": "11:30-14:00,17:30-21:00",
-        "fri": "11:30-14:00,17:30-21:00",
-        "sat": "11:30-14:00,17:30-21:00",
-        "sun": null
+      {
+        "name": "キッチンニュー早苗",
+        "category": "restaurant",
+        "area": "高田馬場",
+        "rating": 3.47,
+        "reviews": 301,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都新宿区下落合1-3-19",
+        "hours": {
+          "mon": "10:30-14:30/17:00-19:30",
+          "tue": "10:30-14:30/17:00-19:30",
+          "wed": "10:30-14:30/17:00-19:30",
+          "thu": "10:30-14:30/17:00-19:30",
+          "fri": "10:30-14:30/17:00-19:30",
+          "sat": "10:30-14:30/17:00-19:30",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%83%E3%83%81%E3%83%B3%E3%83%8B%E3%83%A5%E3%83%BC%E6%97%A9%E8%8B%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E4%B8%8B%E8%90%BD%E5%90%881-3-19",
+        "note": "高田馬場、1969年創業の洋食。日曜定休。"
       },
-      "closed_days": [
-        "mon",
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%AE%BF%E5%89%B2%E7%83%B9%E4%B8%AD%E5%B6%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-32-5%20%E6%97%A5%E5%8E%9F%E3%83%93%E3%83%ABB1F",
-      "note": "新宿三丁目の割烹。昼は鰯定食、夜は会席。月・日・祝定休。Places時間は食べログ等と矛盾するため食べログ採用。評価null。"
-    },
-    {
-      "name": "そば処更科",
-      "rating": null,
-      "reviews": null,
-      "address": "東京都新宿区新宿1-30-5 1F",
-      "hours": {
-        "mon": "11:30-15:00,17:30-20:30",
-        "tue": "11:30-15:00,17:30-20:30",
-        "wed": "11:30-15:00,17:30-20:30",
-        "thu": "11:30-15:00,17:30-20:30",
-        "fri": "11:30-15:00,17:30-20:30",
-        "sat": null,
-        "sun": null
+      {
+        "name": "中華 幸楽",
+        "category": "restaurant",
+        "area": "池袋",
+        "rating": 3.46,
+        "reviews": 197,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.27,
+        "address": "東京都豊島区南池袋2-14-1",
+        "hours": {
+          "mon": "11:30-13:30/18:00-19:00",
+          "tue": "11:30-13:30/18:00-19:00",
+          "wed": "11:30-13:30/18:00-19:00",
+          "thu": "11:30-13:30/18:00-19:00",
+          "fri": "11:30-13:30/18:00-19:00",
+          "sat": null,
+          "sun": null
+        },
+        "closed_days": [
+          "sat",
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%20%E5%B9%B8%E6%A5%BD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E8%B1%8A%E5%B3%B6%E5%8C%BA%E5%8D%97%E6%B1%A0%E8%A2%8B2-14-1",
+        "note": "池袋の昭和な町中華。チキンライス。平日のみ・営業時間短め、土日祝定休。"
       },
-      "closed_days": [
-        "sat",
-        "sun"
-      ],
-      "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%81%B0%E5%87%A6%E6%9B%B4%E7%A7%91%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF1-30-5%201F",
-      "note": "新宿御苑前の老舗そば屋（1935年創業）。そば・ラーメン・ミニカレー。土日祝定休。評価null。同名の別店（新宿2-16-11）と混同注意。"
-    }
-  ]
+      {
+        "name": "天陽",
+        "category": "restaurant",
+        "area": "千歳烏山",
+        "rating": 3.43,
+        "reviews": 164,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.24,
+        "address": "東京都世田谷区南烏山6-4-13",
+        "hours": {
+          "mon": "11:00-00:00",
+          "tue": "11:00-00:00",
+          "wed": "11:00-00:00",
+          "thu": "11:00-00:00",
+          "fri": "11:00-01:00",
+          "sat": "11:00-01:00",
+          "sun": "11:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E9%99%BD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8D%97%E7%83%8F%E5%B1%B16-4-13",
+        "note": "千歳烏山の町中華。チャーハン・豚の角煮。定休日なし（元旦休み）。"
+      },
+      {
+        "name": "寿々秀",
+        "category": "restaurant",
+        "area": "中野",
+        "rating": 3.41,
+        "reviews": 67,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.23,
+        "address": "東京都中野区新井1-6-5",
+        "hours": {
+          "mon": "11:30-14:00",
+          "tue": "11:30-14:00",
+          "wed": "11:30-14:00",
+          "thu": "11:30-14:00",
+          "fri": "11:30-14:00",
+          "sat": "11:30-14:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%BF%E3%80%85%E7%A7%80%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E6%96%B0%E4%BA%951-6-5",
+        "note": "中野の老舗洋食。ロースニンニク焼き。昼のみ営業、日曜定休。"
+      },
+      {
+        "name": "京八",
+        "category": "restaurant",
+        "area": "八幡山",
+        "rating": 3.29,
+        "reviews": 72,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.13,
+        "address": "東京都杉並区上高井戸1-1-14",
+        "hours": {
+          "mon": null,
+          "tue": null,
+          "wed": "11:00-15:00/17:00-21:00",
+          "thu": "11:00-15:00/17:00-21:00",
+          "fri": "11:00-15:00/17:00-21:00",
+          "sat": "11:00-21:00",
+          "sun": "11:00-21:00"
+        },
+        "closed_days": [
+          "mon",
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%BA%AC%E5%85%AB%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E4%B8%8A%E9%AB%98%E4%BA%95%E6%88%B81-1-14",
+        "note": "八幡山の町中華。月・火定休。"
+      },
+      {
+        "name": "栄来軒",
+        "category": "restaurant",
+        "area": "芦花公園",
+        "rating": 3.28,
+        "reviews": 77,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.12,
+        "address": "東京都杉並区上高井戸1-20-4",
+        "hours": {
+          "mon": "11:30-14:00/17:00-21:00",
+          "tue": "11:30-14:00/17:00-21:00",
+          "wed": "11:30-14:00/17:00-21:00",
+          "thu": "11:30-14:00/17:00-21:00",
+          "fri": "11:30-14:00/17:00-21:00",
+          "sat": "11:30-14:00/17:00-21:00",
+          "sun": "11:30-14:00/17:00-21:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A0%84%E6%9D%A5%E8%BB%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E4%B8%8A%E9%AB%98%E4%BA%95%E6%88%B81-20-4",
+        "note": "芦花公園の町中華。食べログ・placesとも無休表記だが、水曜定休・不定休とする古い情報もあり要確認。"
+      },
+      {
+        "name": "天宝",
+        "category": "restaurant",
+        "area": "笹塚",
+        "rating": 3.27,
+        "reviews": 61,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.12,
+        "address": "東京都渋谷区笹塚2-43-4",
+        "hours": {
+          "mon": "11:00-15:00/17:00-22:00",
+          "tue": "11:00-15:00/17:00-22:00",
+          "wed": "11:00-15:00/17:00-22:00",
+          "thu": "11:00-15:00/17:00-22:00",
+          "fri": "11:00-15:00/17:00-22:00",
+          "sat": null,
+          "sun": "11:00-15:00/17:00-22:00"
+        },
+        "closed_days": [
+          "sat"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E5%AE%9D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%AC%B9%E5%A1%9A2-43-4",
+        "note": "笹塚の町中華。土曜定休。"
+      },
+      {
+        "name": "岐阜屋",
+        "category": "restaurant",
+        "area": "新宿",
+        "rating": 4.0,
+        "reviews": 966,
+        "rating_source": "google",
+        "rating_normalized": 4.0,
+        "address": "東京都新宿区西新宿1-2-1",
+        "hours": {
+          "mon": "09:00-01:00",
+          "tue": "09:00-01:00",
+          "wed": "09:00-01:00",
+          "thu": "09:00-01:00",
+          "fri": "09:00-02:00",
+          "sat": "09:00-02:00",
+          "sun": "09:00-01:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B2%90%E9%98%9C%E5%B1%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-1",
+        "note": "思い出横丁の町中華。木耳玉子炒め・餃子。無休。現金のみとの情報あり。既存pool.jsonより転用。"
+      }
+    ]
+  },
+  "friday_shinjuku_izakaya": {
+    "chain": [
+      {
+        "name": "磯丸水産 新宿3丁目店",
+        "category": "izakaya",
+        "area": "新宿三丁目",
+        "rating": 3.13,
+        "reviews": 221,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.0,
+        "address": "東京都新宿区新宿3-17-13 雀の伯父さんビル1F",
+        "hours": {
+          "mon": "00:00-24:00",
+          "tue": "00:00-24:00",
+          "wed": "00:00-24:00",
+          "thu": "00:00-24:00",
+          "fri": "00:00-24:00",
+          "sat": "00:00-24:00",
+          "sun": "00:00-24:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A3%AF%E4%B8%B8%E6%B0%B4%E7%94%A3%20%E6%96%B0%E5%AE%BF3%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-17-13%20%E9%9B%80%E3%81%AE%E4%BC%AF%E7%88%B6%E3%81%95%E3%82%93%E3%83%93%E3%83%AB1F",
+        "note": "chain判定: 磯丸水産チェーン、24時間・年中無休。食べログで確認、 評価は食べログ。"
+      },
+      {
+        "name": "串カツ田中 新宿三丁目店",
+        "category": "izakaya",
+        "area": "新宿三丁目",
+        "rating": 3.1,
+        "reviews": 176,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.98,
+        "address": "東京都新宿区新宿3-12-4",
+        "hours": {
+          "mon": "17:00-00:00",
+          "tue": "17:00-00:00",
+          "wed": "17:00-00:00",
+          "thu": "17:00-00:00",
+          "fri": "17:00-01:00",
+          "sat": "12:00-01:00",
+          "sun": "12:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%B2%E3%82%AB%E3%83%84%E7%94%B0%E4%B8%AD%20%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-12-4",
+        "note": "chain判定: 串カツ田中チェーン。places detailsで時間確認、ほぼ無休。 評価は食べログ。"
+      },
+      {
+        "name": "北海道シントク町 塚田農場 新宿西口店",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 3.1,
+        "reviews": 208,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.98,
+        "address": "東京都新宿区西新宿1-15-2 第5オムニクスビル3F",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:30",
+          "sat": "16:00-23:30",
+          "sun": "16:00-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B7%E3%83%B3%E3%83%88%E3%82%AF%E7%94%BA%20%E5%A1%9A%E7%94%B0%E8%BE%B2%E5%A0%B4%20%E6%96%B0%E5%AE%BF%E8%A5%BF%E5%8F%A3%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-15-2%20%E7%AC%AC5%E3%82%AA%E3%83%A0%E3%83%8B%E3%82%AF%E3%82%B9%E3%83%93%E3%83%AB3F",
+        "note": "chain判定: 塚田農場チェーン。ぐるなび由来情報で確認、 評価は食べログ。"
+      },
+      {
+        "name": "鳥貴族 新宿南口店",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 3.05,
+        "reviews": 84,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.94,
+        "address": "東京都新宿区新宿4-1-13 9F",
+        "hours": {
+          "mon": "16:00-04:00",
+          "tue": "16:00-04:00",
+          "wed": "16:00-04:00",
+          "thu": "16:00-04:00",
+          "fri": "16:00-04:00",
+          "sat": "15:00-04:00",
+          "sun": "15:00-04:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E8%B2%B4%E6%97%8F%20%E6%96%B0%E5%AE%BF%E5%8D%97%E5%8F%A3%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF4-1-13%209F",
+        "note": "chain判定: 鳥貴族チェーン。検索結果で住所・時間確認（12/31・1/1休）、 評価は食べログ。"
+      },
+      {
+        "name": "屋台屋 博多劇場 歌舞伎町店",
+        "category": "izakaya",
+        "area": "西武新宿",
+        "rating": 3.05,
+        "reviews": 73,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.94,
+        "address": "東京都新宿区歌舞伎町1-12-6 歌舞伎町ビル1F",
+        "hours": {
+          "mon": "16:00-00:00",
+          "tue": "18:00-00:00",
+          "wed": "16:00-00:00",
+          "thu": "16:00-00:00",
+          "fri": "16:00-00:00",
+          "sat": "16:00-00:00",
+          "sun": "16:00-00:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%8B%E5%8F%B0%E5%B1%8B%20%E5%8D%9A%E5%A4%9A%E5%8A%87%E5%A0%B4%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-12-6%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%E3%83%93%E3%83%AB1F",
+        "note": "chain判定: 博多劇場チェーン。places detailsで確認（火曜のみ18時開始掲載）、 評価は食べログ。"
+      },
+      {
+        "name": "三代目 鳥メロ 新宿南口店",
+        "category": "izakaya",
+        "area": "新宿三丁目",
+        "rating": 3.05,
+        "reviews": 91,
+        "rating_source": "tabelog",
+        "rating_normalized": 3.94,
+        "address": "東京都新宿区新宿3-34-16 池田プラザビル3F",
+        "hours": {
+          "mon": "16:00-03:00",
+          "tue": "16:00-03:00",
+          "wed": "16:00-03:00",
+          "thu": "16:00-03:00",
+          "fri": "16:00-03:00",
+          "sat": "14:00-03:00",
+          "sun": "14:00-03:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BB%A3%E7%9B%AE%20%E9%B3%A5%E3%83%A1%E3%83%AD%20%E6%96%B0%E5%AE%BF%E5%8D%97%E5%8F%A3%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-34-16%20%E6%B1%A0%E7%94%B0%E3%83%97%E3%83%A9%E3%82%B6%E3%83%93%E3%83%AB3F",
+        "note": "chain判定: ワタミ系チェーン。食べログで確認、 評価は食べログ。"
+      }
+    ],
+    "personal": [
+      {
+        "name": "ささもと 新宿店",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 4.44,
+        "reviews": 16,
+        "rating_source": "google",
+        "rating_normalized": 4.44,
+        "address": "東京都新宿区西新宿1-2-7 思い出横丁",
+        "hours": {
+          "mon": "15:30-23:00",
+          "tue": "15:30-23:00",
+          "wed": "15:30-23:00",
+          "thu": "15:30-23:00",
+          "fri": "15:30-23:00",
+          "sat": "15:30-23:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%95%E3%82%82%E3%81%A8%20%E6%96%B0%E5%AE%BF%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-7%20%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
+        "note": "personal判定: 思い出横丁の小規模老舗（pool流用）。 思い出横丁・もつ焼き老舗。評価はplaces details。"
+      },
+      {
+        "name": "カブト",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 3.49,
+        "reviews": 831,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都新宿区西新宿1-2-11 思い出横丁",
+        "hours": {
+          "mon": "13:00-20:00",
+          "tue": "13:00-20:00",
+          "wed": "13:00-20:00",
+          "thu": "13:00-20:00",
+          "fri": "13:00-20:00",
+          "sat": "12:00-20:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%96%E3%83%88%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-11%20%E6%80%9D%E3%81%84%E5%87%BA%E6%A8%AA%E4%B8%81",
+        "note": "personal判定: 思い出横丁の老舗個人店（pool流用）。 思い出横丁・うなぎ串焼き老舗。 評価は食べログ。"
+      },
+      {
+        "name": "池林房",
+        "category": "izakaya",
+        "area": "新宿三丁目",
+        "rating": 3.46,
+        "reviews": 330,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.27,
+        "address": "東京都新宿区新宿3-8-7 吉川新宿ビル1F",
+        "hours": {
+          "mon": null,
+          "tue": "17:00-01:00",
+          "wed": "17:00-01:00",
+          "thu": "17:00-01:00",
+          "fri": "17:00-02:00",
+          "sat": "17:00-02:00",
+          "sun": "17:00-01:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B1%A0%E6%9E%97%E6%88%BF%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-8-7%20%E5%90%89%E5%B7%9D%E6%96%B0%E5%AE%BF%E3%83%93%E3%83%AB1F",
+        "note": "personal判定: 老舗個人店（pool流用）。 新宿三丁目・老舗居酒屋。評価は食べログ検索結果。"
+      },
+      {
+        "name": "樽一 新宿本店",
+        "category": "izakaya",
+        "area": "西武新宿",
+        "rating": 3.46,
+        "reviews": 403,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.27,
+        "address": "東京都新宿区歌舞伎町1-2-9 シタディーンセントラル新宿東京B1F",
+        "hours": {
+          "mon": "17:00-22:00",
+          "tue": "17:00-22:00",
+          "wed": "17:00-22:00",
+          "thu": "17:00-22:00",
+          "fri": "17:00-22:00",
+          "sat": "17:00-22:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A8%BD%E4%B8%80%20%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-2-9%20%E3%82%B7%E3%82%BF%E3%83%87%E3%82%A3%E3%83%BC%E3%83%B3%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E6%96%B0%E5%AE%BF%E6%9D%B1%E4%BA%ACB1F",
+        "note": "personal判定: 老舗個人店（pool流用）。 歌舞伎町・鯨/日本酒の老舗居酒屋。やきとんまるやは新宿店確認できず差替。 評価は食べログ。"
+      },
+      {
+        "name": "鳥園",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 4.14,
+        "reviews": 44,
+        "rating_source": "google",
+        "rating_normalized": 4.14,
+        "address": "東京都新宿区西新宿1-2-4",
+        "hours": {
+          "mon": "11:30-23:30",
+          "tue": "11:30-23:30",
+          "wed": "11:30-23:30",
+          "thu": "11:30-23:30",
+          "fri": "11:30-23:45",
+          "sat": "11:30-23:45",
+          "sun": "11:30-23:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%B3%A5%E5%9C%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E8%A5%BF%E6%96%B0%E5%AE%BF1-2-4",
+        "note": "personal判定: 思い出横丁の個人店（pool流用）。 思い出横丁・焼き鳥。評価はplaces details。"
+      },
+      {
+        "name": "茶茶花",
+        "category": "izakaya",
+        "area": "新宿",
+        "rating": 3.77,
+        "reviews": 26,
+        "rating_source": "google",
+        "rating_normalized": 3.77,
+        "address": "東京都新宿区歌舞伎町1-1-1",
+        "hours": {
+          "mon": "17:00-23:00",
+          "tue": "17:00-23:00",
+          "wed": "17:00-23:00",
+          "thu": "17:00-23:00",
+          "fri": "17:00-23:00",
+          "sat": "12:00-14:30/17:00-23:00",
+          "sun": "12:00-14:30/17:00-22:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E8%8C%B6%E8%8A%B1%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-1-1",
+        "note": "personal判定: 一軒家の個人店（pool流用）。 歌舞伎町・おばんざい一軒家。評価はplaces details。"
+      }
+    ]
+  },
+  "saturday": {
+    "kissaten": [
+      {
+        "name": "茶亭 羽當",
+        "category": "kissaten",
+        "area": "渋谷",
+        "rating": 3.77,
+        "reviews": 2301,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.52,
+        "address": "東京都渋谷区渋谷1-15-19 二葉ビル2F",
+        "hours": {
+          "mon": "11:00-23:00",
+          "tue": "11:00-23:00",
+          "wed": "11:00-23:00",
+          "thu": "11:00-23:00",
+          "fri": "11:00-23:00",
+          "sat": "11:00-23:00",
+          "sun": "11:00-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E8%8C%B6%E4%BA%AD%20%E7%BE%BD%E7%95%B6%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E6%B8%8B%E8%B0%B71-15-19%20%E4%BA%8C%E8%91%89%E3%83%93%E3%83%AB2F",
+        "note": "炭火焙煎珈琲とシフォンケーキ、食べログ喫茶店百名店2026。現金のみとの情報あり。"
+      },
+      {
+        "name": "名曲・珈琲 新宿らんぶる",
+        "category": "kissaten",
+        "area": "新宿",
+        "rating": 3.61,
+        "reviews": 1304,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.39,
+        "address": "東京都新宿区新宿3-31-3 1F・B1F",
+        "hours": {
+          "mon": "09:30-23:00",
+          "tue": "09:30-23:00",
+          "wed": "09:30-23:00",
+          "thu": "09:30-23:00",
+          "fri": "09:30-23:00",
+          "sat": "09:30-23:00",
+          "sun": "09:30-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E3%83%BB%E7%8F%88%E7%90%B2%20%E6%96%B0%E5%AE%BF%E3%82%89%E3%82%93%E3%81%B6%E3%82%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-31-3%201F%E3%83%BBB1F",
+        "note": "1950年創業の名曲喫茶、地下大空間。既存pool.jsonより、評価は食べログ。"
+      },
+      {
+        "name": "名曲喫茶ライオン",
+        "category": "kissaten",
+        "area": "渋谷",
+        "rating": 3.6,
+        "reviews": 428,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.38,
+        "address": "東京都渋谷区道玄坂2-19-13",
+        "hours": {
+          "mon": "13:00-20:00",
+          "tue": "13:00-20:00",
+          "wed": "13:00-20:00",
+          "thu": "13:00-20:00",
+          "fri": "13:00-20:00",
+          "sat": "13:00-20:00",
+          "sun": "13:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E5%96%AB%E8%8C%B6%E3%83%A9%E3%82%A4%E3%82%AA%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E9%81%93%E7%8E%84%E5%9D%822-19-13",
+        "note": "1926年創業の名曲喫茶、会話・撮影禁止。評価・営業時間は食べログ、無休(正月・夏季休業あり)。"
+      },
+      {
+        "name": "コパン",
+        "category": "kissaten",
+        "area": "神楽坂",
+        "rating": 3.6,
+        "reviews": 682,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.38,
+        "address": "東京都新宿区神楽坂6-50 勝村ビル1F",
+        "hours": {
+          "mon": "07:00-21:00",
+          "tue": "07:00-21:00",
+          "wed": "07:00-21:00",
+          "thu": "07:00-21:00",
+          "fri": "07:00-21:00",
+          "sat": "08:00-20:00",
+          "sun": "08:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B3%E3%83%91%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%A5%9E%E6%A5%BD%E5%9D%826-50%20%E5%8B%9D%E6%9D%91%E3%83%93%E3%83%AB1F",
+        "note": "神楽坂通りの小さな喫茶、モーニングあり。評価・営業時間は食べログ2026/05お店更新。"
+      },
+      {
+        "name": "tag cafe",
+        "category": "kissaten",
+        "area": "下北沢",
+        "rating": 4.35,
+        "reviews": 17,
+        "rating_source": "google",
+        "rating_normalized": 4.35,
+        "address": "東京都世田谷区北沢2-12-10 サウスサイド2 2B",
+        "hours": {
+          "mon": "11:00-20:00",
+          "tue": "11:00-20:00",
+          "wed": "11:00-20:00",
+          "thu": "11:00-20:00",
+          "fri": "11:00-20:00",
+          "sat": "11:00-20:00",
+          "sun": "11:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=tag%20cafe%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-12-10%20%E3%82%B5%E3%82%A6%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%892%202B",
+        "note": "サイフォン珈琲、7色クリームソーダとドーナツプリン。評価・営業時間はplaces details。"
+      },
+      {
+        "name": "それいゆ",
+        "category": "kissaten",
+        "area": "西荻窪",
+        "rating": 3.56,
+        "reviews": 407,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.35,
+        "address": "東京都杉並区西荻南3-15-7",
+        "hours": {
+          "mon": "10:00-20:00",
+          "tue": "10:00-20:00",
+          "wed": "10:00-20:00",
+          "thu": "10:00-20:00",
+          "fri": "10:00-20:00",
+          "sat": "10:00-20:00",
+          "sun": "10:00-20:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9D%E3%82%8C%E3%81%84%E3%82%86%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E8%A5%BF%E8%8D%BB%E5%8D%973-15-7",
+        "note": "老舗喫茶、厚焼きトースト。営業時間はplaces details等で確認。評価は食べログ。"
+      },
+      {
+        "name": "喫茶ネグラ",
+        "category": "kissaten",
+        "area": "下北沢",
+        "rating": 3.44,
+        "reviews": 204,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.25,
+        "address": "東京都世田谷区北沢2-26-13 PACKAGEONE 1F北側",
+        "hours": {
+          "mon": "11:00-21:00",
+          "tue": "11:00-21:00",
+          "wed": "11:00-21:00",
+          "thu": "11:00-21:00",
+          "fri": "11:00-21:00",
+          "sat": "11:00-21:00",
+          "sun": "11:00-21:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%96%AB%E8%8C%B6%E3%83%8D%E3%82%B0%E3%83%A9%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-26-13%20PACKAGEONE%201F%E5%8C%97%E5%81%B4",
+        "note": "20種超のクリームソーダと昭和レトロ内装。評価・営業時間は食べログ。"
+      },
+      {
+        "name": "不純喫茶ドープ 中野店",
+        "category": "kissaten",
+        "area": "中野",
+        "rating": 3.41,
+        "reviews": 268,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.23,
+        "address": "東京都中野区新井1-9-3 グレースヒルTMY2F",
+        "hours": {
+          "mon": "12:00-21:00",
+          "tue": "12:00-21:00",
+          "wed": "12:00-21:00",
+          "thu": "12:00-21:00",
+          "fri": "12:00-23:00",
+          "sat": "10:00-23:00",
+          "sun": "12:00-21:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8D%E7%B4%94%E5%96%AB%E8%8C%B6%E3%83%89%E3%83%BC%E3%83%97%20%E4%B8%AD%E9%87%8E%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E6%96%B0%E4%BA%951-9-3%20%E3%82%B0%E3%83%AC%E3%83%BC%E3%82%B9%E3%83%92%E3%83%ABTMY2F",
+        "note": "昭和レトロ風・クリームソーダ。上野御徒町にも店舗あり。評価・営業時間は食べログ、不定休との情報もあり。"
+      },
+      {
+        "name": "cafe DALI",
+        "category": "kissaten",
+        "area": "品川",
+        "rating": 3.28,
+        "reviews": 120,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.12,
+        "address": "東京都港区港南2-6-10 三矢ビルB1F",
+        "hours": {
+          "mon": "07:30-22:30",
+          "tue": "07:30-22:30",
+          "wed": "07:30-22:30",
+          "thu": "07:30-22:30",
+          "fri": "07:30-22:30",
+          "sat": "07:30-22:30",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=cafe%20DALI%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E6%B8%AF%E5%8D%972-6-10%20%E4%B8%89%E7%9F%A2%E3%83%93%E3%83%ABB1F",
+        "note": "品川港南口の昭和レトロ喫茶。営業時間はplaces details、評価は食べログ。平日7:00-22:00・土11:00-19:00とする掲載もあり要確認。"
+      },
+      {
+        "name": "名曲喫茶ヴィオロン",
+        "category": "kissaten",
+        "area": "阿佐ヶ谷",
+        "rating": 3.19,
+        "reviews": 59,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.05,
+        "address": "東京都杉並区阿佐谷北2-9-5",
+        "hours": {
+          "mon": "12:00-17:00",
+          "tue": null,
+          "wed": "12:00-17:00",
+          "thu": "12:00-17:00",
+          "fri": "12:00-17:00",
+          "sat": "12:00-17:00",
+          "sun": "12:00-17:00"
+        },
+        "closed_days": [
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%90%8D%E6%9B%B2%E5%96%AB%E8%8C%B6%E3%83%B4%E3%82%A3%E3%82%AA%E3%83%AD%E3%83%B3%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%98%BF%E4%BD%90%E8%B0%B7%E5%8C%972-9-5",
+        "note": "1979年創業の名曲喫茶。表示はレコードタイム、夜はライブタイム(時刻は演目次第)。評価は食べログ。"
+      }
+    ],
+    "restaurant": [
+      {
+        "name": "トマト",
+        "category": "restaurant",
+        "area": "荻窪",
+        "rating": 4.25,
+        "reviews": 2910,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.9,
+        "address": "東京都杉並区荻窪5-20-7 吉田ビル1F",
+        "hours": {
+          "mon": "11:30-13:30/17:30-20:30",
+          "tue": "11:30-13:30/17:30-20:30",
+          "wed": null,
+          "thu": null,
+          "fri": "11:30-13:30/17:30-20:30",
+          "sat": "11:30-13:30/17:30-20:30",
+          "sun": "11:30-13:30/17:30-20:30"
+        },
+        "closed_days": [
+          "wed",
+          "thu"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%88%E3%83%9E%E3%83%88%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E8%8D%BB%E7%AA%AA5-20-7%20%E5%90%89%E7%94%B0%E3%83%93%E3%83%AB1F",
+        "note": "荻窪の欧風カレー名店。水・木定休、売り切れ次第終了・不定休あり。"
+      },
+      {
+        "name": "洋食アカシア新宿本店",
+        "category": "restaurant",
+        "area": "新宿",
+        "rating": 4.38,
+        "reviews": 201,
+        "rating_source": "google",
+        "rating_normalized": 4.38,
+        "address": "東京都新宿区新宿3-22-10",
+        "hours": {
+          "mon": "11:00-20:30",
+          "tue": "11:00-20:30",
+          "wed": "11:00-20:30",
+          "thu": "11:00-20:30",
+          "fri": "11:00-21:00",
+          "sat": "11:00-21:00",
+          "sun": "11:00-21:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%8B%E9%A3%9F%E3%82%A2%E3%82%AB%E3%82%B7%E3%82%A2%E6%96%B0%E5%AE%BF%E6%9C%AC%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%96%B0%E5%AE%BF3-22-10",
+        "note": "新宿三丁目の老舗洋食。ロールキャベツシチュー。支店ありだが本店として収録。既存pool.jsonより転用。"
+      },
+      {
+        "name": "珍々軒",
+        "category": "restaurant",
+        "area": "上野",
+        "rating": 3.49,
+        "reviews": 1948,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都台東区上野6-12-2",
+        "hours": {
+          "mon": null,
+          "tue": "10:00-23:00",
+          "wed": "10:00-23:00",
+          "thu": "10:00-23:00",
+          "fri": "10:00-23:00",
+          "sat": "10:00-23:00",
+          "sun": "10:00-20:00"
+        },
+        "closed_days": [
+          "mon"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%8F%8D%E3%80%85%E8%BB%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%8F%B0%E6%9D%B1%E5%8C%BA%E4%B8%8A%E9%87%8E6-12-2",
+        "note": "上野アメ横ガード下の町中華。炒飯・餃子。月曜定休（祝日の場合翌日）。"
+      },
+      {
+        "name": "長崎飯店 渋谷店",
+        "category": "restaurant",
+        "area": "渋谷",
+        "rating": 3.49,
+        "reviews": 965,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都渋谷区道玄坂1-9-1 梅山ビル1F",
+        "hours": {
+          "mon": "11:00-14:30/17:10-22:00",
+          "tue": "11:00-14:30/17:10-22:00",
+          "wed": "11:00-14:30/17:10-22:00",
+          "thu": "11:00-14:30/17:10-22:00",
+          "fri": "11:00-14:30/17:10-22:00",
+          "sat": "11:00-14:30",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%95%B7%E5%B4%8E%E9%A3%AF%E5%BA%97%20%E6%B8%8B%E8%B0%B7%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E9%81%93%E7%8E%84%E5%9D%821-9-1%20%E6%A2%85%E5%B1%B1%E3%83%93%E3%83%AB1F",
+        "note": "渋谷の長崎料理。ちゃんぽん・皿うどん。土曜は昼のみ、日曜定休。"
+      },
+      {
+        "name": "ハヤシ屋中野荘",
+        "category": "restaurant",
+        "area": "中野",
+        "rating": 3.49,
+        "reviews": 802,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.29,
+        "address": "東京都中野区中野5-55-15",
+        "hours": {
+          "mon": "11:00-22:30",
+          "tue": "11:00-22:30",
+          "wed": "11:00-22:30",
+          "thu": "11:00-22:30",
+          "fri": "11:00-22:30",
+          "sat": "11:00-22:30",
+          "sun": "11:00-22:30"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%8F%E3%83%A4%E3%82%B7%E5%B1%8B%E4%B8%AD%E9%87%8E%E8%8D%98%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E5-55-15",
+        "note": "中野の懐古洋食。ナポリタン・オムハヤシ。不定休。"
+      },
+      {
+        "name": "神楽坂 龍公亭",
+        "category": "restaurant",
+        "area": "飯田橋",
+        "rating": 3.47,
+        "reviews": 417,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.28,
+        "address": "東京都新宿区神楽坂3-5",
+        "hours": {
+          "mon": "11:00-15:00/17:00-22:00",
+          "tue": "11:00-15:00/17:00-22:00",
+          "wed": "11:00-15:00/17:00-22:00",
+          "thu": "11:00-15:00/17:00-22:00",
+          "fri": "11:00-15:00/17:00-22:00",
+          "sat": "11:00-15:00/17:00-22:00",
+          "sun": null
+        },
+        "closed_days": [
+          "sun"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%A5%9E%E6%A5%BD%E5%9D%82%20%E9%BE%8D%E5%85%AC%E4%BA%AD%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%A5%9E%E6%A5%BD%E5%9D%823-5",
+        "note": "神楽坂、1889年創業の広東料理。土鍋麻婆豆腐。日曜と第1・3月曜定休。"
+      },
+      {
+        "name": "新雪園",
+        "category": "restaurant",
+        "area": "下北沢",
+        "rating": 3.45,
+        "reviews": 373,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.26,
+        "address": "東京都世田谷区北沢2-9-24 博雅ビル1F",
+        "hours": {
+          "mon": "11:00-04:00",
+          "tue": "11:00-04:00",
+          "wed": null,
+          "thu": "11:00-04:00",
+          "fri": "11:00-04:00",
+          "sat": "11:00-04:00",
+          "sun": "11:00-04:00"
+        },
+        "closed_days": [
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E9%9B%AA%E5%9C%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8C%97%E6%B2%A22-9-24%20%E5%8D%9A%E9%9B%85%E3%83%93%E3%83%AB1F",
+        "note": "下北沢の町中華。水曜定休。営業時間は食べログに記載がなく他媒体（11:00-翌4:00、早じまいあり）による。"
+      },
+      {
+        "name": "中華料理 天王",
+        "category": "restaurant",
+        "area": "高円寺",
+        "rating": 3.45,
+        "reviews": 308,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.26,
+        "address": "東京都杉並区高円寺南3-35-15",
+        "hours": {
+          "mon": "11:30-19:00",
+          "tue": null,
+          "wed": null,
+          "thu": "11:30-19:00",
+          "fri": "11:30-19:00",
+          "sat": "11:30-19:00",
+          "sun": "11:30-19:00"
+        },
+        "closed_days": [
+          "tue",
+          "wed"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E6%96%99%E7%90%86%20%E5%A4%A9%E7%8E%8B%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%9D%89%E4%B8%A6%E5%8C%BA%E9%AB%98%E5%86%86%E5%AF%BA%E5%8D%973-35-15",
+        "note": "高円寺の町中華。生姜醤油ラーメン。火・水定休。"
+      },
+      {
+        "name": "四川料理 笹華",
+        "category": "restaurant",
+        "area": "笹塚",
+        "rating": 3.29,
+        "reviews": 110,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.13,
+        "address": "東京都渋谷区笹塚2-22-5 セイワパラシオン笹塚101号室",
+        "hours": {
+          "mon": "11:00-15:00/17:00-22:00",
+          "tue": null,
+          "wed": "11:00-15:00/17:00-22:00",
+          "thu": "11:00-15:00/17:00-22:00",
+          "fri": "11:00-15:00/17:00-22:00",
+          "sat": "11:00-15:00/17:00-22:00",
+          "sun": "11:00-15:00/17:00-22:00"
+        },
+        "closed_days": [
+          "tue"
+        ],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E5%B7%9D%E6%96%99%E7%90%86%20%E7%AC%B9%E8%8F%AF%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%8B%E8%B0%B7%E5%8C%BA%E7%AC%B9%E5%A1%9A2-22-5%20%E3%82%BB%E3%82%A4%E3%83%AF%E3%83%91%E3%83%A9%E3%82%B7%E3%82%AA%E3%83%B3%E7%AC%B9%E5%A1%9A101%E5%8F%B7%E5%AE%A4",
+        "note": "笹塚の四川料理。よだれ鶏。火曜定休。食べログ評価3.29（110件、確認時点）。営業時間はNAVITIME等の掲載値。"
+      },
+      {
+        "name": "台湾家庭料理 瑞麟軒",
+        "category": "restaurant",
+        "area": "千歳烏山",
+        "rating": 3.27,
+        "reviews": 63,
+        "rating_source": "tabelog",
+        "rating_normalized": 4.12,
+        "address": "東京都世田谷区南烏山5-13-4 パティオプラザ2F",
+        "hours": {
+          "mon": "11:00-15:00/17:00-23:00",
+          "tue": "11:00-15:00/17:00-23:00",
+          "wed": "11:00-15:00/17:00-23:00",
+          "thu": "11:00-15:00/17:00-23:00",
+          "fri": "11:00-15:00/17:00-23:00",
+          "sat": "11:00-15:00/17:00-23:00",
+          "sun": "11:00-15:00/17:00-23:00"
+        },
+        "closed_days": [],
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E6%B9%BE%E5%AE%B6%E5%BA%AD%E6%96%99%E7%90%86%20%E7%91%9E%E9%BA%9F%E8%BB%92%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%96%E7%94%B0%E8%B0%B7%E5%8C%BA%E5%8D%97%E7%83%8F%E5%B1%B15-13-4%20%E3%83%91%E3%83%86%E3%82%A3%E3%82%AA%E3%83%97%E3%83%A9%E3%82%B62F",
+        "note": "千歳烏山の台湾家庭料理。定休日なし。"
+      }
+    ]
+  }
 }
