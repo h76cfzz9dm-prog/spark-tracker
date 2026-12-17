@@ -1,142 +1,136 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T02:10:36.308234+09:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T08:58:12.467663+09:00",
   "music": {
-    "title": "First Impressions",
-    "artist": "Keeth",
-    "date": "2026-12-09",
-    "url": "https://radiojuicy.bandcamp.com/album/first-impressions",
-    "cover": "https://f4.bcbits.com/img/a3974287839_10.jpg",
-    "source": "Bandcamp",
-    "tracks": [
-      {
-        "name": "Dadida",
-        "sec": 193
-      },
-      {
-        "name": "The Way I Am",
-        "sec": 223
-      },
-      {
-        "name": "Cocoa",
-        "sec": 158
-      },
-      {
-        "name": "Guitar Court",
-        "sec": 197
-      },
-      {
-        "name": "Station",
-        "sec": 166
-      },
-      {
-        "name": "Jésus",
-        "sec": 194
-      }
-    ]
+    "title": "2023-2026",
+    "artist": "JOHNNASCUS",
+    "date": "2026-12-05",
+    "url": "https://musicbrainz.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6",
+    "cover": "https://coverartarchive.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6/front-250",
+    "source": "MusicBrainz"
   },
   "music_b": {
-    "title": "Simony",
-    "artist": "Cult Of The Damned",
-    "date": "2026-04-15",
-    "url": "https://cultofthedamned.bandcamp.com/album/simony",
-    "cover": "https://f4.bcbits.com/img/a0624772015_10.jpg",
-    "source": "Bandcamp",
+    "title": "Basement Beats Vol. 2",
+    "artist": "Saadyah Tzvi",
+    "date": "2012-01-01",
+    "url": "https://musicbrainz.org/release-group/c3b50ab6-d4eb-4d4b-9fcd-0d1221ae09e2",
+    "cover": "https://coverartarchive.org/release-group/c3b50ab6-d4eb-4d4b-9fcd-0d1221ae09e2/front-250",
+    "source": "MusicBrainz",
     "tracks": [
       {
-        "name": "EXT. CAR PARK - NIGHT",
-        "sec": 300
+        "name": "Distrust the Deceiver",
+        "sec": 186
       },
       {
-        "name": "DEET",
-        "sec": 202
+        "name": "Euphonious",
+        "sec": 97
       },
       {
-        "name": "MEDICINE MAN",
-        "sec": 195
+        "name": "Digital Prey",
+        "sec": 115
       },
       {
-        "name": "CAPITAL POUND SIGN",
-        "sec": 198
+        "name": "Joyous Persistence",
+        "sec": 210
       },
       {
-        "name": "CREEKIN",
-        "sec": 243
+        "name": "It's You",
+        "sec": 154
       },
       {
-        "name": "COVENANT",
-        "sec": 233
+        "name": "Kinematics",
+        "sec": 152
       },
       {
-        "name": "SAPNIN",
-        "sec": 238
+        "name": "Devoted Existence",
+        "sec": 217
       },
       {
-        "name": "AND THEN SOME",
-        "sec": 191
+        "name": "Berceuses",
+        "sec": 130
       },
       {
-        "name": "THE NEXT MOVE",
-        "sec": 300
+        "name": "Lackadaisical Teatime",
+        "sec": 234
       },
       {
-        "name": "SLUM LAWDS",
-        "sec": 259
+        "name": "Re:Rotate",
+        "sec": 219
+      },
+      {
+        "name": "Onward Voyage",
+        "sec": 125
+      },
+      {
+        "name": "Drinkin' Again",
+        "sec": 168
+      },
+      {
+        "name": "MCMLXXXIV",
+        "sec": 75
+      },
+      {
+        "name": "Quite Peculiar",
+        "sec": 135
+      },
+      {
+        "name": "10:07",
+        "sec": 105
       }
     ]
   },
   "music_stale": false,
   "knowledge": {
-    "title": "Insentient “cognition”?",
-    "date": "2023-3-4",
-    "url": "https://doi.org/10.51291/2377-7478.1780",
+    "title": "We don’t need a science of animal consciousness. On the unexpected insights gained from Walter Veit’s “A philosophy for the science of animal consciousness”",
+    "date": "2024-8-27",
+    "url": "https://doi.org/10.26913/ava1202401",
     "source": "Crossref"
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
-    "venue": "MIKKAL Gallery",
-    "start": "2026-11-19",
-    "end": "2026-12-21",
-    "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
+    "name": "May Masutani 「Without Discrete Divisions」",
+    "venue": "白紙",
+    "start": "2026-12-12",
+    "end": "2026-12-25",
+    "url": "https://www.tokyoartbeat.com/events/-/May-Masutani-Without-Discrete-Divisions/6-A93-F10-D/2026-12-12",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E7%B4%99+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
     {
-      "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
-      "venue": "MIKKAL Gallery",
-      "start": "2026-11-19",
-      "end": "2026-12-21",
-      "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
+      "name": "May Masutani 「Without Discrete Divisions」",
+      "venue": "白紙",
+      "start": "2026-12-12",
+      "end": "2026-12-25",
+      "url": "https://www.tokyoartbeat.com/events/-/May-Masutani-Without-Discrete-Divisions/6-A93-F10-D/2026-12-12",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E7%B4%99+%E6%9D%B1%E4%BA%AC"
     },
     {
-      "name": "「curatorʼs vol.7 牡丹靖佳『夜の帳』」",
-      "venue": "GALLERY TAGA 2",
-      "start": "2026-11-19",
+      "name": "湯浅啓輔 「足音の重なり」",
+      "venue": "ぎゃらりー由芽",
+      "start": "2026-12-05",
+      "end": "2026-12-20",
+      "url": "https://www.tokyoartbeat.com/events/-/Keisuke-Yuasa-Exhibition/8459939-D/2026-12-05",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8E%E3%82%83%E3%82%89%E3%82%8A%E3%83%BC%E7%94%B1%E8%8A%BD+%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "name": "小泉遼 「中心をどこに置くか」",
+      "venue": "SH GALLERY",
+      "start": "2026-11-28",
       "end": "2026-12-19",
-      "url": "https://www.tokyoartbeat.com/events/-/Curators-Vol7-Yasuyoshi-Botan-Night-Veil/3616-D940/2026-11-19",
+      "url": "https://www.tokyoartbeat.com/events/-/Ryo-Koizumi-Exhibition/DBF9-C168/2026-11-28",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=GALLERY+TAGA+2+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "たじまひろえ 「檸檬の約束」",
-      "venue": "one room gallery",
-      "start": "2026-11-01",
-      "end": "2026-12-27",
-      "url": "https://www.tokyoartbeat.com/events/-/Hiroe-Tajima-Lemon-Promise/one-room-gallery/2026-11-01",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=one+room+gallery+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=SH+GALLERY+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
