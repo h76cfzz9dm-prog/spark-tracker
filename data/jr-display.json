@@ -35,36 +35,6 @@
       }
     ]
   },
-  "music_stale": false,
-  "knowledge": {
-    "title": "Insentient “cognition”?",
-    "date": "2023-3-4",
-    "url": "https://doi.org/10.51291/2377-7478.1780",
-    "source": "Crossref"
-  },
-  "knowledge_stale": false,
-  "tokyo": {
-    "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
-    "venue": "MIKKAL Gallery",
-    "start": "2026-11-19",
-    "end": "2026-12-21",
-    "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
-    "source": "Tokyo Art Beat",
-    "category": "event",
-    "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
-  },
-  "tokyo_stale": false,
-  "journey": [
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-05.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-06.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-07.jpg?v=202612180053",
-    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-08.jpg?v=202612180053"
-  ],
   "music_b": {
     "title": "Simony",
     "artist": "Cult Of The Damned",
@@ -115,6 +85,25 @@
       }
     ]
   },
+  "music_stale": false,
+  "knowledge": {
+    "title": "Insentient “cognition”?",
+    "date": "2023-3-4",
+    "url": "https://doi.org/10.51291/2377-7478.1780",
+    "source": "Crossref"
+  },
+  "knowledge_stale": false,
+  "tokyo": {
+    "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
+    "venue": "MIKKAL Gallery",
+    "start": "2026-11-19",
+    "end": "2026-12-21",
+    "url": "https://www.tokyoartbeat.com/events/-/Nina-Prokofieva-Nostalghia/mikkal-gallery/2026-11-19",
+    "source": "Tokyo Art Beat",
+    "category": "event",
+    "hours_verified": false,
+    "map_url": "https://www.google.com/maps/search/?api=1&query=MIKKAL+Gallery+%E6%9D%B1%E4%BA%AC"
+  },
   "tokyo_events": [
     {
       "name": "ニナ・プロコフィエヴァ 「ノスタルジア」",
@@ -149,5 +138,16 @@
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=one+room+gallery+%E6%9D%B1%E4%BA%AC"
     }
+  ],
+  "tokyo_stale": false,
+  "journey": [
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-01.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-02.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-03.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-04.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-05.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-06.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-07.jpg",
+    "https://raw.githubusercontent.com/h76cfzz9dm-prog/spark-tracker/main/data/journey/2026-12-18-08.jpg"
   ]
 }
