@@ -1,161 +1,21 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T08:58:12.467663+09:00",
+  "updated_at": "2026-12-18T12:37:53.220220+09:00",
   "music": {
-    "title": "2023-2026",
-    "artist": "JOHNNASCUS",
-    "date": "2026-12-05",
-    "url": "https://musicbrainz.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6",
-    "cover": "https://coverartarchive.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6/front-250",
-    "source": "MusicBrainz",
-    "tracks": [
-      {
-        "name": "2025.05.24",
-        "sec": 183
-      },
-      {
-        "name": "never wanted",
-        "sec": 179
-      },
-      {
-        "name": "2026.06.10",
-        "sec": 192
-      },
-      {
-        "name": "2024.10.23",
-        "sec": 331
-      },
-      {
-        "name": "2025.01.11",
-        "sec": 175
-      },
-      {
-        "name": "2025.09.03",
-        "sec": 246
-      },
-      {
-        "name": "2024.09.13",
-        "sec": 93
-      },
-      {
-        "name": "temporary v1",
-        "sec": 55
-      },
-      {
-        "name": "temporary v2",
-        "sec": 144
-      },
-      {
-        "name": "2025.07.18",
-        "sec": 242
-      },
-      {
-        "name": "2024.08.31",
-        "sec": 137
-      },
-      {
-        "name": "2025.01.30",
-        "sec": 306
-      },
-      {
-        "name": "2.0",
-        "sec": 209
-      },
-      {
-        "name": "tongues",
-        "sec": 187
-      },
-      {
-        "name": "2025.08.19",
-        "sec": 261
-      },
-      {
-        "name": "2025.07.28",
-        "sec": 236
-      },
-      {
-        "name": "2024.09.14",
-        "sec": 254
-      },
-      {
-        "name": "gotten dumber",
-        "sec": 146
-      },
-      {
-        "name": "nohj.scus.na",
-        "sec": 284
-      }
-    ]
+    "title": "Segue",
+    "artist": "Vilde but Sober",
+    "date": "2026-12-04",
+    "url": "https://radiojuicy.bandcamp.com/album/segue",
+    "cover": "https://f4.bcbits.com/img/a1864598425_10.jpg",
+    "source": "Bandcamp"
   },
   "music_b": {
-    "title": "Basement Beats Vol. 2",
-    "artist": "Saadyah Tzvi",
-    "date": "2012-01-01",
-    "url": "https://musicbrainz.org/release-group/c3b50ab6-d4eb-4d4b-9fcd-0d1221ae09e2",
-    "cover": "https://coverartarchive.org/release-group/c3b50ab6-d4eb-4d4b-9fcd-0d1221ae09e2/front-250",
-    "source": "MusicBrainz",
-    "tracks": [
-      {
-        "name": "Distrust the Deceiver",
-        "sec": 186
-      },
-      {
-        "name": "Euphonious",
-        "sec": 97
-      },
-      {
-        "name": "Digital Prey",
-        "sec": 115
-      },
-      {
-        "name": "Joyous Persistence",
-        "sec": 210
-      },
-      {
-        "name": "It's You",
-        "sec": 154
-      },
-      {
-        "name": "Kinematics",
-        "sec": 152
-      },
-      {
-        "name": "Devoted Existence",
-        "sec": 217
-      },
-      {
-        "name": "Berceuses",
-        "sec": 130
-      },
-      {
-        "name": "Lackadaisical Teatime",
-        "sec": 234
-      },
-      {
-        "name": "Re:Rotate",
-        "sec": 219
-      },
-      {
-        "name": "Onward Voyage",
-        "sec": 125
-      },
-      {
-        "name": "Drinkin' Again",
-        "sec": 168
-      },
-      {
-        "name": "MCMLXXXIV",
-        "sec": 75
-      },
-      {
-        "name": "Quite Peculiar",
-        "sec": 135
-      },
-      {
-        "name": "10:07",
-        "sec": 105
-      }
-    ]
+    "title": "One Night on Earth",
+    "artist": "Sniff, Caneva & Hush One",
+    "date": "2026-01-26",
+    "url": "https://williamsniff.bandcamp.com/album/one-night-on-earth",
+    "cover": "https://f4.bcbits.com/img/a4142111231_10.jpg",
+    "source": "Bandcamp"
   },
   "music_stale": false,
   "knowledge": {
