@@ -1,149 +1,145 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T22:06:06.462+09:00",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T08:55:31+09:00",
   "music": {
-    "title": "NEW GAME PLUS",
-    "artist": "Madi Serket",
-    "date": "2026-01-16",
-    "url": "https://madiserket.bandcamp.com/album/new-game-plus",
-    "cover": "https://f4.bcbits.com/img/a3026012235_5.jpg",
-    "genre": "Drumless Hip Hop / Experimental Hip-Hop",
-    "genre_group": "Drumless",
+    "title": "DRUMLESS SOUL",
+    "artist": "Jus One",
+    "date": "2025-09-21",
+    "url": "https://jusone.bandcamp.com/album/drumless-soul",
+    "cover": "https://f4.bcbits.com/img/a4121770526_5.jpg",
+    "source": "Bandcamp",
+    "genre": "Drumless Hip-Hop / Underground Hip-Hop",
     "tracks": [
       {
-        "name": "DON'T CALL IT A COMEBACK",
-        "sec": 116
+        "name": "WALK ON WATER",
+        "sec": 114
       },
       {
-        "name": "2ADVANCED ft. Lichh",
-        "sec": 170
+        "name": "LEVEL SEVEN (feat grea8gawd)",
+        "sec": 179
       },
       {
-        "name": "DENNIS RODMAN",
-        "sec": 138
+        "name": "DRUMLESS SOUL",
+        "sec": 249
       },
       {
-        "name": "APEX",
-        "sec": 154
+        "name": "THE CHOICE IS YOURS",
+        "sec": 225
       },
       {
-        "name": "FAT BREASTS",
-        "sec": 135
+        "name": "COMING FOR OURS",
+        "sec": 222
       },
       {
-        "name": "LIGHTNING N MATER ft. soapylou",
-        "sec": 111
+        "name": "SHINING WIT MY SOUL",
+        "sec": 206
       }
     ],
-    "source": "Bandcamp"
+    "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "DEAR, REVERIE",
-    "artist": "9host",
-    "date": "2025-06-13",
-    "url": "https://9host.bandcamp.com/album/dear-reverie",
-    "cover": "https://f4.bcbits.com/img/a0175017375_5.jpg",
-    "genre": "Abstract Hip-Hop",
-    "genre_group": "Abstract Hip-Hop",
+    "title": "High Fidelity",
+    "artist": "F-Note The Visionary",
+    "date": "2026-02-18",
+    "url": "https://fnotethevisionary.bandcamp.com/album/high-fidelity",
+    "cover": "https://f4.bcbits.com/img/a4005723130_5.jpg",
+    "source": "Bandcamp",
+    "genre": "Abstract Hip-Hop / Jazz Rap / Drumless Hip-Hop",
     "tracks": [
       {
-        "name": "EXORDIUM",
-        "sec": 76
+        "name": "WordUp! Open Mic Intro (feat. Louis ConPhliction)",
+        "sec": 64
       },
       {
-        "name": "INVISIBLE",
-        "sec": 142
+        "name": "Pain",
+        "sec": 115
       },
       {
-        "name": "ILL WILL (feat. EZRA'S HEAVEN)",
-        "sec": 248
+        "name": "Center Of Madness",
+        "sec": 186
       },
       {
-        "name": "ÅMEN?",
-        "sec": 81
+        "name": "All Good / All Bad",
+        "sec": 121
       },
       {
-        "name": "LILITH",
-        "sec": 206
+        "name": "WindSpeaks",
+        "sec": 104
       },
       {
-        "name": "♱",
-        "sec": 85
+        "name": "Reminisce",
+        "sec": 105
       }
     ],
-    "source": "Bandcamp"
+    "genre_group": "Abstract Hip-Hop"
   },
   "music_c": {
-    "title": "Selling Hope Buying Time",
-    "artist": "The Pinch",
-    "date": "2025-08-22",
-    "url": "https://thepinch.bandcamp.com/album/selling-hope-buying-time",
-    "cover": "https://f4.bcbits.com/img/a2434449229_5.jpg",
-    "genre": "Jazz Rap / Boom Bap",
-    "genre_group": "Jazz Rap",
+    "title": "Tabula Rasa",
+    "artist": "Meduulla & Ethan Hill",
+    "date": "2025-08-03",
+    "url": "https://meduulla.bandcamp.com/album/tabula-rasa",
+    "cover": "https://f4.bcbits.com/img/a1193806687_10.jpg",
+    "source": "Bandcamp",
+    "genre": "Jazz Rap / UK Hip-Hop / Spoken Word",
     "tracks": [
       {
-        "name": "Midday Marauders",
-        "sec": 217
+        "name": "Meduulla & Ethan Hill - Shangri La",
+        "sec": 84
       },
       {
-        "name": "Stay Free",
-        "sec": 194
+        "name": "Meduulla & Ethan Hill - Rule No.1 (feat. Summer Pearl & Niambi)",
+        "sec": 169
       },
       {
-        "name": "Selling Hope Buying Time",
-        "sec": 262
+        "name": "Meduulla & Ethan Hill - Baldwin",
+        "sec": 125
       },
       {
-        "name": "Braindead",
-        "sec": 205
+        "name": "Meduulla & Ethan Hill - Wolfpack",
+        "sec": 166
       },
       {
-        "name": "The Truth",
-        "sec": 258
+        "name": "Meduulla & Ethan Hill - Tabula Rasa",
+        "sec": 29
       },
       {
-        "name": "Travelling",
-        "sec": 221
+        "name": "Meduulla & Ethan Hill - Writers Revival",
+        "sec": 93
       }
     ],
-    "source": "Bandcamp"
+    "genre_group": "Jazz Rap"
   },
   "music_d": {
-    "title": "The Oven Door",
-    "artist": "Lexus",
-    "date": "2026-07-31",
-    "url": "https://lexmusic14.bandcamp.com/album/the-oven-door",
-    "cover": "https://f4.bcbits.com/img/a0478646329_5.jpg",
-    "genre": "Underground Hip Hop / UK Hip Hop",
-    "genre_group": "Underground Hip-Hop",
+    "title": "Typha",
+    "artist": "Typha",
+    "date": "2026-02-06",
+    "url": "https://typha.bandcamp.com/album/typha",
+    "cover": "https://f4.bcbits.com/img/a1724451922_5.jpg",
+    "source": "Bandcamp",
+    "genre": "Indie Rock / Math Rock / Midwest Emo",
     "tracks": [
       {
-        "name": "Mr. Tek",
-        "sec": 172
+        "name": "Much Logic, Great Advance",
+        "sec": 302
       },
       {
-        "name": "No Evil",
-        "sec": 163
+        "name": "1st & 3rd",
+        "sec": 189
       },
       {
-        "name": "Best Friend",
-        "sec": 148
+        "name": "Glass Baby",
+        "sec": 286
       },
       {
-        "name": "Dat Nuh Right",
-        "sec": 159
+        "name": "What's...Uh the Deal with Karen?",
+        "sec": 222
       },
       {
-        "name": "Lucky Lucky Man",
-        "sec": 135
-      },
-      {
-        "name": "Cutfrote",
-        "sec": 143
+        "name": "Further",
+        "sec": 239
       }
     ],
-    "source": "Bandcamp"
+    "genre_group": "Indie Rock × Math Rock"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -155,15 +151,19 @@
     "https://madiserket.bandcamp.com/album/new-game-plus",
     "https://9host.bandcamp.com/album/dear-reverie",
     "https://thepinch.bandcamp.com/album/selling-hope-buying-time",
-    "https://lexmusic14.bandcamp.com/album/the-oven-door"
+    "https://lexmusic14.bandcamp.com/album/the-oven-door",
+    "https://jusone.bandcamp.com/album/drumless-soul",
+    "https://fnotethevisionary.bandcamp.com/album/high-fidelity",
+    "https://meduulla.bandcamp.com/album/tabula-rasa",
+    "https://typha.bandcamp.com/album/typha"
   ],
   "genre_counts": {
-    "Drumless": 1,
-    "Abstract Hip-Hop": 1,
-    "Jazz Rap": 1,
+    "Drumless": 2,
+    "Abstract Hip-Hop": 2,
+    "Jazz Rap": 2,
     "Underground Hip-Hop": 1,
     "Boom Bap": 0,
     "Experimental Hip-Hop": 0,
-    "Indie Rock × Math Rock": 0
+    "Indie Rock × Math Rock": 1
   }
 }
