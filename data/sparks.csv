@@ -329,3 +329,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-18T11:12:55+00:00,LI,stocktwits_new,,,v1
 2026-12-18T11:12:55+00:00,ADBE,stocktwits_new,,,v1
 2026-12-18T11:12:55+00:00,GDX,stocktwits_new,,,v1
+2026-12-18T12:50:49+00:00,CDE,stocktwits_new,,,v1
+2026-12-18T12:50:49+00:00,BYDDY,stocktwits_new,,,v1
+2026-12-18T12:50:49+00:00,FUN,stocktwits_new,,,v1
+2026-12-18T12:50:49+00:00,VG,stocktwits_new,,,v1
