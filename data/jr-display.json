@@ -29,7 +29,8 @@
         "name": "Influence",
         "sec": 171
       }
-    ]
+    ],
+    "genre": "Indie Electronic · Soul · Jazz"
   },
   "music_b": {
     "title": "One Night on Earth",
@@ -95,7 +96,8 @@
         "name": "Donny",
         "sec": 190
       }
-    ]
+    ],
+    "genre": "Alternative Hip-Hop"
   },
   "music_stale": false,
   "knowledge": {
