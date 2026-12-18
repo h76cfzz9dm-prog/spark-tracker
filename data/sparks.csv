@@ -353,3 +353,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-18T19:46:53+00:00,NVTS,stocktwits_new,,,v1
 2026-12-18T19:46:53+00:00,CORT,stocktwits_new,,,v1
 2026-12-18T19:46:53+00:00,ADMA,stocktwits_new,,,v1
+2026-12-18T21:25:05+00:00,AKAM,stocktwits_new,,,v1
+2026-12-18T21:25:05+00:00,RKT,stocktwits_new,,,v1
