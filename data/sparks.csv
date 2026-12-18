@@ -338,3 +338,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-18T13:52:27+00:00,KO,stocktwits_new,,,v1
 2026-12-18T13:52:27+00:00,RSI,stocktwits_new,,,v1
 2026-12-18T13:52:27+00:00,UPS,stocktwits_new,,,v1
+2026-12-18T16:18:34+00:00,UP,apewisdom,15,3,v1
+2026-12-18T16:18:34+00:00,PANW,stocktwits_new,,,v1
+2026-12-18T16:18:34+00:00,FTNT,stocktwits_new,,,v1
+2026-12-18T16:18:34+00:00,S,stocktwits_new,,,v1
+2026-12-18T16:18:34+00:00,BUG,stocktwits_new,,,v1
