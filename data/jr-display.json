@@ -7,7 +7,85 @@
     "date": "2026-12-05",
     "url": "https://musicbrainz.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6",
     "cover": "https://coverartarchive.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6/front-250",
-    "source": "MusicBrainz"
+    "source": "MusicBrainz",
+    "tracks": [
+      {
+        "name": "2025.05.24",
+        "sec": 183
+      },
+      {
+        "name": "never wanted",
+        "sec": 179
+      },
+      {
+        "name": "2026.06.10",
+        "sec": 192
+      },
+      {
+        "name": "2024.10.23",
+        "sec": 331
+      },
+      {
+        "name": "2025.01.11",
+        "sec": 175
+      },
+      {
+        "name": "2025.09.03",
+        "sec": 246
+      },
+      {
+        "name": "2024.09.13",
+        "sec": 93
+      },
+      {
+        "name": "temporary v1",
+        "sec": 55
+      },
+      {
+        "name": "temporary v2",
+        "sec": 144
+      },
+      {
+        "name": "2025.07.18",
+        "sec": 242
+      },
+      {
+        "name": "2024.08.31",
+        "sec": 137
+      },
+      {
+        "name": "2025.01.30",
+        "sec": 306
+      },
+      {
+        "name": "2.0",
+        "sec": 209
+      },
+      {
+        "name": "tongues",
+        "sec": 187
+      },
+      {
+        "name": "2025.08.19",
+        "sec": 261
+      },
+      {
+        "name": "2025.07.28",
+        "sec": 236
+      },
+      {
+        "name": "2024.09.14",
+        "sec": 254
+      },
+      {
+        "name": "gotten dumber",
+        "sec": 146
+      },
+      {
+        "name": "nohj.scus.na",
+        "sec": 284
+      }
+    ]
   },
   "music_b": {
     "title": "Basement Beats Vol. 2",
