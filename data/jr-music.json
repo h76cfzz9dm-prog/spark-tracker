@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T22:06:06.462+09:00",
+  "music": {
+    "title": "NEW GAME PLUS",
+    "artist": "Madi Serket",
+    "date": "2026-01-16",
+    "url": "https://madiserket.bandcamp.com/album/new-game-plus",
+    "cover": "https://f4.bcbits.com/img/a3026012235_5.jpg",
+    "genre": "Drumless Hip Hop / Experimental Hip-Hop",
+    "genre_group": "Drumless",
+    "tracks": [
+      {
+        "name": "DON'T CALL IT A COMEBACK",
+        "sec": 116
+      },
+      {
+        "name": "2ADVANCED ft. Lichh",
+        "sec": 170
+      },
+      {
+        "name": "DENNIS RODMAN",
+        "sec": 138
+      },
+      {
+        "name": "APEX",
+        "sec": 154
+      },
+      {
+        "name": "FAT BREASTS",
+        "sec": 135
+      },
+      {
+        "name": "LIGHTNING N MATER ft. soapylou",
+        "sec": 111
+      }
+    ],
+    "source": "Bandcamp"
+  },
+  "music_b": {
+    "title": "DEAR, REVERIE",
+    "artist": "9host",
+    "date": "2025-06-13",
+    "url": "https://9host.bandcamp.com/album/dear-reverie",
+    "cover": "https://f4.bcbits.com/img/a0175017375_5.jpg",
+    "genre": "Abstract Hip-Hop",
+    "genre_group": "Abstract Hip-Hop",
+    "tracks": [
+      {
+        "name": "EXORDIUM",
+        "sec": 76
+      },
+      {
+        "name": "INVISIBLE",
+        "sec": 142
+      },
+      {
+        "name": "ILL WILL (feat. EZRA'S HEAVEN)",
+        "sec": 248
+      },
+      {
+        "name": "ÅMEN?",
+        "sec": 81
+      },
+      {
+        "name": "LILITH",
+        "sec": 206
+      },
+      {
+        "name": "♱",
+        "sec": 85
+      }
+    ],
+    "source": "Bandcamp"
+  },
+  "music_c": {
+    "title": "Selling Hope Buying Time",
+    "artist": "The Pinch",
+    "date": "2025-08-22",
+    "url": "https://thepinch.bandcamp.com/album/selling-hope-buying-time",
+    "cover": "https://f4.bcbits.com/img/a2434449229_5.jpg",
+    "genre": "Jazz Rap / Boom Bap",
+    "genre_group": "Jazz Rap",
+    "tracks": [
+      {
+        "name": "Midday Marauders",
+        "sec": 217
+      },
+      {
+        "name": "Stay Free",
+        "sec": 194
+      },
+      {
+        "name": "Selling Hope Buying Time",
+        "sec": 262
+      },
+      {
+        "name": "Braindead",
+        "sec": 205
+      },
+      {
+        "name": "The Truth",
+        "sec": 258
+      },
+      {
+        "name": "Travelling",
+        "sec": 221
+      }
+    ],
+    "source": "Bandcamp"
+  },
+  "music_d": {
+    "title": "The Oven Door",
+    "artist": "Lexus",
+    "date": "2026-07-31",
+    "url": "https://lexmusic14.bandcamp.com/album/the-oven-door",
+    "cover": "https://f4.bcbits.com/img/a0478646329_5.jpg",
+    "genre": "Underground Hip Hop / UK Hip Hop",
+    "genre_group": "Underground Hip-Hop",
+    "tracks": [
+      {
+        "name": "Mr. Tek",
+        "sec": 172
+      },
+      {
+        "name": "No Evil",
+        "sec": 163
+      },
+      {
+        "name": "Best Friend",
+        "sec": 148
+      },
+      {
+        "name": "Dat Nuh Right",
+        "sec": 159
+      },
+      {
+        "name": "Lucky Lucky Man",
+        "sec": 135
+      },
+      {
+        "name": "Cutfrote",
+        "sec": 143
+      }
+    ],
+    "source": "Bandcamp"
+  },
+  "history": [
+    "https://cultofthedamned.bandcamp.com/album/simony",
+    "https://williamsniff.bandcamp.com/album/one-night-on-earth",
+    "https://radiojuicy.bandcamp.com/album/first-impressions",
+    "https://radiojuicy.bandcamp.com/album/segue",
+    "https://musicbrainz.org/release-group/51ba28e0-b680-4c4e-9f7c-ecc6901beaf6",
+    "https://musicbrainz.org/release-group/c3b50ab6-d4eb-4d4b-9fcd-0d1221ae09e2",
+    "https://madiserket.bandcamp.com/album/new-game-plus",
+    "https://9host.bandcamp.com/album/dear-reverie",
+    "https://thepinch.bandcamp.com/album/selling-hope-buying-time",
+    "https://lexmusic14.bandcamp.com/album/the-oven-door"
+  ],
+  "genre_counts": {
+    "Drumless": 1,
+    "Abstract Hip-Hop": 1,
+    "Jazz Rap": 1,
+    "Underground Hip-Hop": 1,
+    "Boom Bap": 0,
+    "Experimental Hip-Hop": 0,
+    "Indie Rock × Math Rock": 0
+  }
+}
