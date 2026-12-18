@@ -6,8 +6,30 @@
     "artist": "Vilde but Sober",
     "date": "2026-12-04",
     "url": "https://radiojuicy.bandcamp.com/album/segue",
-    "cover": "https://f4.bcbits.com/img/a1864598425_10.jpg",
-    "source": "Bandcamp"
+    "cover": "https://f4.bcbits.com/img/a1864598425_2.jpg",
+    "source": "Bandcamp",
+    "tracks": [
+      {
+        "name": "Quiet Corners",
+        "sec": 125
+      },
+      {
+        "name": "Sway",
+        "sec": 152
+      },
+      {
+        "name": "Ivory Grove",
+        "sec": 164
+      },
+      {
+        "name": "Unfolding",
+        "sec": 194
+      },
+      {
+        "name": "Influence",
+        "sec": 171
+      }
+    ]
   },
   "music_b": {
     "title": "One Night on Earth",
@@ -15,7 +37,65 @@
     "date": "2026-01-26",
     "url": "https://williamsniff.bandcamp.com/album/one-night-on-earth",
     "cover": "https://f4.bcbits.com/img/a4142111231_10.jpg",
-    "source": "Bandcamp"
+    "source": "Bandcamp",
+    "tracks": [
+      {
+        "name": "Draw",
+        "sec": 182
+      },
+      {
+        "name": "Opaque",
+        "sec": 167
+      },
+      {
+        "name": "Soviet ft. CRIMEAPPLE",
+        "sec": 219
+      },
+      {
+        "name": "Polo Jacket",
+        "sec": 185
+      },
+      {
+        "name": "Gallery ft. TK One",
+        "sec": 233
+      },
+      {
+        "name": "Blue Gold",
+        "sec": 186
+      },
+      {
+        "name": "I Don't Know",
+        "sec": 171
+      },
+      {
+        "name": "One Night on Earth",
+        "sec": 208
+      },
+      {
+        "name": "Payday (Skit)",
+        "sec": 43
+      },
+      {
+        "name": "Awkward ft. Figment & Lee Scott",
+        "sec": 283
+      },
+      {
+        "name": "The Remedy",
+        "sec": 140
+      },
+      {
+        "name": "Where ft. Black Josh",
+        "sec": 258
+      },
+      {
+        "name": "Recharge",
+        "sec": 180
+      },
+      {
+        "name": "Donny",
+        "sec": 190
+      }
+    ]
   },
   "music_stale": false,
   "knowledge": {
