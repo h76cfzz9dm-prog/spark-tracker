@@ -80,8 +80,8 @@ let view="cbr";
 
 function esc(s){return s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 
-async function get(path){
-  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}?t=${Date.now()}`,{cache:"no-store",headers:{Authorization:`Bearer ${token}`,Accept:"application/vnd.github.raw+json"}});
+async function get(path,asJSON=false){
+  const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}?ref=main&t=${Date.now()}`,{cache:"no-store",headers:{Authorization:`Bearer ${token}`,Accept:asJSON?"application/vnd.github+json":"application/vnd.github.raw+json"}});
   if(r.status===401||r.status===403||r.status===404&&path==="debate.md")throw new Error("auth");
   if(!r.ok)throw new Error("http "+r.status);
   return r;
@@ -116,7 +116,7 @@ function bubble(t){
 const by=id=>document.getElementById(id), sheet=by('sheet');
 let selected, serial=0, plain='', fileTitle='';
 async function folder(path){
- const list=await (await get(path)).json();
+ const list=await (await get(path,true)).json();
  if(!Array.isArray(list)||list.length>=1000)throw Error('limit');
  return list.map(f=>f.name).sort((a,b)=>a.localeCompare(b,'ja',{numeric:true}));
 }
@@ -222,17 +222,44 @@ function controls(raw,field){
  }
 }
 
-async function showCBR(){
- const raw=await(await get('themes/cbr/session.md')).text();
- if(view!=='cbr'||sheet.open||editing)return;
- const field=k=>raw.split('\n').find(l=>l.startsWith(k+':'))?.split(':').slice(1).join(':').trim()||'—';
- const number=field('議題'), notes=raw.split('## 直近の要約')[1]?.split('## 今回の発言')[0].trim()||'';
- const body=raw.split('## 今回の発言').at(-1).trim();
+let cbrArchiveCache=new Map(), cbrGeneration=0, lastCBR='';
+function cbrTurns(body){
  const turns=[...body.matchAll(/^(?:\d{4}-\d{2}-\d{2} +)?(\d\d:\d\d) +(Muse|dot)[｜|：:]([\s\S]*?)(?=^(?:\d{4}-\d{2}-\d{2} +)?\d\d:\d\d +(?:Muse|dot)[｜|：:]|(?![\s\S]))/gmi)];
- const rows=turns.map((m,i)=>bubble({who:m[2],t:m[1],n:i+1,body:m[3].trim()})).join('');
- app.innerHTML='<header><button id="openX">書き出し</button><h1>CBR 改善会議</h1><div class="meta">'+esc(field('日付'))+'　議題 '+esc(number)+'　'+esc(field('状態'))+'</div><div class="meta">次は '+esc(field('手番'))+'　最終記録 '+esc(field('最終枠'))+'</div></header><main><div class="tabs"><span class="tab on">CBR</span><button class="tab" id="video">動画の履歴</button></div>'+'<div id="tools"></div><div class="memo">'+['現在の議題','本人コメント','次の議題'].filter(k=>!['—','なし'].includes(field(k))).map(k=>k+'　'+esc(field(k))).join('\n')+'</div>'+(notes?'<div class="concl"><h2>今日のまとめ</h2><p>'+esc(notes)+'</p></div>':'')+(rows||'<div class="concl"><p>'+esc(body||'次の発言を待っています')+'</p></div>')+'</main>';
+ return turns.map((m,i)=>({who:m[2],t:m[1],n:i+1,body:m[3].trim()}));
+}
+async function cbrTimeline(raw,readArchive){
+ const field=k=>raw.split('\n').find(l=>l.startsWith(k+':'))?.split(':').slice(1).join(':').trim()||'—';
+ const date=field('日付'),number=field('議題'),notes=raw.split('## 直近の要約')[1]?.split('## 今回の発言')[0].trim()||'';
+ const body=raw.split('## 今回の発言').at(-1).trim(),ids=[...new Set([...notes.matchAll(/^(\d{2,})[｜|]/gm)].map(m=>m[1]))];
+ const archives=await Promise.all(ids.map(async id=>{
+  try{const md=await readArchive('themes/cbr/decisions/'+date+'/'+id+'.md');return {id,md,turns:cbrTurns(md)}}
+  catch{return {id,error:true,turns:[]}}
+ }));
+ // A completed round can briefly exist in both places during the two commits.
+ const live=cbrTurns(body), seen=new Set(archives.flatMap(a=>a.turns.map(t=>t.who+'|'+t.t)));
+ return {date,number,notes,body,archives,live:live.filter(t=>!seen.has(t.who+'|'+t.t))};
+}
+async function readCBRArchive(path){
+ if(cbrArchiveCache.has(path))return cbrArchiveCache.get(path);
+ const md=await(await get(path)).text();
+ cbrArchiveCache.set(path,md);return md;
+}
+async function showCBR(force=false){
+ const generation=++cbrGeneration;
+ const raw=await(await get('themes/cbr/session.md')).text();
+ const field=k=>raw.split('\n').find(l=>l.startsWith(k+':'))?.split(':').slice(1).join(':').trim()||'—';
+ const timeline=await cbrTimeline(raw,readCBRArchive);
+ if(generation!==cbrGeneration||view!=='cbr'||sheet.open||editing)return;
+ const {number,notes,body,archives,live}=timeline;
+ const signature=raw+JSON.stringify(archives);
+ if(!force&&signature===lastCBR&&by('refreshCBR')){by('cbrLoaded').textContent='確認 '+new Date().toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'});return}
+ lastCBR=signature;
+ const history=archives.map(a=>'<div class="meta" style="margin:16px 0 8px">議題 '+esc(a.id)+'　決着済み</div>'+(a.error?'<div class="concl"><p>会話の取得に失敗しました。次の更新で再試行します。</p></div>':a.turns.map(bubble).join(''))).join('');
+ const rows=history+'<div class="meta" style="margin:16px 0 8px">議題 '+esc(number)+'　現在の議論</div>'+(live.length?live.map(bubble).join(''):'<div class="concl"><p>'+esc(body||'次の発言を待っています')+'</p></div>');
+ app.innerHTML='<header><button id="openX">書き出し</button><h1>CBR 改善会議</h1><div class="meta">'+esc(field('日付'))+'　議題 '+esc(number)+'　'+esc(field('状態'))+'</div><div class="meta">次は '+esc(field('手番'))+'　最終記録 '+esc(field('最終枠'))+'</div><div class="meta"><span id="cbrLoaded">確認 '+new Date().toLocaleTimeString('ja-JP',{hour:'2-digit',minute:'2-digit'})+'</span><button id="refreshCBR" style="width:auto;padding:4px 10px;font-size:12px">更新</button></div></header><main><div class="tabs"><span class="tab on">CBR</span><button class="tab" id="video">動画の履歴</button></div>'+'<div id="tools"></div><div class="memo">'+['現在の議題','本人コメント','次の議題'].filter(k=>!['—','なし'].includes(field(k))).map(k=>k+'　'+esc(field(k))).join('\n')+'</div>'+(notes?'<div class="concl"><h2>今日のまとめ</h2><p>'+esc(notes)+'</p></div>':'')+rows+'</main>';
+ by('refreshCBR').onclick=()=>{cbrArchiveCache.clear();showCBR(true).catch(()=>{by('cbrLoaded').textContent='更新に失敗。再試行してください'})};
  controls(raw,field);by('video').onclick=()=>{editing=false;view='today';load()};
- by('openX').onclick=()=>{selected={md:raw,text:raw,title:'CBR '+field('日付'),concl:notes};by('scope').value='one';sheet.showModal();prepare()};
+ by('openX').onclick=()=>{selected={md:raw,text:archives.filter(a=>!a.error).map(a=>a.md).join('\n\n')+'\n\n'+raw,title:'CBR '+field('日付'),concl:notes};by('scope').value='one';sheet.showModal();prepare()};
 }
 
 async function load(){
@@ -265,9 +292,10 @@ async function load(){
   }
 }
 load();
-setInterval(()=>{if(token&&document.visibilityState==="visible")load()},60000);
+setInterval(()=>{if(token&&document.visibilityState==="visible")load()},30000);
 document.addEventListener("visibilitychange",()=>{if(token&&document.visibilityState==="visible")load()});
 window.addEventListener("pageshow",()=>{if(token)load()});
+window.addEventListener("focus",()=>{if(token)load()});
 </script>
 </body>
 </html>
