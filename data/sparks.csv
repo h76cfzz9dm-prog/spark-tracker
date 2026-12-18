@@ -321,3 +321,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-18T05:27:19+00:00,MDB,stocktwits_new,,,v1
 2026-12-18T05:27:19+00:00,DAL,stocktwits_new,,,v1
 2026-12-18T05:27:19+00:00,CRWD,stocktwits_new,,,v1
+2026-12-18T06:07:51+00:00,STX,stocktwits_new,,,v1
+2026-12-18T06:07:51+00:00,BTC,stocktwits_new,,,v1
