@@ -106,17 +106,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "May Masutani 「Without Discrete Divisions」",
-    "venue": "白紙",
-    "start": "2026-12-12",
-    "end": "2026-12-25",
-    "url": "https://www.tokyoartbeat.com/events/-/May-Masutani-Without-Discrete-Divisions/6-A93-F10-D/2026-12-12",
+    "name": "マヌエル・ファン・ダイク 「迷子へ TO THE LOST」",
+    "venue": "サードディストリクトギャラリー",
+    "start": "2026-12-08",
+    "end": "2026-12-20",
+    "url": "https://www.tokyoartbeat.com/events/-/Manuel-van-Dyck-To-The-Lost/27-A212-FB/2026-12-08",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E7%B4%99+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%BC%E3%83%89%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%82%AF%E3%83%88%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "マヌエル・ファン・ダイク 「迷子へ TO THE LOST」",
+      "venue": "サードディストリクトギャラリー",
+      "start": "2026-12-08",
+      "end": "2026-12-20",
+      "url": "https://www.tokyoartbeat.com/events/-/Manuel-van-Dyck-To-The-Lost/27-A212-FB/2026-12-08",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%BC%E3%83%89%E3%83%87%E3%82%A3%E3%82%B9%E3%83%88%E3%83%AA%E3%82%AF%E3%83%88%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "May Masutani 「Without Discrete Divisions」",
       "venue": "白紙",
@@ -138,17 +149,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%8E%E3%82%83%E3%82%89%E3%82%8A%E3%83%BC%E7%94%B1%E8%8A%BD+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "小泉遼 「中心をどこに置くか」",
-      "venue": "SH GALLERY",
-      "start": "2026-11-28",
-      "end": "2026-12-19",
-      "url": "https://www.tokyoartbeat.com/events/-/Ryo-Koizumi-Exhibition/DBF9-C168/2026-11-28",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=SH+GALLERY+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
