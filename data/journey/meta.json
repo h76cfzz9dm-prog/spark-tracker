@@ -46,5 +46,17 @@
     "maps_url": null,
     "date": "2026-12-18",
     "type": "fantasy"
+  },
+  "2026-12-18-09.jpg": {
+    "name": "上色見熊野座神社",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E8%89%B2%E8%A6%8B%E7%86%8A%E9%87%8E%E5%BA%A7%E7%A5%9E%E7%A4%BE%20%E7%86%8A%E6%9C%AC%E7%9C%8C%E9%98%BF%E8%98%87%E9%83%A1%E9%AB%98%E6%A3%AE%E7%94%BA%E4%B8%8A%E8%89%B2%E8%A6%8B2619",
+    "date": "2026-12-18",
+    "type": "real"
+  },
+  "2026-12-18-10.jpg": {
+    "name": "荒廃した世界",
+    "maps_url": null,
+    "date": "2026-12-18",
+    "type": "fantasy"
   }
 }
