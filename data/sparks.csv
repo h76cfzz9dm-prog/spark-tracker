@@ -383,3 +383,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-19T15:03:55+00:00,VRTX,stocktwits_new,,,v1
 2026-12-19T15:21:56+00:00,ADI,stocktwits_new,,,v1
 2026-12-19T15:21:56+00:00,DKS,stocktwits_new,,,v1
+2026-12-19T17:48:20+00:00,HL,stocktwits_new,,,v1
+2026-12-19T17:48:20+00:00,TGT,stocktwits_new,,,v1
