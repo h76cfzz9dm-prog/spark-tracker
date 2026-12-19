@@ -370,3 +370,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-19T05:10:46+00:00,LYFT,stocktwits_new,,,v1
 2026-12-19T05:10:46+00:00,AEHR,stocktwits_new,,,v1
 2026-12-19T05:10:46+00:00,NUAI,stocktwits_new,,,v1
+2026-12-19T09:16:37+00:00,BBIO,stocktwits_new,,,v1
+2026-12-19T09:16:37+00:00,PURR,stocktwits_new,,,v1
