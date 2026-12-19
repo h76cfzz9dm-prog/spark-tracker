@@ -391,3 +391,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-19T19:08:05+00:00,MELI,stocktwits_new,,,v1
 2026-12-19T19:08:05+00:00,SVIX,stocktwits_new,,,v1
 2026-12-19T20:28:03+00:00,COST,stocktwits_new,,,v1
+2026-12-19T22:54:11+00:00,FA,apewisdom,21,0,v1
+2026-12-19T22:54:11+00:00,API,apewisdom,16,4,v1
+2026-12-19T22:54:11+00:00,SNDX,stocktwits_new,,,v1
+2026-12-19T22:54:11+00:00,ASML,stocktwits_new,,,v1
