@@ -1,145 +1,77 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T08:55:31+09:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T08:37:34+09:00",
   "music": {
-    "title": "DRUMLESS SOUL",
-    "artist": "Jus One",
-    "date": "2025-09-21",
-    "url": "https://jusone.bandcamp.com/album/drumless-soul",
-    "cover": "https://f4.bcbits.com/img/a4121770526_5.jpg",
+    "title": "Sunday Driver",
+    "artist": "Fastlife & Wulverine",
+    "date": "2025-10-16",
+    "url": "https://fastlifenyc.bandcamp.com/album/sunday-driver",
+    "cover": "https://cdn2.albumoftheyear.org/200x0/album/1533016-sunday-driver_044915.jpg",
     "source": "Bandcamp",
-    "genre": "Drumless Hip-Hop / Underground Hip-Hop",
+    "genre": "Drumless Hip-Hop / Queens Rap / Underground Hip-Hop",
     "tracks": [
-      {
-        "name": "WALK ON WATER",
-        "sec": 114
-      },
-      {
-        "name": "LEVEL SEVEN (feat grea8gawd)",
-        "sec": 179
-      },
-      {
-        "name": "DRUMLESS SOUL",
-        "sec": 249
-      },
-      {
-        "name": "THE CHOICE IS YOURS",
-        "sec": 225
-      },
-      {
-        "name": "COMING FOR OURS",
-        "sec": 222
-      },
-      {
-        "name": "SHINING WIT MY SOUL",
-        "sec": 206
-      }
+      {"name": "Be Water", "sec": 120},
+      {"name": "Van Gore", "sec": 107},
+      {"name": "Moe & Joe (Ft. WÜLF)", "sec": 194},
+      {"name": "May The 4Th", "sec": 95},
+      {"name": "Friends & Family", "sec": 120},
+      {"name": "Bobby Bacala (Ft. Ricky Mapes)", "sec": 186}
     ],
     "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "High Fidelity",
-    "artist": "F-Note The Visionary",
-    "date": "2026-02-18",
-    "url": "https://fnotethevisionary.bandcamp.com/album/high-fidelity",
-    "cover": "https://f4.bcbits.com/img/a4005723130_5.jpg",
+    "title": "FLIP WILSON",
+    "artist": "The Bad Seed & Shade Cobain",
+    "date": "2025-07-04",
+    "url": "https://thebadseed6.bandcamp.com/album/flip-wilson",
+    "cover": "https://cdn2.albumoftheyear.org/375x0/album/1378176-flip-wilson_131526.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Jazz Rap / Drumless Hip-Hop",
+    "genre": "Boom Bap / Underground Hip-Hop / New York Rap",
     "tracks": [
-      {
-        "name": "WordUp! Open Mic Intro (feat. Louis ConPhliction)",
-        "sec": 64
-      },
-      {
-        "name": "Pain",
-        "sec": 115
-      },
-      {
-        "name": "Center Of Madness",
-        "sec": 186
-      },
-      {
-        "name": "All Good / All Bad",
-        "sec": 121
-      },
-      {
-        "name": "WindSpeaks",
-        "sec": 104
-      },
-      {
-        "name": "Reminisce",
-        "sec": 105
-      }
+      {"name": "MONOLOUGE", "sec": 72},
+      {"name": "MOONWALK", "sec": 198},
+      {"name": "TIMES SQUARE", "sec": 186},
+      {"name": "KNICKS IN 8 (ft. MIMS)", "sec": 140},
+      {"name": "MOOD (ALL FAX)", "sec": 166},
+      {"name": "DRILLER", "sec": 156}
     ],
-    "genre_group": "Abstract Hip-Hop"
+    "genre_group": "Boom Bap"
   },
   "music_c": {
-    "title": "Tabula Rasa",
-    "artist": "Meduulla & Ethan Hill",
-    "date": "2025-08-03",
-    "url": "https://meduulla.bandcamp.com/album/tabula-rasa",
-    "cover": "https://f4.bcbits.com/img/a1193806687_10.jpg",
+    "title": "ENDOCRINE",
+    "artist": "GDP & Fatboi Sharif",
+    "date": "2025-07-11",
+    "url": "https://g6d6p6.bandcamp.com/album/endocrine",
+    "cover": "https://cdn.albumoftheyear.org/album/1372333-endocrine_054627.jpg",
     "source": "Bandcamp",
-    "genre": "Jazz Rap / UK Hip-Hop / Spoken Word",
+    "genre": "Experimental Hip-Hop / Punk Rap",
     "tracks": [
-      {
-        "name": "Meduulla & Ethan Hill - Shangri La",
-        "sec": 84
-      },
-      {
-        "name": "Meduulla & Ethan Hill - Rule No.1 (feat. Summer Pearl & Niambi)",
-        "sec": 169
-      },
-      {
-        "name": "Meduulla & Ethan Hill - Baldwin",
-        "sec": 125
-      },
-      {
-        "name": "Meduulla & Ethan Hill - Wolfpack",
-        "sec": 166
-      },
-      {
-        "name": "Meduulla & Ethan Hill - Tabula Rasa",
-        "sec": 29
-      },
-      {
-        "name": "Meduulla & Ethan Hill - Writers Revival",
-        "sec": 93
-      }
+      {"name": "Deer Witch", "sec": 134},
+      {"name": "2Pac's Autopsy Photo", "sec": 111},
+      {"name": "Default Mode Network", "sec": 306},
+      {"name": "Luchador Mask", "sec": 148},
+      {"name": "Code Name", "sec": 126},
+      {"name": "Renaissance Tirade", "sec": 197}
     ],
-    "genre_group": "Jazz Rap"
+    "genre_group": "Experimental Hip-Hop"
   },
   "music_d": {
-    "title": "Typha",
-    "artist": "Typha",
-    "date": "2026-02-06",
-    "url": "https://typha.bandcamp.com/album/typha",
-    "cover": "https://f4.bcbits.com/img/a1724451922_5.jpg",
+    "title": "From CT with Love",
+    "artist": "Showrocka",
+    "date": "2025-12-04",
+    "url": "https://showrocka.bandcamp.com/album/from-ct-with-love",
+    "cover": "https://api.arktide.com/api/v1/public/credits/art/ASB0f4a-f-2Jh_BNdQMb_BcvC8XJAIWci1TDjdS3q0mNPcB_4B95jteowueyMzmdRI6H_g-oLLYt1XP9s0T7FcwDNkLJtwR6CpYv5S5BhrT7",
     "source": "Bandcamp",
-    "genre": "Indie Rock / Math Rock / Midwest Emo",
+    "genre": "Underground Hip-Hop / East Coast Rap / New England Hip-Hop",
     "tracks": [
-      {
-        "name": "Much Logic, Great Advance",
-        "sec": 302
-      },
-      {
-        "name": "1st & 3rd",
-        "sec": 189
-      },
-      {
-        "name": "Glass Baby",
-        "sec": 286
-      },
-      {
-        "name": "What's...Uh the Deal with Karen?",
-        "sec": 222
-      },
-      {
-        "name": "Further",
-        "sec": 239
-      }
+      {"name": "Showrocka Feat. Showly - Glory Days Feat. Showly", "sec": 166},
+      {"name": "Showrocka Feat. Anoyd - I Said Feat. Anoyd", "sec": 186},
+      {"name": "Pensions Feat. E Murda", "sec": 244},
+      {"name": "Detour Feat. Don Zio P", "sec": 204},
+      {"name": "Melody Feat. Monz Finito", "sec": 160},
+      {"name": "Kings Like Us Feat. Kiinga", "sec": 169}
     ],
-    "genre_group": "Indie Rock × Math Rock"
+    "genre_group": "Underground Hip-Hop"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -155,15 +87,19 @@
     "https://jusone.bandcamp.com/album/drumless-soul",
     "https://fnotethevisionary.bandcamp.com/album/high-fidelity",
     "https://meduulla.bandcamp.com/album/tabula-rasa",
-    "https://typha.bandcamp.com/album/typha"
+    "https://typha.bandcamp.com/album/typha",
+    "https://fastlifenyc.bandcamp.com/album/sunday-driver",
+    "https://thebadseed6.bandcamp.com/album/flip-wilson",
+    "https://g6d6p6.bandcamp.com/album/endocrine",
+    "https://showrocka.bandcamp.com/album/from-ct-with-love"
   ],
   "genre_counts": {
-    "Drumless": 2,
+    "Drumless": 3,
     "Abstract Hip-Hop": 2,
     "Jazz Rap": 2,
-    "Underground Hip-Hop": 1,
-    "Boom Bap": 0,
-    "Experimental Hip-Hop": 0,
+    "Underground Hip-Hop": 2,
+    "Boom Bap": 1,
+    "Experimental Hip-Hop": 1,
     "Indie Rock × Math Rock": 1
   }
 }
