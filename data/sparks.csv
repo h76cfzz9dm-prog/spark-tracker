@@ -374,3 +374,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-19T09:16:37+00:00,PURR,stocktwits_new,,,v1
 2026-12-19T10:16:25+00:00,ZVRA,stocktwits_new,,,v1
 2026-12-19T12:42:21+00:00,HUT,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,XYZ,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,AMGN,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,VXX,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,ULTA,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,XOM,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,GILD,stocktwits_new,,,v1
+2026-12-19T15:03:55+00:00,VRTX,stocktwits_new,,,v1
