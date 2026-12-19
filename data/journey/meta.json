@@ -58,5 +58,11 @@
     "maps_url": null,
     "date": "2026-12-18",
     "type": "fantasy"
+  },
+  "2026-12-19-01.jpg": {
+    "name": "大魚神社",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%AD%9A%E7%A5%9E%E7%A4%BE%20%E6%B5%B7%E4%B8%AD%E9%B3%A5%E5%B1%85%20%E4%BD%90%E8%B3%80%E7%9C%8C%E8%97%A4%E6%B4%A5%E9%83%A1%E5%A4%AA%E8%89%AF%E7%94%BA%E5%A4%9A%E8%89%AF1874-9",
+    "date": "2026-12-19",
+    "type": "real"
   }
 }
