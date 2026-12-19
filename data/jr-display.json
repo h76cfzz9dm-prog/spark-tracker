@@ -108,17 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「わたしの身体はだれのもの？」",
-    "venue": "NTTインターコミュニケーション・センター [ICC]",
+    "name": "HITOZTUKI 「WHAT REMAINS その先にあるもの」",
+    "venue": "SAI",
     "start": "2026-12-05",
-    "end": "2027-03-07",
-    "url": "https://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05",
+    "end": "2027-01-17",
+    "url": "https://www.tokyoartbeat.com/events/-/Hitoztuki-What-Remains/C5-E3409-F/2026-12-05",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=NTT%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%5BICC%5D+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=SAI+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "HITOZTUKI 「WHAT REMAINS その先にあるもの」",
+      "venue": "SAI",
+      "start": "2026-12-05",
+      "end": "2027-01-17",
+      "url": "https://www.tokyoartbeat.com/events/-/Hitoztuki-What-Remains/C5-E3409-F/2026-12-05",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=SAI+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "「わたしの身体はだれのもの？」",
       "venue": "NTTインターコミュニケーション・センター [ICC]",
@@ -140,17 +151,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%82%AB%E3%83%95%E3%82%A7+3+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "マヌエル・バニョ 「ARUMI」",
-      "venue": "LICHT gallery（リヒトギャラリー）",
-      "start": "2026-12-19",
-      "end": "2027-01-17",
-      "url": "https://www.tokyoartbeat.com/events/-/Manuel-Bano-Arumi/16-D88-F16/2026-12-19",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=LICHT+gallery%EF%BC%88%E3%83%AA%E3%83%92%E3%83%88%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%EF%BC%89+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
