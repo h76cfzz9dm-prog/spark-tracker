@@ -124,5 +124,11 @@
     "maps_url": null,
     "date": "2026-12-19",
     "type": "fantasy"
+  },
+  "2026-12-20-01.jpg": {
+    "name": "幣立神宮",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%B9%A3%E7%AB%8B%E7%A5%9E%E5%AE%AE%20%E7%86%8A%E6%9C%AC%E7%9C%8C%E4%B8%8A%E7%9B%8A%E5%9F%8E%E9%83%A1%E5%B1%B1%E9%83%BD%E7%94%BA%E5%A4%A7%E9%87%8E712",
+    "date": "2026-12-20",
+    "type": "real"
   }
 }
