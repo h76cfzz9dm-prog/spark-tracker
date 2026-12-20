@@ -9,7 +9,12 @@ from pathlib import Path
 import pandas as pd, yfinance as yf
 HERE = Path(__file__).resolve().parent
 START = pd.Timestamp("2026-12-14")
-px = yf.download(["SPY", "GLD"], start="2025-01-01", auto_adjust=True, progress=False)["Close"].dropna()
+import time
+for _ in range(5):   # Yahoo が空で返すことがあるので、数回やり直す
+    px = yf.download(["SPY", "GLD"], start="2025-01-01", auto_adjust=True, progress=False)["Close"].dropna(how="all").ffill().dropna()
+    if len(px) > 300: break
+    time.sleep(30)
+if len(px) <= 300: raise SystemExit("SPY・GLD の株価が取れなかった")
 r = px.pct_change()
 s = pd.Series(px.index.to_period("M"), index=px.index)
 me = px.index[(s != s.shift(-1)) & (px.index < px.index[-1])]          # 確定した月末だけ
