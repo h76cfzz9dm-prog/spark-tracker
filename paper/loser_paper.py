@@ -15,7 +15,12 @@ A.PICKS, A.RES = HERE / "loser_picks.csv", HERE / "loser_results.csv"
 def pick():
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     univ = A.constituents()
-    C = yf.download(univ, period="2y", auto_adjust=True, progress=False)["Close"].ffill()
+    import time
+    for _ in range(5):
+        C = yf.download(univ, period="2y", auto_adjust=True, progress=False)["Close"].dropna(how="all").ffill()
+        if len(C) > 260: break
+        time.sleep(30)
+    if len(C) <= 260: raise SystemExit("株価が取れなかった")
     m = (C.iloc[-22] / C.iloc[-253] - 1).dropna()
     top = m.nsmallest(10)
     pd.DataFrame({"recorded_at_utc": now, "ticker": top.index, "mom_12m": top.values}).to_csv(
