@@ -1,77 +1,149 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T08:37:34+09:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T08:00:00+09:00",
   "music": {
-    "title": "Sunday Driver",
-    "artist": "Fastlife & Wulverine",
-    "date": "2025-10-16",
-    "url": "https://fastlifenyc.bandcamp.com/album/sunday-driver",
-    "cover": "https://cdn2.albumoftheyear.org/200x0/album/1533016-sunday-driver_044915.jpg",
+    "title": "Warlord of the Weejuns",
+    "artist": "Goya Gumbani",
+    "date": "2025-03-21",
+    "url": "https://goyagumbani.bandcamp.com/album/warlord-of-the-weejuns",
+    "cover": "https://www.deejay.de/images/xl/8/2/1126482.jpg",
     "source": "Bandcamp",
-    "genre": "Drumless Hip-Hop / Queens Rap / Underground Hip-Hop",
+    "genre": "Jazz Rap / UK Hip-Hop / Jazz-Hop",
     "tracks": [
-      {"name": "Be Water", "sec": 120},
-      {"name": "Van Gore", "sec": 107},
-      {"name": "Moe & Joe (Ft. WÜLF)", "sec": 194},
-      {"name": "May The 4Th", "sec": 95},
-      {"name": "Friends & Family", "sec": 120},
-      {"name": "Bobby Bacala (Ft. Ricky Mapes)", "sec": 186}
+      {
+        "name": "Weejuns (intro) ft. Will Stowe",
+        "sec": 85
+      },
+      {
+        "name": "Beautiful BLACK",
+        "sec": 323
+      },
+      {
+        "name": "One Hand Washes The Other feat. lojii",
+        "sec": 219
+      },
+      {
+        "name": "Crossroad(s)",
+        "sec": 210
+      },
+      {
+        "name": "Negroni (Skit)",
+        "sec": 45
+      },
+      {
+        "name": "FireFly feat. Fatima",
+        "sec": 221
+      }
+    ],
+    "genre_group": "Jazz Rap"
+  },
+  "music_b": {
+    "title": "Leaning",
+    "artist": "Yoh",
+    "date": "2025-05-07",
+    "url": "https://i-am-yoh.bandcamp.com/album/leaning",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/16c02fcce3b140ce13a5e7453ae5f038/500x500-000000-80-0-0.jpg",
+    "source": "Bandcamp",
+    "genre": "Abstract Hip-Hop / Jazz Rap",
+    "tracks": [
+      {
+        "name": "Craters",
+        "sec": 141
+      },
+      {
+        "name": "Moths",
+        "sec": 146
+      },
+      {
+        "name": "Poor Man's Rose",
+        "sec": 160
+      },
+      {
+        "name": "Sableye",
+        "sec": 217
+      },
+      {
+        "name": "Flowers For Zombies",
+        "sec": 199
+      },
+      {
+        "name": "Nocturnal Politics",
+        "sec": 172
+      }
+    ],
+    "genre_group": "Abstract Hip-Hop"
+  },
+  "music_c": {
+    "title": "Spirit Roaming",
+    "artist": "AKAI SOLO",
+    "date": "2022-11-11",
+    "url": "https://akaisolo.bandcamp.com/album/spirit-roaming",
+    "cover": "https://rhymesayers.com/cdn/shop/files/AKAISOLO-SpiritRoaming-Vinyl-RSEMOCK_2000x.jpg?v=1724798323",
+    "source": "Bandcamp",
+    "genre": "Abstract Hip-Hop / Drumless / East Coast Hip-Hop",
+    "tracks": [
+      {
+        "name": "Cudi (prod. by Theravada)",
+        "sec": 162
+      },
+      {
+        "name": "Mob Psycho 100 (prod. by TwentyFifthNight)",
+        "sec": 245
+      },
+      {
+        "name": "Jyu Viole Grace (prod. by argov)",
+        "sec": 104
+      },
+      {
+        "name": "For A Few (prod. by Wifigawd)",
+        "sec": 174
+      },
+      {
+        "name": "DEMONSLAYER (prod. by iblss)",
+        "sec": 160
+      },
+      {
+        "name": "S.O.M. (prod. by Pepper Adams)",
+        "sec": 260
+      }
     ],
     "genre_group": "Drumless"
   },
-  "music_b": {
-    "title": "FLIP WILSON",
-    "artist": "The Bad Seed & Shade Cobain",
-    "date": "2025-07-04",
-    "url": "https://thebadseed6.bandcamp.com/album/flip-wilson",
-    "cover": "https://cdn2.albumoftheyear.org/375x0/album/1378176-flip-wilson_131526.jpg",
-    "source": "Bandcamp",
-    "genre": "Boom Bap / Underground Hip-Hop / New York Rap",
-    "tracks": [
-      {"name": "MONOLOUGE", "sec": 72},
-      {"name": "MOONWALK", "sec": 198},
-      {"name": "TIMES SQUARE", "sec": 186},
-      {"name": "KNICKS IN 8 (ft. MIMS)", "sec": 140},
-      {"name": "MOOD (ALL FAX)", "sec": 166},
-      {"name": "DRILLER", "sec": 156}
-    ],
-    "genre_group": "Boom Bap"
-  },
-  "music_c": {
-    "title": "ENDOCRINE",
-    "artist": "GDP & Fatboi Sharif",
-    "date": "2025-07-11",
-    "url": "https://g6d6p6.bandcamp.com/album/endocrine",
-    "cover": "https://cdn.albumoftheyear.org/album/1372333-endocrine_054627.jpg",
-    "source": "Bandcamp",
-    "genre": "Experimental Hip-Hop / Punk Rap",
-    "tracks": [
-      {"name": "Deer Witch", "sec": 134},
-      {"name": "2Pac's Autopsy Photo", "sec": 111},
-      {"name": "Default Mode Network", "sec": 306},
-      {"name": "Luchador Mask", "sec": 148},
-      {"name": "Code Name", "sec": 126},
-      {"name": "Renaissance Tirade", "sec": 197}
-    ],
-    "genre_group": "Experimental Hip-Hop"
-  },
   "music_d": {
-    "title": "From CT with Love",
-    "artist": "Showrocka",
-    "date": "2025-12-04",
-    "url": "https://showrocka.bandcamp.com/album/from-ct-with-love",
-    "cover": "https://api.arktide.com/api/v1/public/credits/art/ASB0f4a-f-2Jh_BNdQMb_BcvC8XJAIWci1TDjdS3q0mNPcB_4B95jteowueyMzmdRI6H_g-oLLYt1XP9s0T7FcwDNkLJtwR6CpYv5S5BhrT7",
+    "title": "Unwinding",
+    "artist": "Sunglasz Vendor",
+    "date": "2025-04-25",
+    "url": "https://sunglaszvendor.bandcamp.com/album/unwinding",
+    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/a3/11/6da31180-f295-65a4-8858-472a0bc2bed5/cover.jpg/400x400cc.jpg",
     "source": "Bandcamp",
-    "genre": "Underground Hip-Hop / East Coast Rap / New England Hip-Hop",
+    "genre": "Indie Rock / Math Rock / Experimental Rock",
     "tracks": [
-      {"name": "Showrocka Feat. Showly - Glory Days Feat. Showly", "sec": 166},
-      {"name": "Showrocka Feat. Anoyd - I Said Feat. Anoyd", "sec": 186},
-      {"name": "Pensions Feat. E Murda", "sec": 244},
-      {"name": "Detour Feat. Don Zio P", "sec": 204},
-      {"name": "Melody Feat. Monz Finito", "sec": 160},
-      {"name": "Kings Like Us Feat. Kiinga", "sec": 169}
+      {
+        "name": "Unwinding",
+        "sec": 469
+      },
+      {
+        "name": "Prevent The Scum",
+        "sec": 204
+      },
+      {
+        "name": "Brick King",
+        "sec": 240
+      },
+      {
+        "name": "Save Me Your Time",
+        "sec": 251
+      },
+      {
+        "name": "Sophisticated Thief",
+        "sec": 158
+      },
+      {
+        "name": "Ice Cream Tubs",
+        "sec": 296
+      }
     ],
-    "genre_group": "Underground Hip-Hop"
+    "genre_group": "Indie Rock × Math Rock"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -91,15 +163,19 @@
     "https://fastlifenyc.bandcamp.com/album/sunday-driver",
     "https://thebadseed6.bandcamp.com/album/flip-wilson",
     "https://g6d6p6.bandcamp.com/album/endocrine",
-    "https://showrocka.bandcamp.com/album/from-ct-with-love"
+    "https://showrocka.bandcamp.com/album/from-ct-with-love",
+    "https://goyagumbani.bandcamp.com/album/warlord-of-the-weejuns",
+    "https://i-am-yoh.bandcamp.com/album/leaning",
+    "https://akaisolo.bandcamp.com/album/spirit-roaming",
+    "https://sunglaszvendor.bandcamp.com/album/unwinding"
   ],
   "genre_counts": {
-    "Drumless": 3,
-    "Abstract Hip-Hop": 2,
-    "Jazz Rap": 2,
+    "Drumless": 4,
+    "Abstract Hip-Hop": 3,
+    "Jazz Rap": 3,
     "Underground Hip-Hop": 2,
     "Boom Bap": 1,
     "Experimental Hip-Hop": 1,
-    "Indie Rock × Math Rock": 1
+    "Indie Rock × Math Rock": 2
   }
 }
