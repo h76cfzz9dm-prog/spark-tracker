@@ -447,3 +447,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-21T18:47:50+00:00,QXO,stocktwits_new,,,v1
 2026-12-21T18:47:50+00:00,RYCEY,stocktwits_new,,,v1
 2026-12-21T18:47:50+00:00,GENI,stocktwits_new,,,v1
+2026-12-21T21:05:38+00:00,NBIS,apewisdom,17,2,v1
+2026-12-21T21:05:38+00:00,PR,apewisdom,15,4,v1
+2026-12-21T21:05:38+00:00,BB,stocktwits_new,,,v1
+2026-12-21T21:05:38+00:00,GE,stocktwits_new,,,v1
+2026-12-21T21:05:38+00:00,CDNL,stocktwits_new,,,v1
+2026-12-21T21:05:38+00:00,ANGX,stocktwits_new,,,v1
+2026-12-21T21:05:38+00:00,HOOD,stocktwits_new,,,v1
