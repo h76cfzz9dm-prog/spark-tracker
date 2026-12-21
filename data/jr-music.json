@@ -1,149 +1,141 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T08:00:00+09:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T08:02:00+09:00",
   "music": {
-    "title": "Warlord of the Weejuns",
-    "artist": "Goya Gumbani",
-    "date": "2025-03-21",
-    "url": "https://goyagumbani.bandcamp.com/album/warlord-of-the-weejuns",
-    "cover": "https://www.deejay.de/images/xl/8/2/1126482.jpg",
+    "title": "Songs for Lost Travellers",
+    "artist": "Confucius MC, Bastien Keb",
+    "date": "2025-02-07",
+    "url": "https://confuciusmcxbastienkeb.bandcamp.com/album/songs-for-lost-travellers",
+    "cover": "https://f4.bcbits.com/img/a2583546454_10.jpg",
     "source": "Bandcamp",
-    "genre": "Jazz Rap / UK Hip-Hop / Jazz-Hop",
+    "genre": "Drumless / Jazz Rap / Folk Rap",
     "tracks": [
       {
-        "name": "Weejuns (intro) ft. Will Stowe",
-        "sec": 85
+        "name": "Tell Me Lies ft. Kofi Flexxx",
+        "sec": 295
       },
       {
-        "name": "Beautiful BLACK",
-        "sec": 323
+        "name": "Fairytale ft. Kofi Flexxx",
+        "sec": 186
       },
       {
-        "name": "One Hand Washes The Other feat. lojii",
-        "sec": 219
+        "name": "Time Will Come",
+        "sec": 227
       },
       {
-        "name": "Crossroad(s)",
-        "sec": 210
-      },
-      {
-        "name": "Negroni (Skit)",
-        "sec": 45
-      },
-      {
-        "name": "FireFly feat. Fatima",
-        "sec": 221
+        "name": "It Would Speak ft. Kofi Flexxx",
+        "sec": 233
       }
     ],
-    "genre_group": "Jazz Rap"
+    "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "Leaning",
-    "artist": "Yoh",
-    "date": "2025-05-07",
-    "url": "https://i-am-yoh.bandcamp.com/album/leaning",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/16c02fcce3b140ce13a5e7453ae5f038/500x500-000000-80-0-0.jpg",
+    "title": "TIMESOFPERIL",
+    "artist": "Sleep Sinatra",
+    "date": "2025-12-03",
+    "url": "https://sleepsinatra1.bandcamp.com/album/timesofperil-2",
+    "cover": "https://f4.bcbits.com/img/a4217011024_2.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Jazz Rap",
+    "genre": "Abstract Hip-Hop / Underground Hip-Hop / Experimental Hip-Hop",
     "tracks": [
       {
-        "name": "Craters",
+        "name": "Times of Peril",
+        "sec": 133
+      },
+      {
+        "name": "Oracle",
+        "sec": 134
+      },
+      {
+        "name": "Bionic Man",
+        "sec": 155
+      },
+      {
+        "name": "Fei Long (feat. Nolan the Ninja)",
+        "sec": 147
+      },
+      {
+        "name": "Dirge",
         "sec": 141
       },
       {
-        "name": "Moths",
-        "sec": 146
-      },
-      {
-        "name": "Poor Man's Rose",
-        "sec": 160
-      },
-      {
-        "name": "Sableye",
-        "sec": 217
-      },
-      {
-        "name": "Flowers For Zombies",
-        "sec": 199
-      },
-      {
-        "name": "Nocturnal Politics",
-        "sec": 172
+        "name": "Manji",
+        "sec": 153
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
   "music_c": {
-    "title": "Spirit Roaming",
-    "artist": "AKAI SOLO",
-    "date": "2022-11-11",
-    "url": "https://akaisolo.bandcamp.com/album/spirit-roaming",
-    "cover": "https://rhymesayers.com/cdn/shop/files/AKAISOLO-SpiritRoaming-Vinyl-RSEMOCK_2000x.jpg?v=1724798323",
+    "title": "Blue Notes, Beats & Rhymes",
+    "artist": "Born 2 B",
+    "date": "2025-07-31",
+    "url": "https://ukhiphopborn2b.bandcamp.com/album/blue-notes-beats-rhymes",
+    "cover": "https://f4.bcbits.com/img/a1436585139_10.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Drumless / East Coast Hip-Hop",
+    "genre": "Jazz Rap / Jazz-Hop / Boom Bap",
     "tracks": [
       {
-        "name": "Cudi (prod. by Theravada)",
-        "sec": 162
+        "name": "Born 2 B's Riddim",
+        "sec": 291
       },
       {
-        "name": "Mob Psycho 100 (prod. by TwentyFifthNight)",
-        "sec": 245
+        "name": "Gettin' Blue",
+        "sec": 310
       },
       {
-        "name": "Jyu Viole Grace (prod. by argov)",
-        "sec": 104
+        "name": "Can We Start Over (R&B Version)",
+        "sec": 276
       },
       {
-        "name": "For A Few (prod. by Wifigawd)",
-        "sec": 174
+        "name": "Heading For The Hills",
+        "sec": 293
       },
       {
-        "name": "DEMONSLAYER (prod. by iblss)",
-        "sec": 160
+        "name": "Juicin'",
+        "sec": 311
       },
       {
-        "name": "S.O.M. (prod. by Pepper Adams)",
-        "sec": 260
+        "name": "I'd Like To",
+        "sec": 278
       }
     ],
-    "genre_group": "Drumless"
+    "genre_group": "Jazz Rap"
   },
   "music_d": {
-    "title": "Unwinding",
-    "artist": "Sunglasz Vendor",
-    "date": "2025-04-25",
-    "url": "https://sunglaszvendor.bandcamp.com/album/unwinding",
-    "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/a3/11/6da31180-f295-65a4-8858-472a0bc2bed5/cover.jpg/400x400cc.jpg",
+    "title": "Smoke Wave",
+    "artist": "Jamal Gasol, Sayzee",
+    "date": "2024-09-13",
+    "url": "https://sayzee.bandcamp.com/album/smoke-wave",
+    "cover": "https://f4.bcbits.com/img/a1289585206_10.jpg",
     "source": "Bandcamp",
-    "genre": "Indie Rock / Math Rock / Experimental Rock",
+    "genre": "Underground Hip-Hop / East Coast Hip-Hop",
     "tracks": [
       {
-        "name": "Unwinding",
-        "sec": 469
+        "name": "Marvin's Intro (Produced by Sayzee)",
+        "sec": 68
       },
       {
-        "name": "Prevent The Scum",
-        "sec": 204
+        "name": "Built 2 Last (Produced by Skindeep)",
+        "sec": 188
       },
       {
-        "name": "Brick King",
-        "sec": 240
+        "name": "God Flow (Produced by Beatenaunt)",
+        "sec": 164
       },
       {
-        "name": "Save Me Your Time",
-        "sec": 251
+        "name": "Briefcase Bully (Produced by Sonny Carson)",
+        "sec": 208
       },
       {
-        "name": "Sophisticated Thief",
-        "sec": 158
+        "name": "Dump Truck (Produced by Sonny Carson)",
+        "sec": 175
       },
       {
-        "name": "Ice Cream Tubs",
-        "sec": 296
+        "name": "Y.K.W.U. (Produced by Denny LaFlare)",
+        "sec": 175
       }
     ],
-    "genre_group": "Indie Rock × Math Rock"
+    "genre_group": "Underground Hip-Hop"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -167,13 +159,17 @@
     "https://goyagumbani.bandcamp.com/album/warlord-of-the-weejuns",
     "https://i-am-yoh.bandcamp.com/album/leaning",
     "https://akaisolo.bandcamp.com/album/spirit-roaming",
-    "https://sunglaszvendor.bandcamp.com/album/unwinding"
+    "https://sunglaszvendor.bandcamp.com/album/unwinding",
+    "https://confuciusmcxbastienkeb.bandcamp.com/album/songs-for-lost-travellers",
+    "https://sleepsinatra1.bandcamp.com/album/timesofperil-2",
+    "https://ukhiphopborn2b.bandcamp.com/album/blue-notes-beats-rhymes",
+    "https://sayzee.bandcamp.com/album/smoke-wave"
   ],
   "genre_counts": {
-    "Drumless": 4,
-    "Abstract Hip-Hop": 3,
-    "Jazz Rap": 3,
-    "Underground Hip-Hop": 2,
+    "Drumless": 5,
+    "Abstract Hip-Hop": 4,
+    "Jazz Rap": 4,
+    "Underground Hip-Hop": 3,
     "Boom Bap": 1,
     "Experimental Hip-Hop": 1,
     "Indie Rock × Math Rock": 2
