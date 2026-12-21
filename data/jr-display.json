@@ -108,17 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「SLEEPLESSWORLD™ 1st Exhibition」",
-    "venue": "AND COLLECTION Contemporary Art",
-    "start": "2026-12-18",
-    "end": "2026-12-27",
-    "url": "https://www.tokyoartbeat.com/events/-/Sleeplessworld-TM-1st-Exhibition/and-collection-contemporary-art/2026-12-18",
+    "name": "「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」",
+    "venue": "シビック・クリエイティブ・ベース東京（CCBT）",
+    "start": "2026-11-14",
+    "end": "2027-01-17",
+    "url": "https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=AND+COLLECTION+Contemporary+Art+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC%EF%BC%88CCBT%EF%BC%89+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」",
+      "venue": "シビック・クリエイティブ・ベース東京（CCBT）",
+      "start": "2026-11-14",
+      "end": "2027-01-17",
+      "url": "https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC%EF%BC%88CCBT%EF%BC%89+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "「SLEEPLESSWORLD™ 1st Exhibition」",
       "venue": "AND COLLECTION Contemporary Art",
@@ -140,17 +151,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=AWASE+gallery+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "コバヤシ麻衣子 「ささやかなかたち」",
-      "venue": "AISHO（アイショウ）",
-      "start": "2026-11-28",
-      "end": "2026-12-26",
-      "url": "https://www.tokyoartbeat.com/events/-/Maiko-Kobayashi-Quiet-Presences/aisho/2026-11-28",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=AISHO%EF%BC%88%E3%82%A2%E3%82%A4%E3%82%B7%E3%83%A7%E3%82%A6%EF%BC%89+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
