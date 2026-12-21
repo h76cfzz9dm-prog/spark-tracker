@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "updated_at": "2026-12-21T20:05:18.103693+09:00",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22T08:28:02.029663+09:00",
   "music": {
     "title": "Segue",
     "artist": "Vilde but Sober",
@@ -101,56 +101,56 @@
   },
   "music_stale": true,
   "knowledge": {
-    "title": "Medieval Archaeology and Historical Reconstruction",
-    "date": "2015-6",
-    "url": "https://doi.org/10.1177/0376983615569836",
+    "title": "Canine emotions  as seen through human social cognition",
+    "date": "2017-1-1",
+    "url": "https://doi.org/10.51291/2377-7478.1114",
     "source": "Crossref"
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」",
-    "venue": "シビック・クリエイティブ・ベース東京（CCBT）",
-    "start": "2026-11-14",
-    "end": "2027-01-17",
-    "url": "https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14",
+    "name": "「MINA Collection Store」",
+    "venue": "Museum of Imaginary Narrative Arts［MINA］",
+    "start": "2026-10-16",
+    "end": "2026-12-27",
+    "url": "https://www.tokyoartbeat.com/events/-/Mina-Collection-Store/museum-of-imaginary-narrative-arts-mina/2026-10-16",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC%EF%BC%88CCBT%EF%BC%89+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=Museum+of+Imaginary+Narrative+Arts%EF%BC%BBMINA%EF%BC%BD+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
     {
-      "name": "「Daily tous les jours × CCBT Enchanted Moments as Resistance —その上で踊る」",
-      "venue": "シビック・クリエイティブ・ベース東京（CCBT）",
-      "start": "2026-11-14",
-      "end": "2027-01-17",
-      "url": "https://www.tokyoartbeat.com/events/-/Daily-Tous-Les-Jours-CCBT-Enchanted-Moments-as-Resistance/civic-creative-base-tokyo-ccbt/2026-11-14",
+      "name": "「MINA Collection Store」",
+      "venue": "Museum of Imaginary Narrative Arts［MINA］",
+      "start": "2026-10-16",
+      "end": "2026-12-27",
+      "url": "https://www.tokyoartbeat.com/events/-/Mina-Collection-Store/museum-of-imaginary-narrative-arts-mina/2026-10-16",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%83%93%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AF%E3%83%AA%E3%82%A8%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E3%83%BB%E3%83%99%E3%83%BC%E3%82%B9%E6%9D%B1%E4%BA%AC%EF%BC%88CCBT%EF%BC%89+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Museum+of+Imaginary+Narrative+Arts%EF%BC%BBMINA%EF%BC%BD+%E6%9D%B1%E4%BA%AC"
     },
     {
-      "name": "「SLEEPLESSWORLD™ 1st Exhibition」",
-      "venue": "AND COLLECTION Contemporary Art",
-      "start": "2026-12-18",
-      "end": "2026-12-27",
-      "url": "https://www.tokyoartbeat.com/events/-/Sleeplessworld-TM-1st-Exhibition/and-collection-contemporary-art/2026-12-18",
+      "name": "「共同花園 しるしのない森の入り口。 / 誰が花を、植えたのだろう。」",
+      "venue": "OFS GALLERY（OUR FAVOURITE SHOP）",
+      "start": "2026-11-12",
+      "end": "2026-12-25",
+      "url": "https://www.tokyoartbeat.com/events/-/Shared-Garden-A-Forest-Entrance-with-No-Sign-Who-Planted-the-Flowers/72499491/2026-11-12",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=AND+COLLECTION+Contemporary+Art+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=OFS+GALLERY%EF%BC%88OUR+FAVOURITE+SHOP%EF%BC%89+%E6%9D%B1%E4%BA%AC"
     },
     {
-      "name": "笹乃衣春風 「ずいぶん優しくて 非常に冷淡で まったく手に負えず 驚くほど扱いやすい」",
-      "venue": "AWASE gallery",
-      "start": "2026-12-12",
+      "name": "ヘラルト・ペトルス・フィーレット 「Raw Art on Paper by G. P. Fieret」",
+      "venue": "POST / limArt",
+      "start": "2026-11-13",
       "end": "2026-12-27",
-      "url": "https://www.tokyoartbeat.com/events/-/Harukaze-Sasanoi-Quite-Kind-Exceptionally-Cold-Entirely-Beyond-My-Control-Remarkably-Easy-to-Handle/awase-gallery/2026-12-12",
+      "url": "https://www.tokyoartbeat.com/events/-/Gerard-Petrus-Fieret-Raw-Art-on-Paper-by-G-P-Fieret/5-E11-D075/2026-11-13",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=AWASE+gallery+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=POST+%2F+limArt+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
