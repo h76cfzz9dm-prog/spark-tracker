@@ -425,3 +425,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-21T08:22:52+00:00,HIMS,stocktwits_new,,,v1
 2026-12-21T08:22:52+00:00,NOW,stocktwits_new,,,v1
 2026-12-21T08:22:52+00:00,TTWO,stocktwits_new,,,v1
+2026-12-21T10:39:58+00:00,META,stocktwits_new,,,v1
+2026-12-21T10:39:58+00:00,CRWV,stocktwits_new,,,v1
+2026-12-21T10:39:58+00:00,AVAV,stocktwits_new,,,v1
+2026-12-21T10:39:58+00:00,FUBO,stocktwits_new,,,v1
