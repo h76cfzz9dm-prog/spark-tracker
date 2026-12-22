@@ -471,3 +471,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-22T02:29:53+00:00,DJIA,stocktwits_new,,,v1
 2026-12-22T02:29:53+00:00,UAL,stocktwits_new,,,v1
 2026-12-22T02:41:59+00:00,IT,apewisdom,21,7,v1
+2026-12-22T05:12:40+00:00,APLD,stocktwits_new,,,v1
+2026-12-22T05:12:40+00:00,MU,stocktwits_new,,,v1
+2026-12-22T05:12:40+00:00,VZ,stocktwits_new,,,v1
+2026-12-22T05:12:40+00:00,REGN,stocktwits_new,,,v1
