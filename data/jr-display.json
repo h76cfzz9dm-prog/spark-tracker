@@ -108,17 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「MINA Collection Store」",
-    "venue": "Museum of Imaginary Narrative Arts［MINA］",
-    "start": "2026-10-16",
+    "name": "白山（shiroco） 「情景 Blue」",
+    "venue": "PARALLEL CROSS GALLERY",
+    "start": "2026-12-16",
     "end": "2026-12-27",
-    "url": "https://www.tokyoartbeat.com/events/-/Mina-Collection-Store/museum-of-imaginary-narrative-arts-mina/2026-10-16",
+    "url": "https://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=Museum+of+Imaginary+Narrative+Arts%EF%BC%BBMINA%EF%BC%BD+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=PARALLEL+CROSS+GALLERY+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "白山（shiroco） 「情景 Blue」",
+      "venue": "PARALLEL CROSS GALLERY",
+      "start": "2026-12-16",
+      "end": "2026-12-27",
+      "url": "https://www.tokyoartbeat.com/events/-/Shiroyama-Shiroco-Jokei-Blue/parallel-cross-gallery/2026-12-16",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=PARALLEL+CROSS+GALLERY+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "「MINA Collection Store」",
       "venue": "Museum of Imaginary Narrative Arts［MINA］",
@@ -140,17 +151,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=OFS+GALLERY%EF%BC%88OUR+FAVOURITE+SHOP%EF%BC%89+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "ヘラルト・ペトルス・フィーレット 「Raw Art on Paper by G. P. Fieret」",
-      "venue": "POST / limArt",
-      "start": "2026-11-13",
-      "end": "2026-12-27",
-      "url": "https://www.tokyoartbeat.com/events/-/Gerard-Petrus-Fieret-Raw-Art-on-Paper-by-G-P-Fieret/5-E11-D075/2026-11-13",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=POST+%2F+limArt+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
