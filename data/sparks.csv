@@ -460,3 +460,13 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-22T00:00:18+00:00,IBM,stocktwits_new,,,v1
 2026-12-22T00:00:18+00:00,SENS,stocktwits_new,,,v1
 2026-12-22T00:00:18+00:00,DOCU,stocktwits_new,,,v1
+2026-12-22T02:29:53+00:00,GOOG,apewisdom,59,8,v1
+2026-12-22T02:29:53+00:00,SPCX,apewisdom,47,11,v1
+2026-12-22T02:29:53+00:00,ET,apewisdom,38,10,v1
+2026-12-22T02:29:53+00:00,AM,apewisdom,30,4,v1
+2026-12-22T02:29:53+00:00,VT,apewisdom,17,1,v1
+2026-12-22T02:29:53+00:00,VOYG,stocktwits_new,,,v1
+2026-12-22T02:29:53+00:00,SKHY,stocktwits_new,,,v1
+2026-12-22T02:29:53+00:00,NFLX,stocktwits_new,,,v1
+2026-12-22T02:29:53+00:00,DJIA,stocktwits_new,,,v1
+2026-12-22T02:29:53+00:00,UAL,stocktwits_new,,,v1
