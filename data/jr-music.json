@@ -1,141 +1,149 @@
 {
-  "date": "2026-12-22",
-  "updated_at": "2026-12-22T08:02:00+09:00",
+  "date": "2026-12-23",
+  "updated_at": "2026-12-23T08:00:00+09:00",
   "music": {
-    "title": "Songs for Lost Travellers",
-    "artist": "Confucius MC, Bastien Keb",
-    "date": "2025-02-07",
-    "url": "https://confuciusmcxbastienkeb.bandcamp.com/album/songs-for-lost-travellers",
-    "cover": "https://f4.bcbits.com/img/a2583546454_10.jpg",
+    "title": "The Sword & The Soaring",
+    "artist": "Navy Blue",
+    "date": "2025-11-11",
+    "url": "https://navybluethetruest.bandcamp.com/album/the-sword-the-soaring",
+    "cover": "https://f4.bcbits.com/img/a2159028789_2.jpg",
     "source": "Bandcamp",
-    "genre": "Drumless / Jazz Rap / Folk Rap",
+    "genre": "Abstract Hip-Hop / Drumless / Jazz Rap",
     "tracks": [
       {
-        "name": "Tell Me Lies ft. Kofi Flexxx",
-        "sec": 295
+        "name": "The Bloodletter",
+        "sec": 152
       },
       {
-        "name": "Fairytale ft. Kofi Flexxx",
+        "name": "Orchards",
+        "sec": 158
+      },
+      {
+        "name": "God’s Kingdom",
+        "sec": 159
+      },
+      {
+        "name": "Sunlight of The Spirit",
+        "sec": 170
+      },
+      {
+        "name": "Guardadas",
+        "sec": 193
+      },
+      {
+        "name": "My Heartbeat",
         "sec": 186
-      },
-      {
-        "name": "Time Will Come",
-        "sec": 227
-      },
-      {
-        "name": "It Would Speak ft. Kofi Flexxx",
-        "sec": 233
       }
     ],
     "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "TIMESOFPERIL",
-    "artist": "Sleep Sinatra",
-    "date": "2025-12-03",
-    "url": "https://sleepsinatra1.bandcamp.com/album/timesofperil-2",
-    "cover": "https://f4.bcbits.com/img/a4217011024_2.jpg",
+    "title": "Faith in the Unknown",
+    "artist": "Shungu",
+    "date": "2025-11-07",
+    "url": "https://shungujazz.bandcamp.com/album/faith-in-the-unknown",
+    "cover": "https://www.deejay.de/images/xl/8/1/1175881.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Underground Hip-Hop / Experimental Hip-Hop",
+    "genre": "Jazz Rap / Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Times of Peril",
-        "sec": 133
+        "name": "Written Down (feat. Pink Siifu)",
+        "sec": 159
       },
       {
-        "name": "Oracle",
-        "sec": 134
+        "name": "Talk to the Mass (Feat. Fly Anakin, Goya Gumbani & Fatima)",
+        "sec": 163
       },
       {
-        "name": "Bionic Man",
-        "sec": 155
+        "name": "Did You Hear The News (feat. Ruqqiyah)",
+        "sec": 152
       },
       {
-        "name": "Fei Long (feat. Nolan the Ninja)",
-        "sec": 147
+        "name": "Faith in the Unknown (feat. Maxo)",
+        "sec": 115
       },
       {
-        "name": "Dirge",
-        "sec": 141
+        "name": "Stay Alive (feat. Pink Siifu)",
+        "sec": 146
       },
       {
-        "name": "Manji",
-        "sec": 153
-      }
-    ],
-    "genre_group": "Abstract Hip-Hop"
-  },
-  "music_c": {
-    "title": "Blue Notes, Beats & Rhymes",
-    "artist": "Born 2 B",
-    "date": "2025-07-31",
-    "url": "https://ukhiphopborn2b.bandcamp.com/album/blue-notes-beats-rhymes",
-    "cover": "https://f4.bcbits.com/img/a1436585139_10.jpg",
-    "source": "Bandcamp",
-    "genre": "Jazz Rap / Jazz-Hop / Boom Bap",
-    "tracks": [
-      {
-        "name": "Born 2 B's Riddim",
-        "sec": 291
-      },
-      {
-        "name": "Gettin' Blue",
-        "sec": 310
-      },
-      {
-        "name": "Can We Start Over (R&B Version)",
-        "sec": 276
-      },
-      {
-        "name": "Heading For The Hills",
-        "sec": 293
-      },
-      {
-        "name": "Juicin'",
-        "sec": 311
-      },
-      {
-        "name": "I'd Like To",
-        "sec": 278
+        "name": "Last Time (feat. Liv.e)",
+        "sec": 146
       }
     ],
     "genre_group": "Jazz Rap"
   },
-  "music_d": {
-    "title": "Smoke Wave",
-    "artist": "Jamal Gasol, Sayzee",
-    "date": "2024-09-13",
-    "url": "https://sayzee.bandcamp.com/album/smoke-wave",
-    "cover": "https://f4.bcbits.com/img/a1289585206_10.jpg",
+  "music_c": {
+    "title": "Vivid Visions",
+    "artist": "The Expert",
+    "date": "2025-09-26",
+    "url": "https://theexpert.bandcamp.com/album/vivid-visions-2",
+    "cover": "https://hiphopgoldenage.com/wp-content/uploads/2025/09/expert-1024x1024-1.jpg",
     "source": "Bandcamp",
-    "genre": "Underground Hip-Hop / East Coast Hip-Hop",
+    "genre": "Abstract Hip-Hop / Underground Hip-Hop",
     "tracks": [
       {
-        "name": "Marvin's Intro (Produced by Sayzee)",
-        "sec": 68
+        "name": "VV Overture",
+        "sec": 44
       },
       {
-        "name": "Built 2 Last (Produced by Skindeep)",
-        "sec": 188
+        "name": "Strange Visions (ft. AJ Suede)",
+        "sec": 107
       },
       {
-        "name": "God Flow (Produced by Beatenaunt)",
-        "sec": 164
+        "name": "40 Winks (ft. NAHreally)",
+        "sec": 120
       },
       {
-        "name": "Briefcase Bully (Produced by Sonny Carson)",
-        "sec": 208
+        "name": "Dreams (ft. Blu & Stik Figa)",
+        "sec": 162
       },
       {
-        "name": "Dump Truck (Produced by Sonny Carson)",
-        "sec": 175
+        "name": "What It Looks Like (ft. Buck 65)",
+        "sec": 178
       },
       {
-        "name": "Y.K.W.U. (Produced by Denny LaFlare)",
-        "sec": 175
+        "name": "Take a Trip (ft. Dillon, Donwill, NAHreally, Rob Cave & DJ Jus'Me)",
+        "sec": 220
       }
     ],
-    "genre_group": "Underground Hip-Hop"
+    "genre_group": "Abstract Hip-Hop"
+  },
+  "music_d": {
+    "title": "Kings Highway – Raps II",
+    "artist": "Kings Highway",
+    "date": "2025-10-07",
+    "url": "https://officeekiti.bandcamp.com/album/kings-highway-raps-ii",
+    "cover": "https://f4.bcbits.com/img/a2521357628_10.jpg",
+    "source": "Bandcamp",
+    "genre": "Boom Bap / Underground Hip-Hop",
+    "tracks": [
+      {
+        "name": "Fibonacci Bars",
+        "sec": 191
+      },
+      {
+        "name": "Counting Sheep",
+        "sec": 143
+      },
+      {
+        "name": "Mirror Maze",
+        "sec": 180
+      },
+      {
+        "name": "Homeless Slim Sticky",
+        "sec": 134
+      },
+      {
+        "name": "The Polyglot",
+        "sec": 213
+      },
+      {
+        "name": "The King",
+        "sec": 224
+      }
+    ],
+    "genre_group": "Boom Bap"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -163,14 +171,18 @@
     "https://confuciusmcxbastienkeb.bandcamp.com/album/songs-for-lost-travellers",
     "https://sleepsinatra1.bandcamp.com/album/timesofperil-2",
     "https://ukhiphopborn2b.bandcamp.com/album/blue-notes-beats-rhymes",
-    "https://sayzee.bandcamp.com/album/smoke-wave"
+    "https://sayzee.bandcamp.com/album/smoke-wave",
+    "https://navybluethetruest.bandcamp.com/album/the-sword-the-soaring",
+    "https://shungujazz.bandcamp.com/album/faith-in-the-unknown",
+    "https://theexpert.bandcamp.com/album/vivid-visions-2",
+    "https://officeekiti.bandcamp.com/album/kings-highway-raps-ii"
   ],
   "genre_counts": {
-    "Drumless": 5,
-    "Abstract Hip-Hop": 4,
-    "Jazz Rap": 4,
+    "Drumless": 6,
+    "Abstract Hip-Hop": 5,
+    "Jazz Rap": 5,
     "Underground Hip-Hop": 3,
-    "Boom Bap": 1,
+    "Boom Bap": 2,
     "Experimental Hip-Hop": 1,
     "Indie Rock × Math Rock": 2
   }
