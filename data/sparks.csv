@@ -528,3 +528,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T02:02:51+00:00,CIFR,stocktwits_new,,,v1
 2026-12-23T02:02:51+00:00,NVD,stocktwits_new,,,v1
 2026-12-23T02:02:51+00:00,ABVX,stocktwits_new,,,v1
+2026-12-23T04:33:57+00:00,BABA,stocktwits_new,,,v1
+2026-12-23T04:33:57+00:00,UBER,stocktwits_new,,,v1
+2026-12-23T04:33:57+00:00,CHPY,stocktwits_new,,,v1
+2026-12-23T04:33:57+00:00,MRK,stocktwits_new,,,v1
