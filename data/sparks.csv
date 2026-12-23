@@ -552,3 +552,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T12:31:33+00:00,KURA,stocktwits_new,,,v1
 2026-12-23T12:31:33+00:00,FIG,stocktwits_new,,,v1
 2026-12-23T12:31:33+00:00,CRSP,stocktwits_new,,,v1
+2026-12-23T15:02:04+00:00,AA,apewisdom,16,1,v1
+2026-12-23T15:02:04+00:00,SLV,stocktwits_new,,,v1
+2026-12-23T15:02:04+00:00,TSM,stocktwits_new,,,v1
+2026-12-23T15:02:04+00:00,CVX,stocktwits_new,,,v1
+2026-12-23T15:02:04+00:00,CRCL,stocktwits_new,,,v1
+2026-12-23T15:02:04+00:00,DRTS,stocktwits_new,,,v1
