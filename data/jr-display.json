@@ -108,17 +108,22 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「浮き立つ都市」",
-    "venue": "Yoru Aozora",
-    "start": "2026-12-11",
-    "end": "2026-12-27",
-    "url": "https://www.tokyoartbeat.com/events/-/City-Afloat/yoru-aozora/2026-12-11",
-    "source": "Tokyo Art Beat",
-    "category": "event",
+    "name": "ドトールコーヒーショップ",
+    "url": "https://www.openstreetmap.org/node/295394438",
+    "source": "OpenStreetMap",
+    "category": "喫茶店",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=Yoru+Aozora+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%88%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "ドトールコーヒーショップ",
+      "url": "https://www.openstreetmap.org/node/295394438",
+      "source": "OpenStreetMap",
+      "category": "喫茶店",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%89%E3%83%88%E3%83%BC%E3%83%AB%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "「浮き立つ都市」",
       "venue": "Yoru Aozora",
@@ -137,14 +142,6 @@
       "category": "喫茶店",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%AF%E7%88%B5+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "自家焙煎珈琲豆 「ルンバミーア」",
-      "url": "https://www.openstreetmap.org/node/304805570",
-      "source": "OpenStreetMap",
-      "category": "喫茶店",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E5%AE%B6%E7%84%99%E7%85%8E%E7%8F%88%E7%90%B2%E8%B1%86+%E3%80%8C%E3%83%AB%E3%83%B3%E3%83%90%E3%83%9F%E3%83%BC%E3%82%A2%E3%80%8D+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
