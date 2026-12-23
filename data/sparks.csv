@@ -569,3 +569,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T19:01:50+00:00,NDAQ,stocktwits_new,,,v1
 2026-12-23T19:01:50+00:00,FISV,stocktwits_new,,,v1
 2026-12-23T19:01:50+00:00,CIEN,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,NVAX,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,WFC,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,RGTI,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,COHR,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,XLE,stocktwits_new,,,v1
+2026-12-23T20:15:46+00:00,ANTZ,stocktwits_new,,,v1
