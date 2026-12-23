@@ -166,5 +166,11 @@
     "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%A4%BF%E5%A4%A7%E7%A5%9E%E7%A4%BE%20%E4%B8%89%E9%87%8D%E7%9C%8C%E9%88%B4%E9%B9%BF%E5%B8%82%E5%B1%B1%E6%9C%AC%E7%94%BA1871",
     "date": "2026-12-23",
     "type": "real"
+  },
+  "2026-12-23-02.jpg": {
+    "name": "折り紙の国",
+    "maps_url": null,
+    "date": "2026-12-23",
+    "type": "fantasy"
   }
 }
