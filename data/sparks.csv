@@ -546,3 +546,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T09:46:55+00:00,JD,stocktwits_new,,,v1
 2026-12-23T10:06:47+00:00,CMPS,stocktwits_new,,,v1
 2026-12-23T10:06:47+00:00,ASST,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,BAC,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,SMCI,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,GFS,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,KURA,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,FIG,stocktwits_new,,,v1
+2026-12-23T12:31:33+00:00,CRSP,stocktwits_new,,,v1
