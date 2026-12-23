@@ -172,5 +172,11 @@
     "maps_url": null,
     "date": "2026-12-23",
     "type": "fantasy"
+  },
+  "2026-12-24-01.jpg": {
+    "name": "大神山神社奥宮",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E7%A5%9E%E5%B1%B1%E7%A5%9E%E7%A4%BE%E5%A5%A5%E5%AE%AE%20%E9%B3%A5%E5%8F%96%E7%9C%8C%E8%A5%BF%E4%BC%AF%E9%83%A1%E5%A4%A7%E5%B1%B1%E7%94%BA%E5%A4%A7%E5%B1%B11",
+    "date": "2026-12-24",
+    "type": "real"
   }
 }
