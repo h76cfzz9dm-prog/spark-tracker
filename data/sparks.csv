@@ -513,3 +513,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-22T23:19:14+00:00,BMNR,stocktwits_new,,,v1
 2026-12-22T23:19:14+00:00,MSTY,stocktwits_new,,,v1
 2026-12-22T23:19:14+00:00,AMAT,stocktwits_new,,,v1
+2026-12-23T01:25:51+00:00,AUPH,stocktwits_new,,,v1
+2026-12-23T01:25:51+00:00,IGV,stocktwits_new,,,v1
+2026-12-23T01:25:51+00:00,AMZN,stocktwits_new,,,v1
+2026-12-23T01:25:51+00:00,ARKK,stocktwits_new,,,v1
+2026-12-23T01:25:51+00:00,XERS,stocktwits_new,,,v1
