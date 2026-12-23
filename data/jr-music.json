@@ -1,146 +1,138 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T08:00:00+09:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T08:04:00+09:00",
   "music": {
-    "title": "The Sword & The Soaring",
-    "artist": "Navy Blue",
-    "date": "2025-11-11",
-    "url": "https://navybluethetruest.bandcamp.com/album/the-sword-the-soaring",
-    "cover": "https://f4.bcbits.com/img/a2159028789_2.jpg",
+    "title": "One Man Bandage",
+    "artist": "Wool See",
+    "date": "2025-02-18",
+    "url": "https://woolsee.bandcamp.com/album/one-man-bandage",
+    "cover": "https://f4.bcbits.com/img/a0052007519_10.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Drumless / Jazz Rap",
+    "genre": "Experimental Hip-Hop / Underground Hip-Hop",
     "tracks": [
       {
-        "name": "The Bloodletter",
-        "sec": 152
+        "name": "Nameless Eternity",
+        "sec": 102
       },
       {
-        "name": "Orchards",
-        "sec": 158
+        "name": "Little Arrogant Song",
+        "sec": 124
       },
       {
-        "name": "God’s Kingdom",
-        "sec": 159
+        "name": "Grossest Domestic Product",
+        "sec": 173
       },
       {
-        "name": "Sunlight of The Spirit",
-        "sec": 170
-      },
-      {
-        "name": "Guardadas",
-        "sec": 193
-      },
-      {
-        "name": "My Heartbeat",
-        "sec": 186
+        "name": "Dream Vacation",
+        "sec": 124
       }
     ],
-    "genre_group": "Drumless"
+    "genre_group": "Underground Hip-Hop"
   },
   "music_b": {
-    "title": "Faith in the Unknown",
-    "artist": "Shungu",
-    "date": "2025-11-07",
-    "url": "https://shungujazz.bandcamp.com/album/faith-in-the-unknown",
-    "cover": "https://f4.bcbits.com/img/a0597607688_10.jpg",
+    "title": "The White Gold Album II: Sketches of the Imminent Anomaly",
+    "artist": "Kareem Idris X Sadhugold",
+    "date": "2025-10-11",
+    "url": "https://kareemidris-therenaissanceman.bandcamp.com/album/the-white-gold-album-ii-sketches-of-the-imminent-anomaly",
+    "cover": "https://f4.bcbits.com/img/a3000696437_10.jpg",
     "source": "Bandcamp",
-    "genre": "Jazz Rap / Abstract Hip-Hop",
+    "genre": "Abstract Hip-Hop / Spiritual Jazz",
     "tracks": [
       {
-        "name": "Written Down (feat. Pink Siifu)",
-        "sec": 159
+        "name": "Skeleton Key (Feat. Noah Abdul-Kareem Idris)",
+        "sec": 51
       },
       {
-        "name": "Talk to the Mass (Feat. Fly Anakin, Goya Gumbani & Fatima)",
-        "sec": 163
+        "name": "Wise Old Owl",
+        "sec": 140
       },
       {
-        "name": "Did You Hear The News (feat. Ruqqiyah)",
-        "sec": 152
+        "name": "I May Be Able (Feat. Toby Vent)",
+        "sec": 202
       },
       {
-        "name": "Faith in the Unknown (feat. Maxo)",
-        "sec": 115
+        "name": "The Show Host",
+        "sec": 164
       },
       {
-        "name": "Stay Alive (feat. Pink Siifu)",
-        "sec": 146
+        "name": "Absolute",
+        "sec": 112
       },
       {
-        "name": "Last Time (feat. Liv.e)",
-        "sec": 146
-      }
-    ],
-    "genre_group": "Jazz Rap"
-  },
-  "music_c": {
-    "title": "Vivid Visions",
-    "artist": "The Expert",
-    "date": "2025-09-26",
-    "url": "https://theexpert.bandcamp.com/album/vivid-visions-2",
-    "cover": "https://f4.bcbits.com/img/a1512942499_10.jpg",
-    "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Underground Hip-Hop",
-    "tracks": [
-      {
-        "name": "VV Overture",
-        "sec": 44
-      },
-      {
-        "name": "Strange Visions (ft. AJ Suede)",
-        "sec": 107
-      },
-      {
-        "name": "40 Winks (ft. NAHreally)",
-        "sec": 120
-      },
-      {
-        "name": "Dreams (ft. Blu & Stik Figa)",
-        "sec": 162
-      },
-      {
-        "name": "What It Looks Like (ft. Buck 65)",
-        "sec": 178
-      },
-      {
-        "name": "Take a Trip (ft. Dillon, Donwill, NAHreally, Rob Cave & DJ Jus'Me)",
-        "sec": 220
+        "name": "Random Fire (Feat. Rome Streetz)",
+        "sec": 215
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
-  "music_d": {
-    "title": "Kings Highway – Raps II",
-    "artist": "Kings Highway",
-    "date": "2025-10-07",
-    "url": "https://officeekiti.bandcamp.com/album/kings-highway-raps-ii",
-    "cover": "https://f4.bcbits.com/img/a2521357628_10.jpg",
+  "music_c": {
+    "title": "More Friends Than Fans",
+    "artist": "Avec Plaisir, Champagne Colored Cars, Fox Lake, Narrow/Arrow",
+    "date": "2024-01-19",
+    "url": "https://narrowarrow.bandcamp.com/album/more-friends-than-fans",
+    "cover": "https://f4.bcbits.com/img/a0576254226_10.jpg",
     "source": "Bandcamp",
-    "genre": "Boom Bap / Underground Hip-Hop",
+    "genre": "Indie Rock / Math Rock",
     "tracks": [
       {
-        "name": "Fibonacci Bars",
-        "sec": 191
+        "name": "Avec Plaisir - Gentlemen A Bobsled Is A Simple Thing (feat. Champagne Colored Cars)",
+        "sec": 140
       },
       {
-        "name": "Counting Sheep",
-        "sec": 143
+        "name": "Avec Plaisir - Avec Plaisir - Gino Vanelli's 1976 Classic Fly Into This Night",
+        "sec": 165
       },
       {
-        "name": "Mirror Maze",
-        "sec": 180
+        "name": "Champagne Colored Cars - Champagne Colored Cars - Big Sur (feat. Avec Plaisir)",
+        "sec": 121
       },
       {
-        "name": "Homeless Slim Sticky",
-        "sec": 134
+        "name": "Champagne Colored Cars - Champagne Colored Cars - Microfilm",
+        "sec": 140
       },
       {
-        "name": "The Polyglot",
-        "sec": 213
+        "name": "Fox Lake - Fox Lake - Fracture",
+        "sec": 245
       },
       {
-        "name": "The King",
-        "sec": 224
+        "name": "Fox Lake - Nightlife",
+        "sec": 211
+      }
+    ],
+    "genre_group": "Indie Rock × Math Rock"
+  },
+  "music_d": {
+    "title": "Blues Hip-Hop Fusion",
+    "artist": "DX Rick",
+    "date": "2025-05-26",
+    "url": "https://dxrick.bandcamp.com/album/blues-hip-hop-fusion",
+    "cover": "https://f4.bcbits.com/img/a0952936674_10.jpg",
+    "source": "Bandcamp",
+    "genre": "Boom Bap / Blues Hip-Hop",
+    "tracks": [
+      {
+        "name": "Backbeat Redemption",
+        "sec": 193
+      },
+      {
+        "name": "Bassline Burdens",
+        "sec": 198
+      },
+      {
+        "name": "Bleedin’ Through the Bars",
+        "sec": 166
+      },
+      {
+        "name": "Blues in My Kicks",
+        "sec": 194
+      },
+      {
+        "name": "Brick Wall Ballads",
+        "sec": 155
+      },
+      {
+        "name": "Cash Rules & Cryin' Eyes",
+        "sec": 138
       }
     ],
     "genre_group": "Boom Bap"
@@ -175,15 +167,19 @@
     "https://navybluethetruest.bandcamp.com/album/the-sword-the-soaring",
     "https://shungujazz.bandcamp.com/album/faith-in-the-unknown",
     "https://theexpert.bandcamp.com/album/vivid-visions-2",
-    "https://officeekiti.bandcamp.com/album/kings-highway-raps-ii"
+    "https://officeekiti.bandcamp.com/album/kings-highway-raps-ii",
+    "https://woolsee.bandcamp.com/album/one-man-bandage",
+    "https://kareemidris-therenaissanceman.bandcamp.com/album/the-white-gold-album-ii-sketches-of-the-imminent-anomaly",
+    "https://narrowarrow.bandcamp.com/album/more-friends-than-fans",
+    "https://dxrick.bandcamp.com/album/blues-hip-hop-fusion"
   ],
   "genre_counts": {
     "Drumless": 6,
-    "Abstract Hip-Hop": 5,
+    "Abstract Hip-Hop": 6,
     "Jazz Rap": 5,
-    "Underground Hip-Hop": 3,
-    "Boom Bap": 2,
+    "Underground Hip-Hop": 4,
+    "Boom Bap": 3,
     "Experimental Hip-Hop": 1,
-    "Indie Rock × Math Rock": 2
+    "Indie Rock × Math Rock": 3
   }
 }
