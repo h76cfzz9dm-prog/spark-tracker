@@ -575,3 +575,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T20:15:46+00:00,COHR,stocktwits_new,,,v1
 2026-12-23T20:15:46+00:00,XLE,stocktwits_new,,,v1
 2026-12-23T20:15:46+00:00,ANTZ,stocktwits_new,,,v1
+2026-12-23T22:58:38+00:00,FLNC,stocktwits_new,,,v1
+2026-12-23T22:58:38+00:00,B,stocktwits_new,,,v1
+2026-12-23T22:58:38+00:00,BSX,stocktwits_new,,,v1
+2026-12-23T22:58:38+00:00,SOXX,stocktwits_new,,,v1
