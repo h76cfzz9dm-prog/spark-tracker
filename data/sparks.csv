@@ -564,3 +564,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T17:45:42+00:00,CGEM,stocktwits_new,,,v1
 2026-12-23T17:45:42+00:00,TTD,stocktwits_new,,,v1
 2026-12-23T17:45:42+00:00,CRVS,stocktwits_new,,,v1
+2026-12-23T19:01:50+00:00,TDOC,stocktwits_new,,,v1
+2026-12-23T19:01:50+00:00,AMTM,stocktwits_new,,,v1
+2026-12-23T19:01:50+00:00,NDAQ,stocktwits_new,,,v1
+2026-12-23T19:01:50+00:00,FISV,stocktwits_new,,,v1
+2026-12-23T19:01:50+00:00,CIEN,stocktwits_new,,,v1
