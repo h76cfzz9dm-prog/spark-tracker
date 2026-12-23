@@ -518,3 +518,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-23T01:25:51+00:00,AMZN,stocktwits_new,,,v1
 2026-12-23T01:25:51+00:00,ARKK,stocktwits_new,,,v1
 2026-12-23T01:25:51+00:00,XERS,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,KBH,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,ROOT,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,FIGR,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,TSEM,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,QNT,stocktwits_new,,,v1
+2026-12-23T01:46:44+00:00,RTX,stocktwits_new,,,v1
