@@ -635,3 +635,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T18:46:44+00:00,ALAB,stocktwits_new,,,v1
 2026-12-24T18:46:44+00:00,AXP,stocktwits_new,,,v1
 2026-12-24T18:46:44+00:00,PSQL,stocktwits_new,,,v1
+2026-12-24T19:50:23+00:00,WDC,stocktwits_new,,,v1
+2026-12-24T19:50:23+00:00,EROC,stocktwits_new,,,v1
+2026-12-24T19:50:23+00:00,CIBR,stocktwits_new,,,v1
+2026-12-24T19:50:23+00:00,MSTU,stocktwits_new,,,v1
