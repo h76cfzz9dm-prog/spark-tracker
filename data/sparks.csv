@@ -628,3 +628,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T17:07:16+00:00,UMAC,stocktwits_new,,,v1
 2026-12-24T17:07:16+00:00,V,stocktwits_new,,,v1
 2026-12-24T17:07:16+00:00,CRMD,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,SOXS,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,AMKR,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,SKYD,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,EBS,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,ALAB,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,AXP,stocktwits_new,,,v1
+2026-12-24T18:46:44+00:00,PSQL,stocktwits_new,,,v1
