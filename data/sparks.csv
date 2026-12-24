@@ -625,3 +625,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T14:38:23+00:00,ALM,stocktwits_new,,,v1
 2026-12-24T14:38:23+00:00,FPS,stocktwits_new,,,v1
 2026-12-24T14:38:23+00:00,PENG,stocktwits_new,,,v1
+2026-12-24T17:07:16+00:00,UMAC,stocktwits_new,,,v1
+2026-12-24T17:07:16+00:00,V,stocktwits_new,,,v1
+2026-12-24T17:07:16+00:00,CRMD,stocktwits_new,,,v1
