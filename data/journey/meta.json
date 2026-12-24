@@ -184,5 +184,11 @@
     "maps_url": null,
     "date": "2026-12-24",
     "type": "fantasy"
+  },
+  "2026-12-25-01.jpg": {
+    "name": "白山比咩神社",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E5%B1%B1%E6%AF%94%E5%92%A9%E7%A5%9E%E7%A4%BE%20%E7%9F%B3%E5%B7%9D%E7%9C%8C%E7%99%BD%E5%B1%B1%E5%B8%82%E4%B8%89%E5%AE%AE%E7%94%BA%E3%83%8B105-1",
+    "date": "2026-12-25",
+    "type": "real"
   }
 }
