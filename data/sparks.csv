@@ -600,3 +600,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T06:42:13+00:00,COIN,stocktwits_new,,,v1
 2026-12-24T06:42:13+00:00,UUP,stocktwits_new,,,v1
 2026-12-24T06:42:13+00:00,NVDL,stocktwits_new,,,v1
+2026-12-24T09:25:39+00:00,BOIL,stocktwits_new,,,v1
+2026-12-24T09:25:39+00:00,MBX,stocktwits_new,,,v1
+2026-12-24T09:25:39+00:00,AMD,stocktwits_new,,,v1
+2026-12-24T09:25:39+00:00,TLT,stocktwits_new,,,v1
+2026-12-24T09:25:39+00:00,QUBT,stocktwits_new,,,v1
