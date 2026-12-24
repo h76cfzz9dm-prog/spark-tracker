@@ -1,141 +1,150 @@
 {
-  "date": "2026-12-24",
-  "updated_at": "2026-12-24T08:04:00+09:00",
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T08:03:44+09:00",
   "music": {
-    "title": "One Man Bandage",
-    "artist": "Wool See",
-    "date": "2025-02-18",
-    "url": "https://woolsee.bandcamp.com/album/one-man-bandage",
-    "cover": "https://f4.bcbits.com/img/a0052007519_10.jpg",
+    "title": "As of Now",
+    "artist": "LORD JAH-MONTE OGBON",
+    "date": "2026-01-30",
+    "url": "https://lordjahmonteogon.bandcamp.com/album/as-of-now",
+    "cover": "https://f4.bcbits.com/img/a0148719763_10.jpg",
     "source": "Bandcamp",
-    "genre": "Experimental Hip-Hop / Underground Hip-Hop",
+    "genre": "Drumless / Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Nameless Eternity",
-        "sec": 102
+        "name": "I’m Signed to Lex Now I’m Up",
+        "sec": 259
       },
       {
-        "name": "Little Arrogant Song",
-        "sec": 124
+        "name": "You Know My Love Language Right?",
+        "sec": 105
       },
       {
-        "name": "Grossest Domestic Product",
+        "name": "Flewed Out, All Expenses is Paid For",
+        "sec": 241
+      },
+      {
+        "name": "Tia Mowry (The Rich TT)",
+        "sec": 171
+      },
+      {
+        "name": "Butter Leather Weather feat. YL",
         "sec": 173
       },
       {
-        "name": "Dream Vacation",
-        "sec": 124
+        "name": "Drunk Nights in Edgewood (IMYSM)",
+        "sec": 205
       }
     ],
-    "genre_group": "Underground Hip-Hop"
+    "genre_group": "Drumless",
+    "spotify": "https://open.spotify.com/album/48RsaYXq0MyJHYZH8STL0C"
   },
   "music_b": {
-    "title": "The White Gold Album II: Sketches of the Imminent Anomaly",
-    "artist": "Kareem Idris X Sadhugold",
-    "date": "2025-10-11",
-    "url": "https://kareemidris-therenaissanceman.bandcamp.com/album/the-white-gold-album-ii-sketches-of-the-imminent-anomaly",
-    "cover": "https://f4.bcbits.com/img/a3000696437_10.jpg",
+    "title": "Panarama",
+    "artist": "Pan Amsterdam",
+    "date": "2026-10-16",
+    "url": "https://panamsterdam.bandcamp.com/album/panarama",
+    "cover": "https://f4.bcbits.com/img/a0829553726_10.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop / Spiritual Jazz",
+    "genre": "Jazz Rap / Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Skeleton Key (Feat. Noah Abdul-Kareem Idris)",
-        "sec": 51
+        "name": "Old Friend",
+        "sec": 184
       },
       {
-        "name": "Wise Old Owl",
-        "sec": 140
+        "name": "Cutlery",
+        "sec": 153
       },
       {
-        "name": "I May Be Able (Feat. Toby Vent)",
-        "sec": 202
+        "name": "Hot Potato",
+        "sec": 210
       },
       {
-        "name": "The Show Host",
-        "sec": 164
+        "name": "Vanilla Ice",
+        "sec": 166
       },
       {
-        "name": "Absolute",
-        "sec": 112
+        "name": "Szechuan Beef",
+        "sec": 181
       },
       {
-        "name": "Random Fire (Feat. Rome Streetz)",
-        "sec": 215
+        "name": "Pan Out",
+        "sec": 136
+      }
+    ],
+    "genre_group": "Jazz Rap"
+  },
+  "music_c": {
+    "title": "Pale Black Negative",
+    "artist": "Rhys Langston",
+    "date": "2025-06-11",
+    "url": "https://rhyslangston.bandcamp.com/album/pale-black-negative",
+    "cover": "https://f4.bcbits.com/img/a4062531906_10.jpg",
+    "source": "Bandcamp",
+    "genre": "Abstract Hip-Hop",
+    "tracks": [
+      {
+        "name": "Legal Tender (Sanction What Is Soft)",
+        "sec": 233
+      },
+      {
+        "name": "Ate the Tuning Fork While I Taxied In The Crepuscular feat. Open Mike Eagle",
+        "sec": 243
+      },
+      {
+        "name": "When I'm Squared With Happiness",
+        "sec": 197
+      },
+      {
+        "name": "Pale Black Negative (Cruciate Ligament)",
+        "sec": 152
+      },
+      {
+        "name": "Psychic Rhyming Like Kings Shining feat. Andrew Mbaruk",
+        "sec": 194
+      },
+      {
+        "name": "Early Hominid in the Crag Of Heartbreak",
+        "sec": 221
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
-  "music_c": {
-    "title": "More Friends Than Fans",
-    "artist": "Avec Plaisir, Champagne Colored Cars, Fox Lake, Narrow/Arrow",
-    "date": "2024-01-19",
-    "url": "https://narrowarrow.bandcamp.com/album/more-friends-than-fans",
-    "cover": "https://f4.bcbits.com/img/a0576254226_10.jpg",
-    "source": "Bandcamp",
-    "genre": "Indie Rock / Math Rock",
-    "tracks": [
-      {
-        "name": "Avec Plaisir - Gentlemen A Bobsled Is A Simple Thing (feat. Champagne Colored Cars)",
-        "sec": 140
-      },
-      {
-        "name": "Avec Plaisir - Avec Plaisir - Gino Vanelli's 1976 Classic Fly Into This Night",
-        "sec": 165
-      },
-      {
-        "name": "Champagne Colored Cars - Champagne Colored Cars - Big Sur (feat. Avec Plaisir)",
-        "sec": 121
-      },
-      {
-        "name": "Champagne Colored Cars - Champagne Colored Cars - Microfilm",
-        "sec": 140
-      },
-      {
-        "name": "Fox Lake - Fox Lake - Fracture",
-        "sec": 245
-      },
-      {
-        "name": "Fox Lake - Nightlife",
-        "sec": 211
-      }
-    ],
-    "genre_group": "Indie Rock × Math Rock"
-  },
   "music_d": {
-    "title": "Blues Hip-Hop Fusion",
-    "artist": "DX Rick",
-    "date": "2025-05-26",
-    "url": "https://dxrick.bandcamp.com/album/blues-hip-hop-fusion",
-    "cover": "https://f4.bcbits.com/img/a0952936674_10.jpg",
+    "title": "No Control, No Glory",
+    "artist": "AKAI SOLO",
+    "date": "2025-11-14",
+    "url": "https://akaisolo.bandcamp.com/album/no-control-no-glory-4",
+    "cover": "https://f4.bcbits.com/img/a1740313522_10.jpg",
     "source": "Bandcamp",
-    "genre": "Boom Bap / Blues Hip-Hop",
+    "genre": "Drumless / Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Backbeat Redemption",
-        "sec": 193
+        "name": "Here's To Hoping You Notice (prod. Wavy Bagels)",
+        "sec": 195
       },
       {
-        "name": "Bassline Burdens",
-        "sec": 198
+        "name": "Things That Stick With Me (prod. Lonesword)",
+        "sec": 195
       },
       {
-        "name": "Bleedin’ Through the Bars",
-        "sec": 166
+        "name": "Peace To The Heavens! (prod. groundskeepr)",
+        "sec": 117
       },
       {
-        "name": "Blues in My Kicks",
-        "sec": 194
+        "name": "Don't Provoke The Orangutan (prod. August Fanon)",
+        "sec": 181
       },
       {
-        "name": "Brick Wall Ballads",
-        "sec": 155
+        "name": "CALAMITYMAN (prod. charlieonthetrack)",
+        "sec": 133
       },
       {
-        "name": "Cash Rules & Cryin' Eyes",
-        "sec": 138
+        "name": "It's Hard To Talk About (prod. August Fanon)",
+        "sec": 146
       }
     ],
-    "genre_group": "Boom Bap"
+    "genre_group": "Drumless"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -171,12 +180,16 @@
     "https://woolsee.bandcamp.com/album/one-man-bandage",
     "https://kareemidris-therenaissanceman.bandcamp.com/album/the-white-gold-album-ii-sketches-of-the-imminent-anomaly",
     "https://narrowarrow.bandcamp.com/album/more-friends-than-fans",
-    "https://dxrick.bandcamp.com/album/blues-hip-hop-fusion"
+    "https://dxrick.bandcamp.com/album/blues-hip-hop-fusion",
+    "https://lordjahmonteogon.bandcamp.com/album/as-of-now",
+    "https://panamsterdam.bandcamp.com/album/panarama",
+    "https://rhyslangston.bandcamp.com/album/pale-black-negative",
+    "https://akaisolo.bandcamp.com/album/no-control-no-glory-4"
   ],
   "genre_counts": {
-    "Drumless": 6,
-    "Abstract Hip-Hop": 6,
-    "Jazz Rap": 5,
+    "Drumless": 8,
+    "Abstract Hip-Hop": 7,
+    "Jazz Rap": 6,
     "Underground Hip-Hop": 4,
     "Boom Bap": 3,
     "Experimental Hip-Hop": 1,
