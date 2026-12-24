@@ -593,3 +593,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T04:12:17+00:00,KOD,stocktwits_new,,,v1
 2026-12-24T04:12:17+00:00,UVIX,stocktwits_new,,,v1
 2026-12-24T04:12:17+00:00,FCEL,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,CCL,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,PYPL,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,ETH,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,HUBS,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,COIN,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,UUP,stocktwits_new,,,v1
+2026-12-24T06:42:13+00:00,NVDL,stocktwits_new,,,v1
