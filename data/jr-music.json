@@ -1,150 +1,149 @@
 {
-  "date": "2026-12-25",
-  "updated_at": "2026-12-25T08:03:44+09:00",
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T08:00:26+09:00",
   "music": {
-    "title": "As of Now",
-    "artist": "LORD JAH-MONTE OGBON",
-    "date": "2026-01-30",
-    "url": "https://lordjahmonteogon.bandcamp.com/album/as-of-now",
-    "cover": "https://f4.bcbits.com/img/a0148719763_10.jpg",
+    "title": "Knot Four Sail",
+    "artist": "Thesis Sahib",
+    "date": "2025-12-26",
+    "url": "https://fakefour.bandcamp.com/album/knot-four-sail",
+    "cover": "https://f4.bcbits.com/img/a0927148127_10.jpg",
     "source": "Bandcamp",
-    "genre": "Drumless / Abstract Hip-Hop",
+    "genre": "Underground Hip-Hop",
     "tracks": [
       {
-        "name": "I’m Signed to Lex Now I’m Up",
-        "sec": 259
+        "name": "Hello L.O.",
+        "sec": 64
       },
       {
-        "name": "You Know My Love Language Right?",
+        "name": "Dog or Cat (REMAKE) Ft. Mean Joe Tunes",
+        "sec": 245
+      },
+      {
+        "name": "Around Your Way Ft. Uncle Fester",
+        "sec": 193
+      },
+      {
+        "name": "Unlimited Wishes (REMAKE)",
+        "sec": 224
+      },
+      {
+        "name": "Radiation Ft. Chad Vangaalen",
+        "sec": 132
+      },
+      {
+        "name": "Tin Mans Shoes",
+        "sec": 227
+      }
+    ],
+    "genre_group": "Underground Hip-Hop"
+  },
+  "music_b": {
+    "title": "Magic, Alive!",
+    "artist": "McKinley Dixon",
+    "date": "2025-06-06",
+    "url": "https://mckinleydixon.bandcamp.com/album/magic-alive",
+    "cover": "https://f4.bcbits.com/img/a3985234149_10.jpg",
+    "source": "Bandcamp",
+    "genre": "Jazz Rap",
+    "tracks": [
+      {
+        "name": "Watch My Hands",
         "sec": 105
       },
       {
-        "name": "Flewed Out, All Expenses is Paid For",
-        "sec": 241
+        "name": "Sugar Water (feat. Quelle Chris and Anjimile)",
+        "sec": 121
       },
       {
-        "name": "Tia Mowry (The Rich TT)",
-        "sec": 171
+        "name": "Crooked Stick",
+        "sec": 150
       },
       {
-        "name": "Butter Leather Weather feat. YL",
-        "sec": 173
+        "name": "Recitatif (feat. Teller Bank$)",
+        "sec": 242
       },
       {
-        "name": "Drunk Nights in Edgewood (IMYSM)",
-        "sec": 205
-      }
-    ],
-    "genre_group": "Drumless",
-    "spotify": "https://open.spotify.com/album/48RsaYXq0MyJHYZH8STL0C"
-  },
-  "music_b": {
-    "title": "Panarama",
-    "artist": "Pan Amsterdam",
-    "date": "2026-10-16",
-    "url": "https://panamsterdam.bandcamp.com/album/panarama",
-    "cover": "https://f4.bcbits.com/img/a0829553726_10.jpg",
-    "source": "Bandcamp",
-    "genre": "Jazz Rap / Abstract Hip-Hop",
-    "tracks": [
-      {
-        "name": "Old Friend",
-        "sec": 184
+        "name": "Run, Run, Run Pt. II",
+        "sec": 187
       },
       {
-        "name": "Cutlery",
-        "sec": 153
-      },
-      {
-        "name": "Hot Potato",
-        "sec": 210
-      },
-      {
-        "name": "Vanilla Ice",
-        "sec": 166
-      },
-      {
-        "name": "Szechuan Beef",
-        "sec": 181
-      },
-      {
-        "name": "Pan Out",
-        "sec": 136
+        "name": "We're Outside, Rejoice!",
+        "sec": 252
       }
     ],
     "genre_group": "Jazz Rap"
   },
   "music_c": {
-    "title": "Pale Black Negative",
-    "artist": "Rhys Langston",
-    "date": "2025-06-11",
-    "url": "https://rhyslangston.bandcamp.com/album/pale-black-negative",
-    "cover": "https://f4.bcbits.com/img/a4062531906_10.jpg",
+    "title": "A City Drowned in God's Black Tears",
+    "artist": "Infinity Knives & Brian Ennals",
+    "date": "2025-04-04",
+    "url": "https://infinityknives666.bandcamp.com/album/a-city-drowned-in-gods-black-tears",
+    "cover": "https://f4.bcbits.com/img/a2639238262_10.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop",
+    "genre": "Experimental Hip-Hop",
     "tracks": [
       {
-        "name": "Legal Tender (Sanction What Is Soft)",
-        "sec": 233
+        "name": "The Iron Wall ft. FRANKI3",
+        "sec": 245
       },
       {
-        "name": "Ate the Tuning Fork While I Taxied In The Crepuscular feat. Open Mike Eagle",
-        "sec": 243
+        "name": "Live at the Chinese Buffett",
+        "sec": 195
       },
       {
-        "name": "When I'm Squared With Happiness",
-        "sec": 197
+        "name": "A City Drowning. God's Black Tears. ft. The Lil Black Oxen Émile Joseph Weeks, Nicolas Ratany",
+        "sec": 457
       },
       {
-        "name": "Pale Black Negative (Cruciate Ligament)",
-        "sec": 152
+        "name": "BAGGY",
+        "sec": 206
       },
       {
-        "name": "Psychic Rhyming Like Kings Shining feat. Andrew Mbaruk",
-        "sec": 194
+        "name": "Soft Pack Shorty ft. Eze Jackson, Dale Rath",
+        "sec": 212
       },
       {
-        "name": "Early Hominid in the Crag Of Heartbreak",
-        "sec": 221
+        "name": "Тревога/Trevoga ft. Vladlena Volodkevich, The Lil' Black Oxen",
+        "sec": 168
       }
     ],
-    "genre_group": "Abstract Hip-Hop"
+    "genre_group": "Experimental Hip-Hop"
   },
   "music_d": {
-    "title": "No Control, No Glory",
-    "artist": "AKAI SOLO",
-    "date": "2025-11-14",
-    "url": "https://akaisolo.bandcamp.com/album/no-control-no-glory-4",
-    "cover": "https://f4.bcbits.com/img/a1740313522_10.jpg",
+    "title": "I KNOW HOW YOU WILL DIE",
+    "artist": "Snooze",
+    "date": "2025-04-04",
+    "url": "https://wearesnooze.bandcamp.com/album/i-know-how-you-will-die",
+    "cover": "https://f4.bcbits.com/img/a4208490349_10.jpg",
     "source": "Bandcamp",
-    "genre": "Drumless / Abstract Hip-Hop",
+    "genre": "Math Rock / Indie Rock",
     "tracks": [
       {
-        "name": "Here's To Hoping You Notice (prod. Wavy Bagels)",
-        "sec": 195
+        "name": "I Existed",
+        "sec": 129
       },
       {
-        "name": "Things That Stick With Me (prod. Lonesword)",
-        "sec": 195
+        "name": "Expectation",
+        "sec": 292
       },
       {
-        "name": "Peace To The Heavens! (prod. groundskeepr)",
-        "sec": 117
+        "name": "Harked",
+        "sec": 242
       },
       {
-        "name": "Don't Provoke The Orangutan (prod. August Fanon)",
-        "sec": 181
+        "name": "Without",
+        "sec": 219
       },
       {
-        "name": "CALAMITYMAN (prod. charlieonthetrack)",
-        "sec": 133
+        "name": "A Mysterious Voice",
+        "sec": 272
       },
       {
-        "name": "It's Hard To Talk About (prod. August Fanon)",
-        "sec": 146
+        "name": "On a Superposition",
+        "sec": 283
       }
     ],
-    "genre_group": "Drumless"
+    "genre_group": "Indie Rock × Math Rock"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -184,15 +183,19 @@
     "https://lordjahmonteogon.bandcamp.com/album/as-of-now",
     "https://panamsterdam.bandcamp.com/album/panarama",
     "https://rhyslangston.bandcamp.com/album/pale-black-negative",
-    "https://akaisolo.bandcamp.com/album/no-control-no-glory-4"
+    "https://akaisolo.bandcamp.com/album/no-control-no-glory-4",
+    "https://fakefour.bandcamp.com/album/knot-four-sail",
+    "https://mckinleydixon.bandcamp.com/album/magic-alive",
+    "https://infinityknives666.bandcamp.com/album/a-city-drowned-in-gods-black-tears",
+    "https://wearesnooze.bandcamp.com/album/i-know-how-you-will-die"
   ],
   "genre_counts": {
     "Drumless": 8,
     "Abstract Hip-Hop": 7,
-    "Jazz Rap": 6,
-    "Underground Hip-Hop": 4,
+    "Jazz Rap": 7,
+    "Underground Hip-Hop": 5,
     "Boom Bap": 3,
-    "Experimental Hip-Hop": 1,
-    "Indie Rock × Math Rock": 3
+    "Experimental Hip-Hop": 2,
+    "Indie Rock × Math Rock": 4
   }
 }
