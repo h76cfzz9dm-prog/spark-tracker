@@ -656,3 +656,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T01:02:38+00:00,RIVN,stocktwits_new,,,v1
 2026-12-25T01:02:38+00:00,DRAM,stocktwits_new,,,v1
 2026-12-25T01:02:38+00:00,TGTX,stocktwits_new,,,v1
+2026-12-25T01:21:48+00:00,PBYI,stocktwits_new,,,v1
+2026-12-25T01:21:48+00:00,MTN,stocktwits_new,,,v1
+2026-12-25T01:21:48+00:00,CHPT,stocktwits_new,,,v1
+2026-12-25T01:21:48+00:00,JNJ,stocktwits_new,,,v1
