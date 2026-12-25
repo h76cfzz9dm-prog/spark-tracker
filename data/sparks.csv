@@ -682,3 +682,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T10:38:57+00:00,BIIB,stocktwits_new,,,v1
 2026-12-25T11:27:19+00:00,AXTI,stocktwits_new,,,v1
 2026-12-25T11:27:19+00:00,DIS,stocktwits_new,,,v1
+2026-12-25T13:56:41+00:00,UNG,stocktwits_new,,,v1
+2026-12-25T13:56:41+00:00,MSTZ,stocktwits_new,,,v1
+2026-12-25T13:56:41+00:00,RIOT,stocktwits_new,,,v1
+2026-12-25T13:56:41+00:00,VG,stocktwits_new,,,v1
