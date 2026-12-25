@@ -675,3 +675,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T08:44:10+00:00,FSLR,stocktwits_new,,,v1
 2026-12-25T08:44:10+00:00,INFQ,stocktwits_new,,,v1
 2026-12-25T08:44:10+00:00,NVO,stocktwits_new,,,v1
+2026-12-25T10:38:57+00:00,SRPT,stocktwits_new,,,v1
+2026-12-25T10:38:57+00:00,NOK,stocktwits_new,,,v1
+2026-12-25T10:38:57+00:00,VNDA,stocktwits_new,,,v1
+2026-12-25T10:38:57+00:00,NLST,stocktwits_new,,,v1
+2026-12-25T10:38:57+00:00,BIIB,stocktwits_new,,,v1
