@@ -649,3 +649,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-24T22:19:52+00:00,CLS,stocktwits_new,,,v1
 2026-12-24T22:19:52+00:00,MGNI,stocktwits_new,,,v1
 2026-12-24T22:19:52+00:00,ANET,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,LKNCY,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,PEP,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,NUVB,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,KTOS,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,RIVN,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,DRAM,stocktwits_new,,,v1
+2026-12-25T01:02:38+00:00,TGTX,stocktwits_new,,,v1
