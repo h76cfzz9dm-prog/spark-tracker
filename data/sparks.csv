@@ -700,3 +700,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T18:25:29+00:00,T,stocktwits_new,,,v1
 2026-12-25T18:25:29+00:00,MLYS,stocktwits_new,,,v1
 2026-12-25T18:45:21+00:00,CMG,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,ACN,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,PDD,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,IBB,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,ENPH,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,MCD,stocktwits_new,,,v1
+2026-12-25T21:08:35+00:00,ABCL,stocktwits_new,,,v1
