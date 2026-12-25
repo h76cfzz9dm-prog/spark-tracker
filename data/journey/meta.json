@@ -196,5 +196,11 @@
     "maps_url": null,
     "date": "2026-12-25",
     "type": "fantasy"
+  },
+  "2026-12-26-01.jpg": {
+    "name": "天河大辨財天社",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A9%E6%B2%B3%E5%A4%A7%E8%BE%A8%E8%B2%A1%E5%A4%A9%E7%A4%BE%20%E5%A5%88%E8%89%AF%E7%9C%8C%E5%90%89%E9%87%8E%E9%83%A1%E5%A4%A9%E5%B7%9D%E6%9D%91%E5%9D%AA%E5%86%85107",
+    "date": "2026-12-26",
+    "type": "real"
   }
 }
