@@ -108,14 +108,22 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "Treasure Factory Style",
-    "url": "https://www.openstreetmap.org/node/5000851572",
+    "name": "紅布",
+    "url": "https://www.openstreetmap.org/node/13513890603",
     "source": "OpenStreetMap",
-    "category": "古着屋",
+    "category": "ライブ会場",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=Treasure+Factory+Style+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E5%B8%83+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "紅布",
+      "url": "https://www.openstreetmap.org/node/13513890603",
+      "source": "OpenStreetMap",
+      "category": "ライブ会場",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E5%B8%83+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "Treasure Factory Style",
       "url": "https://www.openstreetmap.org/node/5000851572",
@@ -134,17 +142,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=TRUNK%EF%BC%88HOTEL%EF%BC%89+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "「写真術の系譜―初期写真技法から実験的オルタナティブへ―」",
-      "venue": "写大ギャラリー",
-      "start": "2026-11-20",
-      "end": "2027-01-27",
-      "url": "https://www.tokyoartbeat.com/events/-/Genealogies-of-Photography-From-Early-Processes-to-Experimental-Alternatives/5-FD37467/2026-11-20",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%86%99%E5%A4%A7%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
