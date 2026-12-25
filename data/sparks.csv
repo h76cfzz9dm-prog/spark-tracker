@@ -706,3 +706,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T21:08:35+00:00,ENPH,stocktwits_new,,,v1
 2026-12-25T21:08:35+00:00,MCD,stocktwits_new,,,v1
 2026-12-25T21:08:35+00:00,ABCL,stocktwits_new,,,v1
+2026-12-25T23:37:53+00:00,RARE,stocktwits_new,,,v1
+2026-12-25T23:37:53+00:00,CVNA,stocktwits_new,,,v1
+2026-12-25T23:37:53+00:00,XPEV,stocktwits_new,,,v1
