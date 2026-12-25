@@ -660,3 +660,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T01:21:48+00:00,MTN,stocktwits_new,,,v1
 2026-12-25T01:21:48+00:00,CHPT,stocktwits_new,,,v1
 2026-12-25T01:21:48+00:00,JNJ,stocktwits_new,,,v1
+2026-12-25T01:52:52+00:00,GLW,stocktwits_new,,,v1
+2026-12-25T01:52:52+00:00,MRNA,stocktwits_new,,,v1
+2026-12-25T01:52:52+00:00,CAT,stocktwits_new,,,v1
