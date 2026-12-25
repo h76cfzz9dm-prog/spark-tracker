@@ -696,3 +696,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-25T16:38:57+00:00,FTNT,stocktwits_new,,,v1
 2026-12-25T16:38:57+00:00,LMT,stocktwits_new,,,v1
 2026-12-25T16:38:57+00:00,BHC,stocktwits_new,,,v1
+2026-12-25T18:25:29+00:00,UPS,stocktwits_new,,,v1
+2026-12-25T18:25:29+00:00,T,stocktwits_new,,,v1
+2026-12-25T18:25:29+00:00,MLYS,stocktwits_new,,,v1
