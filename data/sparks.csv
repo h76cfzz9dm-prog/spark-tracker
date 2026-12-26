@@ -734,3 +734,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-26T10:04:49+00:00,AGNC,stocktwits_new,,,v1
 2026-12-26T12:44:24+00:00,RH,stocktwits_new,,,v1
 2026-12-26T12:44:24+00:00,HUT,stocktwits_new,,,v1
+2026-12-26T15:13:44+00:00,AMGN,stocktwits_new,,,v1
+2026-12-26T15:13:44+00:00,BROS,stocktwits_new,,,v1
+2026-12-26T15:13:44+00:00,LYFT,stocktwits_new,,,v1
+2026-12-26T15:13:44+00:00,DASH,stocktwits_new,,,v1
+2026-12-26T15:13:44+00:00,FECCF,stocktwits_new,,,v1
