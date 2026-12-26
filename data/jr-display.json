@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "updated_at": "2026-12-26T19:31:32.007337+09:00",
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T07:19:20.106724+09:00",
   "music": {
     "title": "Segue",
     "artist": "Vilde but Sober",
@@ -101,50 +101,47 @@
   },
   "music_stale": true,
   "knowledge": {
-    "title": "Contradiction as Injustice: How Senses of Inequality Differ across National Contexts",
-    "date": "2021-11-16",
-    "url": "https://doi.org/10.1177/00380385211056212",
+    "title": "Social Inequality in Early Childhood Development in China",
+    "date": "2025-10",
+    "url": "https://doi.org/10.1111/soc4.70124",
     "source": "Crossref"
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「エコプロ2026 アンコール展」",
-    "venue": "TDA'S GALLERY AMI",
-    "start": "2026-12-12",
-    "end": "2027-01-06",
-    "url": "https://www.tokyoartbeat.com/events/-/Eco-Pro-2026-Encore-Exhibition/tdas-gallery-ami/2026-12-12",
-    "source": "Tokyo Art Beat",
-    "category": "event",
+    "name": "徳蔵寺板碑保存館",
+    "url": "https://www.openstreetmap.org/node/1420780206",
+    "source": "OpenStreetMap",
+    "category": "美術館・博物館",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=TDA%27S+GALLERY+AMI+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%B3%E8%94%B5%E5%AF%BA%E6%9D%BF%E7%A2%91%E4%BF%9D%E5%AD%98%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
     {
-      "name": "「エコプロ2026 アンコール展」",
-      "venue": "TDA'S GALLERY AMI",
-      "start": "2026-12-12",
-      "end": "2027-01-06",
-      "url": "https://www.tokyoartbeat.com/events/-/Eco-Pro-2026-Encore-Exhibition/tdas-gallery-ami/2026-12-12",
+      "name": "徳蔵寺板碑保存館",
+      "url": "https://www.openstreetmap.org/node/1420780206",
+      "source": "OpenStreetMap",
+      "category": "美術館・博物館",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%B3%E8%94%B5%E5%AF%BA%E6%9D%BF%E7%A2%91%E4%BF%9D%E5%AD%98%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "name": "EcoRing",
+      "url": "https://www.openstreetmap.org/node/6142289877",
+      "source": "OpenStreetMap",
+      "category": "古着屋",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=EcoRing+%E6%9D%B1%E4%BA%AC"
+    },
+    {
+      "name": "川俣正 「Kawamata Archive 2026」",
+      "venue": "アートフロントギャラリー",
+      "start": "2026-11-03",
+      "end": "2027-01-22",
+      "url": "https://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03",
       "source": "Tokyo Art Beat",
       "category": "event",
       "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=TDA%27S+GALLERY+AMI+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "クールドッグ",
-      "url": "https://www.openstreetmap.org/node/5134684287",
-      "source": "OpenStreetMap",
-      "category": "古着屋",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%83%E3%82%B0+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "オフハウス",
-      "url": "https://www.openstreetmap.org/node/2406728893",
-      "source": "OpenStreetMap",
-      "category": "古着屋",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%95%E3%83%8F%E3%82%A6%E3%82%B9+%E6%9D%B1%E4%BA%AC"
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%BC%E3%83%88%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
