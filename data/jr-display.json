@@ -108,14 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "クールドッグ",
-    "url": "https://www.openstreetmap.org/node/5134684287",
-    "source": "OpenStreetMap",
-    "category": "古着屋",
+    "name": "「エコプロ2026 アンコール展」",
+    "venue": "TDA'S GALLERY AMI",
+    "start": "2026-12-12",
+    "end": "2027-01-06",
+    "url": "https://www.tokyoartbeat.com/events/-/Eco-Pro-2026-Encore-Exhibition/tdas-gallery-ami/2026-12-12",
+    "source": "Tokyo Art Beat",
+    "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%89%E3%83%83%E3%82%B0+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=TDA%27S+GALLERY+AMI+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "「エコプロ2026 アンコール展」",
+      "venue": "TDA'S GALLERY AMI",
+      "start": "2026-12-12",
+      "end": "2027-01-06",
+      "url": "https://www.tokyoartbeat.com/events/-/Eco-Pro-2026-Encore-Exhibition/tdas-gallery-ami/2026-12-12",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=TDA%27S+GALLERY+AMI+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "クールドッグ",
       "url": "https://www.openstreetmap.org/node/5134684287",
@@ -131,14 +145,6 @@
       "category": "古着屋",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%95%E3%83%8F%E3%82%A6%E3%82%B9+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "森の回廊",
-      "url": "https://www.openstreetmap.org/node/10744697586",
-      "source": "OpenStreetMap",
-      "category": "公園",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%A3%AE%E3%81%AE%E5%9B%9E%E5%BB%8A+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
