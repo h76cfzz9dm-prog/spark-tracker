@@ -712,3 +712,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-26T01:13:38+00:00,BLK,stocktwits_new,,,v1
 2026-12-26T01:13:38+00:00,LEU,stocktwits_new,,,v1
 2026-12-26T01:13:38+00:00,LUMN,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,BUG,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,VST,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,OUST,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,VRT,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,PLTR,stocktwits_new,,,v1
+2026-12-26T01:48:37+00:00,XBI,stocktwits_new,,,v1
