@@ -727,3 +727,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-26T07:32:36+00:00,PATH,stocktwits_new,,,v1
 2026-12-26T07:32:36+00:00,CBRS,stocktwits_new,,,v1
 2026-12-26T07:32:36+00:00,SNY,stocktwits_new,,,v1
+2026-12-26T10:01:44+00:00,NUAI,stocktwits_new,,,v1
+2026-12-26T10:01:44+00:00,MLTX,stocktwits_new,,,v1
+2026-12-26T10:01:44+00:00,NKE,stocktwits_new,,,v1
+2026-12-26T10:01:44+00:00,ASAN,stocktwits_new,,,v1
