@@ -721,3 +721,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-26T02:20:46+00:00,S,stocktwits_new,,,v1
 2026-12-26T02:20:46+00:00,IBIT,stocktwits_new,,,v1
 2026-12-26T04:50:13+00:00,UPST,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,GDX,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,SYM,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,CRM,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,PATH,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,CBRS,stocktwits_new,,,v1
+2026-12-26T07:32:36+00:00,SNY,stocktwits_new,,,v1
