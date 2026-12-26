@@ -739,3 +739,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-26T15:13:44+00:00,LYFT,stocktwits_new,,,v1
 2026-12-26T15:13:44+00:00,DASH,stocktwits_new,,,v1
 2026-12-26T15:13:44+00:00,FECCF,stocktwits_new,,,v1
+2026-12-26T17:41:35+00:00,LPTH,stocktwits_new,,,v1
+2026-12-26T17:41:35+00:00,WHR,stocktwits_new,,,v1
+2026-12-26T17:41:35+00:00,VXX,stocktwits_new,,,v1
