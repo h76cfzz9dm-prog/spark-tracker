@@ -780,3 +780,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T06:51:14+00:00,HACK,stocktwits_new,,,v1
 2026-12-27T12:03:40+00:00,ADUR,stocktwits_new,,,v1
 2026-12-27T12:03:40+00:00,LEN,stocktwits_new,,,v1
+2026-12-27T13:22:43+00:00,NU,stocktwits_new,,,v1
+2026-12-27T13:22:43+00:00,BTC,stocktwits_new,,,v1
