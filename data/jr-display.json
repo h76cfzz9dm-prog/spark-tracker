@@ -108,14 +108,22 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "徳蔵寺板碑保存館",
-    "url": "https://www.openstreetmap.org/node/1420780206",
+    "name": "介護用品リサイクルショップ便利屋",
+    "url": "https://www.openstreetmap.org/node/4986557396",
     "source": "OpenStreetMap",
-    "category": "美術館・博物館",
+    "category": "古着屋",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%B3%E8%94%B5%E5%AF%BA%E6%9D%BF%E7%A2%91%E4%BF%9D%E5%AD%98%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%8B%E8%AD%B7%E7%94%A8%E5%93%81%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E4%BE%BF%E5%88%A9%E5%B1%8B+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "介護用品リサイクルショップ便利屋",
+      "url": "https://www.openstreetmap.org/node/4986557396",
+      "source": "OpenStreetMap",
+      "category": "古着屋",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%BB%8B%E8%AD%B7%E7%94%A8%E5%93%81%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%AF%E3%83%AB%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97%E4%BE%BF%E5%88%A9%E5%B1%8B+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "徳蔵寺板碑保存館",
       "url": "https://www.openstreetmap.org/node/1420780206",
@@ -131,17 +139,6 @@
       "category": "古着屋",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=EcoRing+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "川俣正 「Kawamata Archive 2026」",
-      "venue": "アートフロントギャラリー",
-      "start": "2026-11-03",
-      "end": "2027-01-22",
-      "url": "https://www.tokyoartbeat.com/events/-/Tadashi-Kawamata-Kawamata-Archive-2026/C72-F2623/2026-11-03",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%BC%E3%83%88%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
