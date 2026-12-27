@@ -785,3 +785,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T17:14:57+00:00,DAL,stocktwits_new,,,v1
 2026-12-27T17:14:57+00:00,XOM,stocktwits_new,,,v1
 2026-12-27T17:14:57+00:00,KYTX,stocktwits_new,,,v1
+2026-12-27T19:49:48+00:00,MA,stocktwits_new,,,v1
+2026-12-27T19:49:48+00:00,CORT,stocktwits_new,,,v1
