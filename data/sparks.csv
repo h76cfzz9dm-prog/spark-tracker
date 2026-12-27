@@ -767,3 +767,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T01:39:40+00:00,OSCR,stocktwits_new,,,v1
 2026-12-27T01:39:40+00:00,XLF,stocktwits_new,,,v1
 2026-12-27T01:39:40+00:00,HPE,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,SGOV,apewisdom,21,5,v1
+2026-12-27T04:22:18+00:00,FLUT,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,DECK,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,WOLF,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,SPOT,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,PL,stocktwits_new,,,v1
+2026-12-27T04:22:18+00:00,LUNR,stocktwits_new,,,v1
