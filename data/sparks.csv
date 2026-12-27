@@ -764,3 +764,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T01:02:48+00:00,HD,stocktwits_new,,,v1
 2026-12-27T01:02:48+00:00,QCOM,stocktwits_new,,,v1
 2026-12-27T01:02:48+00:00,WYFI,stocktwits_new,,,v1
+2026-12-27T01:39:40+00:00,OSCR,stocktwits_new,,,v1
+2026-12-27T01:39:40+00:00,XLF,stocktwits_new,,,v1
+2026-12-27T01:39:40+00:00,HPE,stocktwits_new,,,v1
