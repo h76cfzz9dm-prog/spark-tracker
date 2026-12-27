@@ -776,3 +776,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T04:22:18+00:00,LUNR,stocktwits_new,,,v1
 2026-12-27T05:49:51+00:00,BE,stocktwits_new,,,v1
 2026-12-27T05:49:51+00:00,COST,stocktwits_new,,,v1
+2026-12-27T06:51:14+00:00,ADBE,stocktwits_new,,,v1
+2026-12-27T06:51:14+00:00,HACK,stocktwits_new,,,v1
