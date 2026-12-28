@@ -813,3 +813,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-28T16:46:52+00:00,ASML,stocktwits_new,,,v1
 2026-12-28T16:46:52+00:00,FUBO,stocktwits_new,,,v1
 2026-12-28T16:46:52+00:00,JACK,stocktwits_new,,,v1
+2026-12-28T19:16:16+00:00,MSTR,apewisdom,26,1,v1
+2026-12-28T19:16:16+00:00,NOW,apewisdom,15,2,v1
+2026-12-28T19:16:16+00:00,KO,stocktwits_new,,,v1
+2026-12-28T19:16:16+00:00,DFTX,stocktwits_new,,,v1
+2026-12-28T19:16:16+00:00,MUU,stocktwits_new,,,v1
+2026-12-28T19:16:16+00:00,PLAY,stocktwits_new,,,v1
