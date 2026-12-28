@@ -1,149 +1,149 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T08:00:04+09:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T08:06:40+09:00",
   "music": {
-    "title": "The Color Chocolate 2",
-    "artist": "Che Noir",
-    "date": "2025-06-20",
-    "url": "https://chenoir.bandcamp.com/album/the-color-chocolate-2",
-    "cover": "https://f4.bcbits.com/img/a0446296580_2.jpg",
-    "source": "Bandcamp",
-    "genre": "Drumless",
-    "tracks": [
-      {
-        "name": "Painting Class",
-        "sec": 128
-      },
-      {
-        "name": "Buy vs Sell",
-        "sec": 264
-      },
-      {
-        "name": "Who's The Greatest? feat. Elzhi",
-        "sec": 257
-      },
-      {
-        "name": "Show & Tell feat. 7xvethegenius",
-        "sec": 136
-      },
-      {
-        "name": "Where To Go",
-        "sec": 164
-      },
-      {
-        "name": "Blink Twice",
-        "sec": 130
-      }
-    ],
-    "genre_group": "Drumless"
-  },
-  "music_b": {
-    "title": "sankofa",
-    "artist": "redveil",
-    "date": "2025-12-05",
-    "url": "https://redveil.bandcamp.com/album/sankofa",
-    "cover": "https://f4.bcbits.com/img/a1514312978_2.jpg",
+    "title": "FlySiifu's (Deluxe Edition)",
+    "artist": "Pink Siifu & Fly Anakin",
+    "date": "2021-03-19",
+    "url": "https://ronee.bandcamp.com/album/flysiifus-deluxe-edition",
+    "cover": "https://f4.bcbits.com/img/a0670844688_2.jpg",
     "source": "Bandcamp",
     "genre": "Jazz Rap",
     "tracks": [
       {
-        "name": "time (a dream deferred)",
-        "sec": 117
+        "name": "Kin'Tro (prod. Mejiwahn)",
+        "sec": 183
       },
       {
-        "name": "lone star (ft. Carolyn Malachi)",
-        "sec": 176
+        "name": "FlySiifu's Voicemail",
+        "sec": 91
       },
       {
-        "name": "history",
-        "sec": 190
+        "name": "Suitcase Special (prod. Budgie)",
+        "sec": 121
       },
       {
-        "name": "redveil & Smino - brown sugar",
-        "sec": 216
+        "name": "Runthafade (prod. Lastnamedavid)",
+        "sec": 173
       },
       {
-        "name": "or so i",
-        "sec": 216
+        "name": "Foisey's Interlude feat. $ILKMONEY (prod. Foisey)",
+        "sec": 89
       },
       {
-        "name": "pray 4 me",
-        "sec": 195
+        "name": "Richard Pryor (prod. Playa Haze)",
+        "sec": 184
       }
     ],
     "genre_group": "Jazz Rap"
   },
-  "music_c": {
-    "title": "GOLLIWOG",
-    "artist": "billy woods",
-    "date": "2025-05-09",
-    "url": "https://billywoods.bandcamp.com/album/golliwog",
-    "cover": "https://f4.bcbits.com/img/a2095287217_1x1_120.jpg",
+  "music_b": {
+    "title": "We Buy Diabetic Test Strips",
+    "artist": "Armand Hammer",
+    "date": "2023-09-29",
+    "url": "https://armandhammer.bandcamp.com/album/we-buy-diabetic-test-strips",
+    "cover": "https://f4.bcbits.com/img/a1265013984_2.jpg",
     "source": "Bandcamp",
     "genre": "Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Jumpscare",
-        "sec": 196
+        "name": "Landlines (produced by JPEGMAFIA)",
+        "sec": 178
       },
       {
-        "name": "STAR87",
-        "sec": 157
+        "name": "Woke Up And Asked Siri How I'm Gonna Die (produced by JPEGMAFIA)",
+        "sec": 161
       },
       {
-        "name": "Misery",
-        "sec": 132
+        "name": "The Flexible Unreliability Of Time And Memory (produced by Child Actor)",
+        "sec": 201
       },
       {
-        "name": "BLK XMAS featuring Bruiser Wolf",
-        "sec": 190
+        "name": "When It Doesn't Start With A Kiss (produced by JPEGMAFIA & Pudge)",
+        "sec": 203
       },
       {
-        "name": "Waterproof Mascara",
-        "sec": 173
+        "name": "I Keep A Mirror In My Pocket feat. Cavalier (produced by Preservation)",
+        "sec": 223
       },
       {
-        "name": "Counterclockwise",
-        "sec": 130
+        "name": "Trauma Mic feat. Pink Siifu (produced by DJ Haram)",
+        "sec": 154
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
-  "music_d": {
-    "title": "Service Merchandise",
-    "artist": "Previous Industries",
-    "date": "2024-06-28",
-    "url": "https://previndustries.bandcamp.com/album/service-merchandise",
-    "cover": "https://f4.bcbits.com/img/a835883073_1x1_120.jpg",
+  "music_c": {
+    "title": "Don't Feed The Monster",
+    "artist": "Homeboy Sandman",
+    "date": "2020-10-16",
+    "url": "https://homeboysandman-mmg.bandcamp.com/album/dont-feed-the-monster",
+    "cover": "https://f4.bcbits.com/img/a4114227690_2.jpg",
     "source": "Bandcamp",
     "genre": "Underground Hip-Hop",
     "tracks": [
       {
-        "name": "Showbiz",
-        "sec": 180
+        "name": "Trauma",
+        "sec": 185
       },
       {
-        "name": "Pliers",
-        "sec": 182
+        "name": "Extinction",
+        "sec": 299
       },
       {
-        "name": "Braids",
-        "sec": 135
+        "name": "Stress",
+        "sec": 216
       },
       {
-        "name": "Roebuck",
-        "sec": 195
+        "name": "Hello Dancer (feat. Quelle Chris)",
+        "sec": 146
       },
       {
-        "name": "Montgomery Ward",
-        "sec": 211
+        "name": "Waiting On My Girl",
+        "sec": 241
       },
       {
-        "name": "White Hen",
-        "sec": 151
+        "name": "Shorty Heights",
+        "sec": 184
       }
     ],
     "genre_group": "Underground Hip-Hop"
+  },
+  "music_d": {
+    "title": "Spring Island",
+    "artist": "Delta Sleep",
+    "date": "2021-11-12",
+    "url": "https://deltasleep.bandcamp.com/album/spring-island",
+    "cover": "https://www.deejay.de/images/xl/0/8//987008.jpg",
+    "source": "Bandcamp",
+    "genre": "Indie Rock, Math Rock",
+    "tracks": [
+      {
+        "name": "Water Fall",
+        "sec": 99
+      },
+      {
+        "name": "The Detail",
+        "sec": 268
+      },
+      {
+        "name": "View to a Fill",
+        "sec": 220
+      },
+      {
+        "name": "Planet Fantastic",
+        "sec": 232
+      },
+      {
+        "name": "Forest Fire",
+        "sec": 205
+      },
+      {
+        "name": "The Softest Touch",
+        "sec": 329
+      }
+    ],
+    "genre_group": "Indie Rock × Math Rock"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -195,15 +195,19 @@
     "https://chenoir.bandcamp.com/album/the-color-chocolate-2",
     "https://redveil.bandcamp.com/album/sankofa",
     "https://billywoods.bandcamp.com/album/golliwog",
-    "https://previndustries.bandcamp.com/album/service-merchandise"
+    "https://previndustries.bandcamp.com/album/service-merchandise",
+    "https://ronee.bandcamp.com/album/flysiifus-deluxe-edition",
+    "https://armandhammer.bandcamp.com/album/we-buy-diabetic-test-strips",
+    "https://homeboysandman-mmg.bandcamp.com/album/dont-feed-the-monster",
+    "https://deltasleep.bandcamp.com/album/spring-island"
   ],
   "genre_counts": {
     "Drumless": 10,
-    "Abstract Hip-Hop": 9,
-    "Jazz Rap": 9,
-    "Underground Hip-Hop": 7,
+    "Abstract Hip-Hop": 10,
+    "Jazz Rap": 10,
+    "Underground Hip-Hop": 8,
     "Boom Bap": 3,
     "Experimental Hip-Hop": 2,
-    "Indie Rock × Math Rock": 4
+    "Indie Rock × Math Rock": 5
   }
 }
