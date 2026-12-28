@@ -795,3 +795,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-28T01:09:09+00:00,JEPQ,stocktwits_new,,,v1
 2026-12-28T01:09:09+00:00,JLHL,stocktwits_new,,,v1
 2026-12-28T01:09:09+00:00,GEV,stocktwits_new,,,v1
+2026-12-28T01:44:41+00:00,GM,stocktwits_new,,,v1
+2026-12-28T01:44:41+00:00,IREN,stocktwits_new,,,v1
