@@ -805,3 +805,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-28T08:51:13+00:00,WMT,stocktwits_new,,,v1
 2026-12-28T08:51:13+00:00,NVDA,stocktwits_new,,,v1
 2026-12-28T08:51:13+00:00,CLSK,stocktwits_new,,,v1
+2026-12-28T11:34:32+00:00,OKTA,stocktwits_new,,,v1
+2026-12-28T11:34:32+00:00,COGT,stocktwits_new,,,v1
+2026-12-28T11:34:32+00:00,KORU,stocktwits_new,,,v1
