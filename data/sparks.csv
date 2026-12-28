@@ -791,3 +791,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-27T22:27:59+00:00,MS,stocktwits_new,,,v1
 2026-12-27T22:27:59+00:00,MELI,stocktwits_new,,,v1
 2026-12-27T22:27:59+00:00,SNXX,stocktwits_new,,,v1
+2026-12-28T01:09:09+00:00,AXSM,stocktwits_new,,,v1
+2026-12-28T01:09:09+00:00,JEPQ,stocktwits_new,,,v1
+2026-12-28T01:09:09+00:00,JLHL,stocktwits_new,,,v1
+2026-12-28T01:09:09+00:00,GEV,stocktwits_new,,,v1
