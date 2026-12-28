@@ -810,3 +810,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-28T11:34:32+00:00,KORU,stocktwits_new,,,v1
 2026-12-28T14:04:00+00:00,MAGA,apewisdom,15,4,v1
 2026-12-28T14:04:00+00:00,CVS,stocktwits_new,,,v1
+2026-12-28T16:46:52+00:00,ASML,stocktwits_new,,,v1
+2026-12-28T16:46:52+00:00,FUBO,stocktwits_new,,,v1
+2026-12-28T16:46:52+00:00,JACK,stocktwits_new,,,v1
