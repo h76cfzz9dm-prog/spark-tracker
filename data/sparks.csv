@@ -830,3 +830,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-29T00:29:35+00:00,ANGX,stocktwits_new,,,v1
 2026-12-29T00:29:35+00:00,XLV,stocktwits_new,,,v1
 2026-12-29T00:29:35+00:00,CDNL,stocktwits_new,,,v1
+2026-12-29T03:13:01+00:00,ET,apewisdom,16,4,v1
+2026-12-29T03:13:01+00:00,CAG,stocktwits_new,,,v1
