@@ -834,3 +834,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-29T03:13:01+00:00,CAG,stocktwits_new,,,v1
 2026-12-29T05:42:32+00:00,MU,apewisdom,87,17,v1
 2026-12-29T05:42:32+00:00,BB,stocktwits_new,,,v1
+2026-12-29T07:12:33+00:00,SNOW,stocktwits_new,,,v1
+2026-12-29T07:12:33+00:00,AAL,stocktwits_new,,,v1
+2026-12-29T07:12:33+00:00,BA,stocktwits_new,,,v1
+2026-12-29T07:12:33+00:00,SPCX,stocktwits_new,,,v1
+2026-12-29T07:12:33+00:00,NBIS,stocktwits_new,,,v1
