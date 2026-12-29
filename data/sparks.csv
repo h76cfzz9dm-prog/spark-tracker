@@ -823,3 +823,10 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-28T21:59:40+00:00,SNDK,apewisdom,15,3,v1
 2026-12-28T21:59:40+00:00,VSTM,stocktwits_new,,,v1
 2026-12-28T21:59:40+00:00,LRCX,stocktwits_new,,,v1
+2026-12-29T00:29:35+00:00,XRX,apewisdom,38,1,v1
+2026-12-29T00:29:35+00:00,DTE,apewisdom,27,8,v1
+2026-12-29T00:29:35+00:00,CRWV,apewisdom,15,1,v1
+2026-12-29T00:29:35+00:00,IONQ,stocktwits_new,,,v1
+2026-12-29T00:29:35+00:00,ANGX,stocktwits_new,,,v1
+2026-12-29T00:29:35+00:00,XLV,stocktwits_new,,,v1
+2026-12-29T00:29:35+00:00,CDNL,stocktwits_new,,,v1
