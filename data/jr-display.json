@@ -108,14 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "たからや",
-    "url": "https://www.openstreetmap.org/node/5495071316",
-    "source": "OpenStreetMap",
-    "category": "古着屋",
+    "name": "「レコード・ジャケット～時代を彩った音楽の記憶～」",
+    "venue": "MoN Takanawa: The Museum of Narratives",
+    "start": "2026-12-24",
+    "end": "2027-01-13",
+    "url": "https://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24",
+    "source": "Tokyo Art Beat",
+    "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%81%9F%E3%81%8B%E3%82%89%E3%82%84+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=MoN+Takanawa%3A+The+Museum+of+Narratives+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "「レコード・ジャケット～時代を彩った音楽の記憶～」",
+      "venue": "MoN Takanawa: The Museum of Narratives",
+      "start": "2026-12-24",
+      "end": "2027-01-13",
+      "url": "https://www.tokyoartbeat.com/events/-/Record-Jackets-Memories-of-Music-That-Shaped-an-Era/mon-takanawa-the-museum-of-narratives/2026-12-24",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=MoN+Takanawa%3A+The+Museum+of+Narratives+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "たからや",
       "url": "https://www.openstreetmap.org/node/5495071316",
@@ -131,17 +145,6 @@
       "category": "美術館・博物館",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%88%B8%E7%94%B0%E5%B8%82%E7%AB%8B%E9%83%B7%E5%9C%9F%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "「A Box of Impressions, Tokyo」",
-      "venue": "LEMAIRE EBISU",
-      "start": "2026-11-26",
-      "end": "2027-01-31",
-      "url": "https://www.tokyoartbeat.com/events/-/A-Box-of-Impressions-Tokyo/Lemaire-Ebisu/2026-11-26",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=LEMAIRE+EBISU+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
