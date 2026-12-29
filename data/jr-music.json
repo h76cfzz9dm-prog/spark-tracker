@@ -1,149 +1,141 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29T08:06:40+09:00",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T08:00:00+09:00",
   "music": {
-    "title": "FlySiifu's (Deluxe Edition)",
-    "artist": "Pink Siifu & Fly Anakin",
-    "date": "2021-03-19",
-    "url": "https://ronee.bandcamp.com/album/flysiifus-deluxe-edition",
-    "cover": "https://f4.bcbits.com/img/a0670844688_2.jpg",
+    "title": "Penalty of Leadership",
+    "artist": "Nicholas Craven & Boldy James",
+    "date": "2024-01-12",
+    "url": "https://nicholascraven.bandcamp.com/album/penalty-of-leadership",
+    "cover": "https://s11279.pcdn.co/wp-content/uploads/2024/01/penalty-of-leadership-630x630.jpg",
     "source": "Bandcamp",
-    "genre": "Jazz Rap",
+    "genre": "Drumless",
     "tracks": [
       {
-        "name": "Kin'Tro (prod. Mejiwahn)",
-        "sec": 183
+        "name": "Formal Invite",
+        "sec": 185
       },
       {
-        "name": "FlySiifu's Voicemail",
-        "sec": 91
+        "name": "Jack Frost",
+        "sec": 185
       },
       {
-        "name": "Suitcase Special (prod. Budgie)",
-        "sec": 121
+        "name": "Evil Genius",
+        "sec": 181
       },
       {
-        "name": "Runthafade (prod. Lastnamedavid)",
-        "sec": 173
+        "name": "Murderous Tendencies",
+        "sec": 209
       },
       {
-        "name": "Foisey's Interlude feat. $ILKMONEY (prod. Foisey)",
-        "sec": 89
+        "name": "No Pun Intended",
+        "sec": 194
       },
       {
-        "name": "Richard Pryor (prod. Playa Haze)",
-        "sec": 184
+        "name": "Brand New Chanel Kicks",
+        "sec": 230
       }
     ],
-    "genre_group": "Jazz Rap"
+    "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "We Buy Diabetic Test Strips",
-    "artist": "Armand Hammer",
-    "date": "2023-09-29",
-    "url": "https://armandhammer.bandcamp.com/album/we-buy-diabetic-test-strips",
-    "cover": "https://f4.bcbits.com/img/a1265013984_2.jpg",
+    "title": "Hello Youth",
+    "artist": "Eligh x ES.CE",
+    "date": "2024-08-28",
+    "url": "https://eligh.bandcamp.com/album/hello-youth",
+    "cover": "https://cdn-images.dzcdn.net/images/cover/6c3982c8f23e6e15fafe4a1df43fe974/500x500.jpg",
+    "source": "Bandcamp",
+    "genre": "Boom Bap",
+    "tracks": [
+      {
+        "name": "Hello Youth",
+        "sec": 208
+      },
+      {
+        "name": "Modulation",
+        "sec": 189
+      },
+      {
+        "name": "Work (feat. Tha God Fahim & Guilty Simpson)",
+        "sec": 218
+      },
+      {
+        "name": "Kids (feat. Blu)",
+        "sec": 218
+      },
+      {
+        "name": "Morning Cup",
+        "sec": 219
+      },
+      {
+        "name": "Superman Down (feat. Abstract Rude & Blu)",
+        "sec": 216
+      }
+    ],
+    "genre_group": "Boom Bap"
+  },
+  "music_c": {
+    "title": "fish don't climb trees",
+    "artist": "Chester Watson",
+    "date": "2023-06-30",
+    "url": "https://chesterwatson.bandcamp.com/album/fish-dont-climb-trees-2",
+    "cover": "https://a1.cdn.hhv.de/items/images/generated/970x970/01040/1040765/2-chester-watson-fish-don-t-climb-trees-cream-vinyl-edition.webp",
     "source": "Bandcamp",
     "genre": "Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "Landlines (produced by JPEGMAFIA)",
-        "sec": 178
+        "name": "east end",
+        "sec": 123
       },
       {
-        "name": "Woke Up And Asked Siri How I'm Gonna Die (produced by JPEGMAFIA)",
-        "sec": 161
+        "name": "eyes closed",
+        "sec": 107
       },
       {
-        "name": "The Flexible Unreliability Of Time And Memory (produced by Child Actor)",
-        "sec": 201
+        "name": "bora bora",
+        "sec": 179
       },
       {
-        "name": "When It Doesn't Start With A Kiss (produced by JPEGMAFIA & Pudge)",
-        "sec": 203
-      },
-      {
-        "name": "I Keep A Mirror In My Pocket feat. Cavalier (produced by Preservation)",
-        "sec": 223
-      },
-      {
-        "name": "Trauma Mic feat. Pink Siifu (produced by DJ Haram)",
-        "sec": 154
+        "name": "daze",
+        "sec": 60
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
-  "music_c": {
-    "title": "Don't Feed The Monster",
-    "artist": "Homeboy Sandman",
-    "date": "2020-10-16",
-    "url": "https://homeboysandman-mmg.bandcamp.com/album/dont-feed-the-monster",
-    "cover": "https://f4.bcbits.com/img/a4114227690_2.jpg",
-    "source": "Bandcamp",
-    "genre": "Underground Hip-Hop",
-    "tracks": [
-      {
-        "name": "Trauma",
-        "sec": 185
-      },
-      {
-        "name": "Extinction",
-        "sec": 299
-      },
-      {
-        "name": "Stress",
-        "sec": 216
-      },
-      {
-        "name": "Hello Dancer (feat. Quelle Chris)",
-        "sec": 146
-      },
-      {
-        "name": "Waiting On My Girl",
-        "sec": 241
-      },
-      {
-        "name": "Shorty Heights",
-        "sec": 184
-      }
-    ],
-    "genre_group": "Underground Hip-Hop"
-  },
   "music_d": {
-    "title": "Spring Island",
-    "artist": "Delta Sleep",
-    "date": "2021-11-12",
-    "url": "https://deltasleep.bandcamp.com/album/spring-island",
-    "cover": "https://www.deejay.de/images/xl/0/8//987008.jpg",
+    "title": "WORK",
+    "artist": "Rarelyalways",
+    "date": "2023-03-10",
+    "url": "https://rarelyalways.bandcamp.com/album/work",
+    "cover": "https://cdn.shoplightspeed.com/shops/613549/files/53058387/800x1024x2/innovative-leisure-lp-rarelyalways-workdeep-discou.jpg",
     "source": "Bandcamp",
-    "genre": "Indie Rock, Math Rock",
+    "genre": "Jazz Rap",
     "tracks": [
       {
-        "name": "Water Fall",
-        "sec": 99
+        "name": "URGENT",
+        "sec": 234
       },
       {
-        "name": "The Detail",
-        "sec": 268
+        "name": "REMOTE",
+        "sec": 154
       },
       {
-        "name": "View to a Fill",
-        "sec": 220
+        "name": "WORK",
+        "sec": 147
       },
       {
-        "name": "Planet Fantastic",
-        "sec": 232
+        "name": "HOLD",
+        "sec": 186
       },
       {
-        "name": "Forest Fire",
-        "sec": 205
+        "name": "FIRE",
+        "sec": 166
       },
       {
-        "name": "The Softest Touch",
-        "sec": 329
+        "name": "HELP DESK",
+        "sec": 176
       }
     ],
-    "genre_group": "Indie Rock × Math Rock"
+    "genre_group": "Jazz Rap"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -199,14 +191,18 @@
     "https://ronee.bandcamp.com/album/flysiifus-deluxe-edition",
     "https://armandhammer.bandcamp.com/album/we-buy-diabetic-test-strips",
     "https://homeboysandman-mmg.bandcamp.com/album/dont-feed-the-monster",
-    "https://deltasleep.bandcamp.com/album/spring-island"
+    "https://deltasleep.bandcamp.com/album/spring-island",
+    "https://nicholascraven.bandcamp.com/album/penalty-of-leadership",
+    "https://eligh.bandcamp.com/album/hello-youth",
+    "https://chesterwatson.bandcamp.com/album/fish-dont-climb-trees-2",
+    "https://rarelyalways.bandcamp.com/album/work"
   ],
   "genre_counts": {
-    "Drumless": 10,
-    "Abstract Hip-Hop": 10,
-    "Jazz Rap": 10,
+    "Drumless": 11,
+    "Abstract Hip-Hop": 11,
+    "Jazz Rap": 11,
     "Underground Hip-Hop": 8,
-    "Boom Bap": 3,
+    "Boom Bap": 4,
     "Experimental Hip-Hop": 2,
     "Indie Rock × Math Rock": 5
   }
