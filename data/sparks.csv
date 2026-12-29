@@ -853,3 +853,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-29T16:08:30+00:00,ANT,stocktwits_new,,,v1
 2026-12-29T16:08:30+00:00,SOFI,stocktwits_new,,,v1
 2026-12-29T16:08:30+00:00,GOOG,stocktwits_new,,,v1
+2026-12-29T17:17:30+00:00,SKHY,stocktwits_new,,,v1
+2026-12-29T17:17:30+00:00,HIMX,stocktwits_new,,,v1
