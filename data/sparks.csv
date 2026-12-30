@@ -888,3 +888,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T05:15:43+00:00,APLD,stocktwits_new,,,v1
 2026-12-30T05:15:43+00:00,DJIA,stocktwits_new,,,v1
 2026-12-30T05:15:43+00:00,HIMS,stocktwits_new,,,v1
+2026-12-30T06:34:06+00:00,USAR,stocktwits_new,,,v1
+2026-12-30T06:34:06+00:00,RTX,stocktwits_new,,,v1
+2026-12-30T06:34:06+00:00,RGNX,stocktwits_new,,,v1
+2026-12-30T06:34:06+00:00,XERS,stocktwits_new,,,v1
+2026-12-30T06:34:06+00:00,BABA,stocktwits_new,,,v1
