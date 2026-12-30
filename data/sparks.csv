@@ -919,3 +919,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T20:50:47+00:00,DJT,apewisdom,15,5,v1
 2026-12-30T20:50:47+00:00,GLXY,stocktwits_new,,,v1
 2026-12-30T20:50:47+00:00,FIG,stocktwits_new,,,v1
+2026-12-30T23:20:10+00:00,AMAT,stocktwits_new,,,v1
+2026-12-30T23:20:10+00:00,XLE,stocktwits_new,,,v1
+2026-12-30T23:20:10+00:00,NDAQ,stocktwits_new,,,v1
