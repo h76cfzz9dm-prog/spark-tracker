@@ -901,3 +901,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T10:27:00+00:00,SMH,stocktwits_new,,,v1
 2026-12-30T10:27:00+00:00,QNT,stocktwits_new,,,v1
 2026-12-30T10:27:00+00:00,TTWO,stocktwits_new,,,v1
+2026-12-30T12:55:58+00:00,IT,apewisdom,27,9,v1
+2026-12-30T12:55:58+00:00,NYT,apewisdom,15,1,v1
+2026-12-30T12:55:58+00:00,SHAZ,stocktwits_new,,,v1
+2026-12-30T12:55:58+00:00,RCL,stocktwits_new,,,v1
+2026-12-30T12:55:58+00:00,FSLY,stocktwits_new,,,v1
+2026-12-30T12:55:58+00:00,SES,stocktwits_new,,,v1
