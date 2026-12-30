@@ -912,3 +912,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T17:02:14+00:00,AAOI,stocktwits_new,,,v1
 2026-12-30T17:02:14+00:00,SNAP,stocktwits_new,,,v1
 2026-12-30T17:02:14+00:00,LU,stocktwits_new,,,v1
+2026-12-30T18:07:48+00:00,SLV,stocktwits_new,,,v1
+2026-12-30T18:07:48+00:00,BMNR,stocktwits_new,,,v1
+2026-12-30T18:07:48+00:00,FIGR,stocktwits_new,,,v1
