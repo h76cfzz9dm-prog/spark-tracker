@@ -872,3 +872,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-29T23:41:46+00:00,PANW,stocktwits_new,,,v1
 2026-12-29T23:41:46+00:00,GLD,stocktwits_new,,,v1
 2026-12-29T23:41:46+00:00,MAGS,stocktwits_new,,,v1
+2026-12-30T00:03:07+00:00,INTC,stocktwits_new,,,v1
+2026-12-30T00:03:07+00:00,PG,stocktwits_new,,,v1
