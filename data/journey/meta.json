@@ -244,5 +244,11 @@
     "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%82%A3%E8%B0%B7%E5%AF%BA%20%E7%9F%B3%E5%B7%9D%E7%9C%8C%E5%B0%8F%E6%9D%BE%E5%B8%82%E9%82%A3%E8%B0%B7%E7%94%BA%E3%83%A6122",
     "date": "2026-12-30",
     "type": "real"
+  },
+  "2026-12-30-02.jpg": {
+    "name": "琥珀の蜂蜜郷",
+    "maps_url": null,
+    "date": "2026-12-30",
+    "type": "fantasy"
   }
 }
