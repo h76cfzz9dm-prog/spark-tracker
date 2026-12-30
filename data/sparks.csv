@@ -893,3 +893,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T06:34:06+00:00,RGNX,stocktwits_new,,,v1
 2026-12-30T06:34:06+00:00,XERS,stocktwits_new,,,v1
 2026-12-30T06:34:06+00:00,BABA,stocktwits_new,,,v1
+2026-12-30T07:44:31+00:00,MP,stocktwits_new,,,v1
+2026-12-30T07:44:31+00:00,AAPL,stocktwits_new,,,v1
+2026-12-30T07:44:31+00:00,AMZN,stocktwits_new,,,v1
