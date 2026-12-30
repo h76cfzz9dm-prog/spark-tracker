@@ -108,17 +108,28 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "ダミアン・ホーア・デ・ガルヴァン 「だけどおれはちがう」",
-    "venue": "GALLERY SIDE 2",
-    "start": "2026-11-27",
-    "end": "2027-01-15",
-    "url": "https://www.tokyoartbeat.com/events/-/Damien-Hoar-de-Galvan-But-Im-Different/35914-FB5/2026-11-27",
+    "name": "「テンジシツプロジェクト展 見えないところでも、いつも何かは起こっている」",
+    "venue": "調布市文化会館たづくり",
+    "start": "2026-10-15",
+    "end": "2027-01-24",
+    "url": "https://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15",
     "source": "Tokyo Art Beat",
     "category": "event",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=GALLERY+SIDE+2+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%AA%BF%E5%B8%83%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8%E3%81%9F%E3%81%A5%E3%81%8F%E3%82%8A+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "「テンジシツプロジェクト展 見えないところでも、いつも何かは起こっている」",
+      "venue": "調布市文化会館たづくり",
+      "start": "2026-10-15",
+      "end": "2027-01-24",
+      "url": "https://www.tokyoartbeat.com/events/-/Tenjishitsu-Project-Exhibition-Even-when-you-cant-see-it-something-is-always-going-on/5-BF28-E3-D/2026-10-15",
+      "source": "Tokyo Art Beat",
+      "category": "event",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%AA%BF%E5%B8%83%E5%B8%82%E6%96%87%E5%8C%96%E4%BC%9A%E9%A4%A8%E3%81%9F%E3%81%A5%E3%81%8F%E3%82%8A+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "ダミアン・ホーア・デ・ガルヴァン 「だけどおれはちがう」",
       "venue": "GALLERY SIDE 2",
@@ -137,17 +148,6 @@
       "category": "公園",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E9%AB%98%E7%94%B0%E5%8F%B0%E5%85%AC%E5%9C%92+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "倉敷安耶 「MAMA」",
-      "venue": "AWASE gallery",
-      "start": "2026-12-12",
-      "end": "2027-01-10",
-      "url": "https://www.tokyoartbeat.com/events/-/Aya-Kurashiki-Mama/awase-gallery/2026-12-12",
-      "source": "Tokyo Art Beat",
-      "category": "event",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=AWASE+gallery+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
