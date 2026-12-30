@@ -909,3 +909,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T12:55:58+00:00,SES,stocktwits_new,,,v1
 2026-12-30T15:38:34+00:00,TSLA,apewisdom,16,3,v1
 2026-12-30T15:38:34+00:00,DDOG,stocktwits_new,,,v1
+2026-12-30T17:02:14+00:00,AAOI,stocktwits_new,,,v1
+2026-12-30T17:02:14+00:00,SNAP,stocktwits_new,,,v1
+2026-12-30T17:02:14+00:00,LU,stocktwits_new,,,v1
