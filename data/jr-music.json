@@ -1,141 +1,118 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T08:00:00+09:00",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T08:00:00+09:00",
   "music": {
-    "title": "Penalty of Leadership",
-    "artist": "Nicholas Craven & Boldy James",
-    "date": "2024-01-12",
-    "url": "https://nicholascraven.bandcamp.com/album/penalty-of-leadership",
-    "cover": "https://s11279.pcdn.co/wp-content/uploads/2024/01/penalty-of-leadership-630x630.jpg",
+    "title": "Director's Cut Scene Three",
+    "artist": "Ransom & Nicholas Craven",
+    "date": "2020-08-14",
+    "url": "https://chongwizard.bandcamp.com/album/directors-cut-scene-three",
+    "cover": "https://s11279.pcdn.co/wp-content/uploads/2020/08/scene-3-630x630.jpg",
     "source": "Bandcamp",
     "genre": "Drumless",
     "tracks": [
       {
-        "name": "Formal Invite",
-        "sec": 185
-      },
-      {
-        "name": "Jack Frost",
-        "sec": 185
-      },
-      {
-        "name": "Evil Genius",
-        "sec": 181
-      },
-      {
-        "name": "Murderous Tendencies",
-        "sec": 209
-      },
-      {
-        "name": "No Pun Intended",
-        "sec": 194
-      },
-      {
-        "name": "Brand New Chanel Kicks",
-        "sec": 230
+        "name": "JD's Revenge",
+        "sec": 239
       }
     ],
     "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "Hello Youth",
-    "artist": "Eligh x ES.CE",
-    "date": "2024-08-28",
-    "url": "https://eligh.bandcamp.com/album/hello-youth",
-    "cover": "https://cdn-images.dzcdn.net/images/cover/6c3982c8f23e6e15fafe4a1df43fe974/500x500.jpg",
+    "title": "Native Science",
+    "artist": "Vic Monroe & Tone Spliff",
+    "date": "2026-09-18",
+    "url": "https://tonespliff.bandcamp.com/album/native-science",
+    "cover": "https://f4.bcbits.com/img/0046545813_10.jpg",
     "source": "Bandcamp",
     "genre": "Boom Bap",
     "tracks": [
       {
-        "name": "Hello Youth",
+        "name": "Intro",
+        "sec": 15
+      },
+      {
+        "name": "Native Science",
         "sec": 208
       },
       {
-        "name": "Modulation",
-        "sec": 189
+        "name": "Aura Positive",
+        "sec": 191
       },
       {
-        "name": "Work (feat. Tha God Fahim & Guilty Simpson)",
-        "sec": 218
+        "name": "Chicag-Ode",
+        "sec": 188
       },
       {
-        "name": "Kids (feat. Blu)",
-        "sec": 218
+        "name": "Lyrical Fitness",
+        "sec": 135
       },
       {
-        "name": "Morning Cup",
-        "sec": 219
-      },
-      {
-        "name": "Superman Down (feat. Abstract Rude & Blu)",
-        "sec": 216
+        "name": "Never Give Up",
+        "sec": 221
       }
     ],
+    "spotify": "https://open.spotify.com/album/4Qv3vfRTZl2V8VwdQAqxBn",
     "genre_group": "Boom Bap"
   },
   "music_c": {
-    "title": "fish don't climb trees",
-    "artist": "Chester Watson",
-    "date": "2023-06-30",
-    "url": "https://chesterwatson.bandcamp.com/album/fish-dont-climb-trees-2",
-    "cover": "https://a1.cdn.hhv.de/items/images/generated/970x970/01040/1040765/2-chester-watson-fish-don-t-climb-trees-cream-vinyl-edition.webp",
+    "title": "Laying by the Fire in Good Company",
+    "artist": "Curse League",
+    "date": "2018-04-30",
+    "url": "https://curseleague.bandcamp.com/album/laying-by-the-fire-in-good-company",
+    "cover": "https://atwoodmagazine.com/wp-content/uploads/2018/06/a3275272658_10-350x350.jpg",
     "source": "Bandcamp",
-    "genre": "Abstract Hip-Hop",
+    "genre": "Indie Rock / Math Rock",
     "tracks": [
       {
-        "name": "east end",
-        "sec": 123
+        "name": "The Badlands",
+        "sec": 140
       },
       {
-        "name": "eyes closed",
-        "sec": 107
+        "name": "Tijuana",
+        "sec": 249
       },
       {
-        "name": "bora bora",
-        "sec": 179
-      },
-      {
-        "name": "daze",
-        "sec": 60
+        "name": "Detenido",
+        "sec": 250
       }
     ],
-    "genre_group": "Abstract Hip-Hop"
+    "genre_group": "Indie Rock × Math Rock"
   },
   "music_d": {
-    "title": "WORK",
-    "artist": "Rarelyalways",
-    "date": "2023-03-10",
-    "url": "https://rarelyalways.bandcamp.com/album/work",
-    "cover": "https://cdn.shoplightspeed.com/shops/613549/files/53058387/800x1024x2/innovative-leisure-lp-rarelyalways-workdeep-discou.jpg",
+    "title": "DEATHFAME",
+    "artist": "Quelle Chris",
+    "date": "2022-05-13",
+    "url": "https://quellechris360.bandcamp.com/album/deathfame",
+    "cover": "https://f4.bcbits.com/img/a2856747008_2.jpg",
     "source": "Bandcamp",
-    "genre": "Jazz Rap",
+    "genre": "Underground Hip-Hop",
     "tracks": [
       {
-        "name": "URGENT",
-        "sec": 234
+        "name": "TEYC",
+        "sec": 36
       },
       {
-        "name": "REMOTE",
-        "sec": 154
+        "name": "Alive Ain't Always Living",
+        "sec": 241
       },
       {
-        "name": "WORK",
-        "sec": 147
+        "name": "King In Black",
+        "sec": 192
       },
       {
-        "name": "HOLD",
-        "sec": 186
+        "name": "PS1 (Pontiac Sunfire 1)",
+        "sec": 48
       },
       {
-        "name": "FIRE",
-        "sec": 166
+        "name": "Feed The Heads",
+        "sec": 190
       },
       {
-        "name": "HELP DESK",
-        "sec": 176
+        "name": "DEATHFAME",
+        "sec": 205
       }
     ],
-    "genre_group": "Jazz Rap"
+    "genre_group": "Underground Hip-Hop"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -195,15 +172,19 @@
     "https://nicholascraven.bandcamp.com/album/penalty-of-leadership",
     "https://eligh.bandcamp.com/album/hello-youth",
     "https://chesterwatson.bandcamp.com/album/fish-dont-climb-trees-2",
-    "https://rarelyalways.bandcamp.com/album/work"
+    "https://rarelyalways.bandcamp.com/album/work",
+    "https://chongwizard.bandcamp.com/album/directors-cut-scene-three",
+    "https://tonespliff.bandcamp.com/album/native-science",
+    "https://curseleague.bandcamp.com/album/laying-by-the-fire-in-good-company",
+    "https://quellechris360.bandcamp.com/album/deathfame"
   ],
   "genre_counts": {
-    "Drumless": 11,
+    "Drumless": 12,
     "Abstract Hip-Hop": 11,
     "Jazz Rap": 11,
-    "Underground Hip-Hop": 8,
-    "Boom Bap": 4,
+    "Underground Hip-Hop": 9,
+    "Boom Bap": 5,
     "Experimental Hip-Hop": 2,
-    "Indie Rock × Math Rock": 5
+    "Indie Rock × Math Rock": 6
   }
 }
