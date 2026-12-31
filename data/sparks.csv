@@ -950,3 +950,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T14:58:46+00:00,HL,stocktwits_new,,,v1
 2026-12-31T14:58:46+00:00,BBWI,stocktwits_new,,,v1
 2026-12-31T14:58:46+00:00,KOLD,stocktwits_new,,,v1
+2026-12-31T17:15:31+00:00,B,stocktwits_new,,,v1
+2026-12-31T17:15:31+00:00,PYPL,stocktwits_new,,,v1
+2026-12-31T17:15:31+00:00,FPS,stocktwits_new,,,v1
+2026-12-31T17:15:31+00:00,SOXL,stocktwits_new,,,v1
