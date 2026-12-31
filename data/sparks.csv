@@ -942,3 +942,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T09:45:51+00:00,FLNC,stocktwits_new,,,v1
 2026-12-31T09:45:51+00:00,ARKK,stocktwits_new,,,v1
 2026-12-31T09:45:51+00:00,MOD,stocktwits_new,,,v1
+2026-12-31T12:28:59+00:00,ONCY,stocktwits_new,,,v1
+2026-12-31T12:28:59+00:00,BAC,stocktwits_new,,,v1
+2026-12-31T12:28:59+00:00,SDGR,stocktwits_new,,,v1
+2026-12-31T12:28:59+00:00,BOIL,stocktwits_new,,,v1
