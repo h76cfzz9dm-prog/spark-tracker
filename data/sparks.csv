@@ -946,3 +946,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T12:28:59+00:00,BAC,stocktwits_new,,,v1
 2026-12-31T12:28:59+00:00,SDGR,stocktwits_new,,,v1
 2026-12-31T12:28:59+00:00,BOIL,stocktwits_new,,,v1
+2026-12-31T14:58:46+00:00,FCX,stocktwits_new,,,v1
+2026-12-31T14:58:46+00:00,HL,stocktwits_new,,,v1
+2026-12-31T14:58:46+00:00,BBWI,stocktwits_new,,,v1
+2026-12-31T14:58:46+00:00,KOLD,stocktwits_new,,,v1
