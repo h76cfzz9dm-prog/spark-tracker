@@ -936,3 +936,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T07:16:23+00:00,COIN,stocktwits_new,,,v1
 2026-12-31T07:16:23+00:00,ABBV,stocktwits_new,,,v1
 2026-12-31T07:16:23+00:00,KWEB,stocktwits_new,,,v1
+2026-12-31T09:45:51+00:00,ON,apewisdom,21,3,v1
+2026-12-31T09:45:51+00:00,TLT,stocktwits_new,,,v1
+2026-12-31T09:45:51+00:00,ELF,stocktwits_new,,,v1
+2026-12-31T09:45:51+00:00,FLNC,stocktwits_new,,,v1
+2026-12-31T09:45:51+00:00,ARKK,stocktwits_new,,,v1
+2026-12-31T09:45:51+00:00,MOD,stocktwits_new,,,v1
