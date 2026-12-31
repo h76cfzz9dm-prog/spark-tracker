@@ -928,3 +928,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T02:03:53+00:00,MSFT,stocktwits_new,,,v1
 2026-12-31T02:03:53+00:00,CLF,stocktwits_new,,,v1
 2026-12-31T04:33:15+00:00,GDXU,stocktwits_new,,,v1
+2026-12-31T06:26:34+00:00,UNH,stocktwits_new,,,v1
+2026-12-31T06:26:34+00:00,FCEL,stocktwits_new,,,v1
+2026-12-31T06:26:34+00:00,CRVS,stocktwits_new,,,v1
