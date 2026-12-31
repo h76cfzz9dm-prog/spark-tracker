@@ -925,3 +925,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-30T23:39:47+00:00,ABVX,stocktwits_new,,,v1
 2026-12-31T01:59:03+00:00,BHVN,stocktwits_new,,,v1
 2026-12-31T01:59:03+00:00,ASST,stocktwits_new,,,v1
+2026-12-31T02:03:53+00:00,MSFT,stocktwits_new,,,v1
+2026-12-31T02:03:53+00:00,CLF,stocktwits_new,,,v1
