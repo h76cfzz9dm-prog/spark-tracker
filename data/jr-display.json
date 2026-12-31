@@ -108,14 +108,22 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "板橋区立郷土資料館",
-    "url": "https://www.openstreetmap.org/node/1420786111",
+    "name": "Upstairs Records & Bar",
+    "url": "https://www.openstreetmap.org/node/11694479674",
     "source": "OpenStreetMap",
-    "category": "美術館・博物館",
+    "category": "レコード店",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%BF%E6%A9%8B%E5%8C%BA%E7%AB%8B%E9%83%B7%E5%9C%9F%E8%B3%87%E6%96%99%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=Upstairs+Records+%26+Bar+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "Upstairs Records & Bar",
+      "url": "https://www.openstreetmap.org/node/11694479674",
+      "source": "OpenStreetMap",
+      "category": "レコード店",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Upstairs+Records+%26+Bar+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "板橋区立郷土資料館",
       "url": "https://www.openstreetmap.org/node/1420786111",
@@ -131,14 +139,6 @@
       "category": "古着屋",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%B7%91%E5%92%8C%E5%A0%82+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "カフェ・ベローチェ",
-      "url": "https://www.openstreetmap.org/node/580793694",
-      "source": "OpenStreetMap",
-      "category": "喫茶店",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%83%95%E3%82%A7%E3%83%BB%E3%83%99%E3%83%AD%E3%83%BC%E3%83%81%E3%82%A7+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
