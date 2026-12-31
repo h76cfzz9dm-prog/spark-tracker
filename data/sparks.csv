@@ -955,3 +955,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T17:15:31+00:00,FPS,stocktwits_new,,,v1
 2026-12-31T17:15:31+00:00,SOXL,stocktwits_new,,,v1
 2026-12-31T17:41:27+00:00,TSM,stocktwits_new,,,v1
+2026-12-31T20:10:50+00:00,SLS,stocktwits_new,,,v1
+2026-12-31T20:10:50+00:00,SOXX,stocktwits_new,,,v1
+2026-12-31T20:10:50+00:00,AG,stocktwits_new,,,v1
+2026-12-31T20:10:50+00:00,ZIM,stocktwits_new,,,v1
