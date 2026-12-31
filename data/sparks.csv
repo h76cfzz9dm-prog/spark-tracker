@@ -931,3 +931,8 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2026-12-31T06:26:34+00:00,UNH,stocktwits_new,,,v1
 2026-12-31T06:26:34+00:00,FCEL,stocktwits_new,,,v1
 2026-12-31T06:26:34+00:00,CRVS,stocktwits_new,,,v1
+2026-12-31T07:16:23+00:00,UUUU,stocktwits_new,,,v1
+2026-12-31T07:16:23+00:00,NVAX,stocktwits_new,,,v1
+2026-12-31T07:16:23+00:00,COIN,stocktwits_new,,,v1
+2026-12-31T07:16:23+00:00,ABBV,stocktwits_new,,,v1
+2026-12-31T07:16:23+00:00,KWEB,stocktwits_new,,,v1
