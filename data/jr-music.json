@@ -1,118 +1,149 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T08:00:00+09:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T08:00:00+09:00",
   "music": {
-    "title": "Director's Cut Scene Three",
-    "artist": "Ransom & Nicholas Craven",
-    "date": "2020-08-14",
-    "url": "https://chongwizard.bandcamp.com/album/directors-cut-scene-three",
-    "cover": "https://s11279.pcdn.co/wp-content/uploads/2020/08/scene-3-630x630.jpg",
+    "title": "Fair Exchange No Robbery",
+    "artist": "Nicholas Craven & Boldy James",
+    "date": "2022-09-30",
+    "url": "https://nicholascraven.bandcamp.com/album/fair-exchange-no-robbery",
+    "cover": "https://i.discogs.com/tcVdLYnUII7lCDomyoeD4E8Tjtyh5rzvnulDa9nfvjU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dzLWRhdGFiYXNlLWltYWdlcy9SLTI2NjQ5NzczLTE2ODA2ODA4MDUtNjU5NC5qcGVn.jpeg",
     "source": "Bandcamp",
     "genre": "Drumless",
     "tracks": [
       {
-        "name": "JD's Revenge",
-        "sec": 239
+        "name": "Straight & Tall",
+        "sec": 238
+      },
+      {
+        "name": "Stuck in Traffic",
+        "sec": 191
+      },
+      {
+        "name": "Scrabble",
+        "sec": 204
+      },
+      {
+        "name": "Town & Country",
+        "sec": 254
+      },
+      {
+        "name": "Monterey Jack",
+        "sec": 286
+      },
+      {
+        "name": "Designer Drugs",
+        "sec": 211
       }
     ],
     "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "Native Science",
-    "artist": "Vic Monroe & Tone Spliff",
-    "date": "2026-09-18",
-    "url": "https://tonespliff.bandcamp.com/album/native-science",
-    "cover": "https://f4.bcbits.com/img/0046545813_10.jpg",
+    "title": "JazzEtherix",
+    "artist": "Sleep Sinatra, TenTen",
+    "date": "2026-05-25",
+    "url": "https://sleepsinatra1.bandcamp.com/album/jazzetherix",
+    "cover": "https://insomniacmagazine.com/wp-content/uploads/2026/06/Sleep-Sinatra-x-TenTen.jpeg.webp",
     "source": "Bandcamp",
-    "genre": "Boom Bap",
+    "genre": "Jazz Rap",
     "tracks": [
       {
-        "name": "Intro",
-        "sec": 15
+        "name": "Champion Run",
+        "sec": 183
       },
       {
-        "name": "Native Science",
-        "sec": 208
-      },
-      {
-        "name": "Aura Positive",
-        "sec": 191
-      },
-      {
-        "name": "Chicag-Ode",
-        "sec": 188
-      },
-      {
-        "name": "Lyrical Fitness",
-        "sec": 135
-      },
-      {
-        "name": "Never Give Up",
-        "sec": 221
-      }
-    ],
-    "spotify": "https://open.spotify.com/album/4Qv3vfRTZl2V8VwdQAqxBn",
-    "genre_group": "Boom Bap"
-  },
-  "music_c": {
-    "title": "Laying by the Fire in Good Company",
-    "artist": "Curse League",
-    "date": "2018-04-30",
-    "url": "https://curseleague.bandcamp.com/album/laying-by-the-fire-in-good-company",
-    "cover": "https://atwoodmagazine.com/wp-content/uploads/2018/06/a3275272658_10-350x350.jpg",
-    "source": "Bandcamp",
-    "genre": "Indie Rock / Math Rock",
-    "tracks": [
-      {
-        "name": "The Badlands",
+        "name": "Four Winds",
         "sec": 140
       },
       {
-        "name": "Tijuana",
-        "sec": 249
+        "name": "High Stakes",
+        "sec": 147
       },
       {
-        "name": "Detenido",
-        "sec": 250
-      }
-    ],
-    "genre_group": "Indie Rock × Math Rock"
-  },
-  "music_d": {
-    "title": "DEATHFAME",
-    "artist": "Quelle Chris",
-    "date": "2022-05-13",
-    "url": "https://quellechris360.bandcamp.com/album/deathfame",
-    "cover": "https://f4.bcbits.com/img/a2856747008_2.jpg",
-    "source": "Bandcamp",
-    "genre": "Underground Hip-Hop",
-    "tracks": [
-      {
-        "name": "TEYC",
-        "sec": 36
+        "name": "Lost Worlds",
+        "sec": 136
       },
       {
-        "name": "Alive Ain't Always Living",
-        "sec": 241
-      },
-      {
-        "name": "King In Black",
+        "name": "Mire",
         "sec": 192
       },
       {
-        "name": "PS1 (Pontiac Sunfire 1)",
-        "sec": 48
-      },
-      {
-        "name": "Feed The Heads",
-        "sec": 190
-      },
-      {
-        "name": "DEATHFAME",
-        "sec": 205
+        "name": "OutOfBoundz",
+        "sec": 162
       }
     ],
-    "genre_group": "Underground Hip-Hop"
+    "genre_group": "Jazz Rap"
+  },
+  "music_c": {
+    "title": "Neighborhood Gods Unlimited",
+    "artist": "Open Mike Eagle",
+    "date": "2025-07-11",
+    "url": "https://openmikeeagle.bandcamp.com/album/neighborhood-gods-unlimited",
+    "cover": "https://www.treblezine.com/wp-content/uploads/2025/10/open-mike-eagle-neighborhood-gods-740x600.jpg",
+    "source": "Bandcamp",
+    "genre": "Abstract Hip-Hop",
+    "tracks": [
+      {
+        "name": "woke up knowing everything (opening theme)",
+        "sec": 189
+      },
+      {
+        "name": "me and aquil stealing stuff from work",
+        "sec": 156
+      },
+      {
+        "name": "contraband (the plug has bags of me)",
+        "sec": 153
+      },
+      {
+        "name": "almost broke my nucleus accumbens",
+        "sec": 133
+      },
+      {
+        "name": "ok but I'm the phone screen",
+        "sec": 162
+      },
+      {
+        "name": "michigan j. wonder",
+        "sec": 149
+      }
+    ],
+    "genre_group": "Abstract Hip-Hop"
+  },
+  "music_d": {
+    "title": "Haram",
+    "artist": "Armand Hammer & The Alchemist",
+    "date": "2021-03-26",
+    "url": "https://armandhammer.bandcamp.com/album/haram",
+    "cover": "https://i.ebayimg.com/images/g/W1QAAOSwINVh-cSq/s-l1600.jpg?eu120074",
+    "source": "Bandcamp",
+    "genre": "Experimental Hip-Hop",
+    "tracks": [
+      {
+        "name": "Sir Benni Miles",
+        "sec": 179
+      },
+      {
+        "name": "Roaches Don’t Fly",
+        "sec": 88
+      },
+      {
+        "name": "Black Sunlight",
+        "sec": 163
+      },
+      {
+        "name": "Indian Summer",
+        "sec": 160
+      },
+      {
+        "name": "Aubergine",
+        "sec": 196
+      },
+      {
+        "name": "God’s Feet",
+        "sec": 137
+      }
+    ],
+    "genre_group": "Experimental Hip-Hop"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -176,15 +207,19 @@
     "https://chongwizard.bandcamp.com/album/directors-cut-scene-three",
     "https://tonespliff.bandcamp.com/album/native-science",
     "https://curseleague.bandcamp.com/album/laying-by-the-fire-in-good-company",
-    "https://quellechris360.bandcamp.com/album/deathfame"
+    "https://quellechris360.bandcamp.com/album/deathfame",
+    "https://nicholascraven.bandcamp.com/album/fair-exchange-no-robbery",
+    "https://sleepsinatra1.bandcamp.com/album/jazzetherix",
+    "https://openmikeeagle.bandcamp.com/album/neighborhood-gods-unlimited",
+    "https://armandhammer.bandcamp.com/album/haram"
   ],
   "genre_counts": {
-    "Drumless": 12,
-    "Abstract Hip-Hop": 11,
-    "Jazz Rap": 11,
+    "Drumless": 13,
+    "Abstract Hip-Hop": 12,
+    "Jazz Rap": 12,
     "Underground Hip-Hop": 9,
     "Boom Bap": 5,
-    "Experimental Hip-Hop": 2,
+    "Experimental Hip-Hop": 3,
     "Indie Rock × Math Rock": 6
   }
 }
