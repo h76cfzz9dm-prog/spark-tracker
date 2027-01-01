@@ -1010,3 +1010,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T14:32:56+00:00,ETH,stocktwits_new,,,v1
 2027-01-01T14:32:56+00:00,GIS,stocktwits_new,,,v1
 2027-01-01T14:32:56+00:00,VG,stocktwits_new,,,v1
+2027-01-01T17:02:59+00:00,TXN,stocktwits_new,,,v1
+2027-01-01T17:02:59+00:00,WDC,stocktwits_new,,,v1
+2027-01-01T17:02:59+00:00,MSTU,stocktwits_new,,,v1
