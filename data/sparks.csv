@@ -993,3 +993,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T04:07:40+00:00,UUP,stocktwits_new,,,v1
 2027-01-01T04:07:40+00:00,MTN,stocktwits_new,,,v1
 2027-01-01T04:07:40+00:00,RDW,stocktwits_new,,,v1
+2027-01-01T06:37:08+00:00,LLY,stocktwits_new,,,v1
+2027-01-01T06:37:08+00:00,BCRX,stocktwits_new,,,v1
+2027-01-01T06:37:08+00:00,CMPS,stocktwits_new,,,v1
