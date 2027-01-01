@@ -1000,3 +1000,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T09:20:15+00:00,WFC,stocktwits_new,,,v1
 2027-01-01T09:20:15+00:00,LULU,stocktwits_new,,,v1
 2027-01-01T09:20:15+00:00,TGTX,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,MRNA,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,SMMT,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,MRK,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,CRWD,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,SRPT,stocktwits_new,,,v1
+2027-01-01T11:49:54+00:00,RIVN,stocktwits_new,,,v1
