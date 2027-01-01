@@ -1006,3 +1006,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T11:49:54+00:00,CRWD,stocktwits_new,,,v1
 2027-01-01T11:49:54+00:00,SRPT,stocktwits_new,,,v1
 2027-01-01T11:49:54+00:00,RIVN,stocktwits_new,,,v1
+2027-01-01T14:32:56+00:00,MSTY,stocktwits_new,,,v1
+2027-01-01T14:32:56+00:00,ETH,stocktwits_new,,,v1
+2027-01-01T14:32:56+00:00,GIS,stocktwits_new,,,v1
+2027-01-01T14:32:56+00:00,VG,stocktwits_new,,,v1
