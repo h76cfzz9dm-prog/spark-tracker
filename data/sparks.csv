@@ -1023,3 +1023,5 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T19:45:53+00:00,PRAX,stocktwits_new,,,v1
 2027-01-01T22:15:10+00:00,GBTC,stocktwits_new,,,v1
 2027-01-01T22:15:10+00:00,CMCSA,stocktwits_new,,,v1
+2027-01-01T23:41:29+00:00,LMT,stocktwits_new,,,v1
+2027-01-01T23:41:29+00:00,GE,stocktwits_new,,,v1
