@@ -1,149 +1,149 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T08:00:00+09:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T08:00:00+09:00",
   "music": {
-    "title": "Fair Exchange No Robbery",
-    "artist": "Nicholas Craven & Boldy James",
-    "date": "2022-09-30",
-    "url": "https://nicholascraven.bandcamp.com/album/fair-exchange-no-robbery",
-    "cover": "https://i.discogs.com/tcVdLYnUII7lCDomyoeD4E8Tjtyh5rzvnulDa9nfvjU/rs:fit/g:sm/q:90/h:595/w:600/czM6Ly9kaXNjb2dzLWRhdGFiYXNlLWltYWdlcy9SLTI2NjQ5NzczLTE2ODA2ODA4MDUtNjU5NC5qcGVn.jpeg",
+    "title": "Forty",
+    "artist": "Blu & August Fanon",
+    "date": "2025-04-18",
+    "url": "https://thenewcolorblu.bandcamp.com/album/forty",
+    "cover": "https://a3.cdn.hhv.de/items/images/generated/970x970/01261/1261007/1-blu-und-august-fanon-forty.webp",
     "source": "Bandcamp",
     "genre": "Drumless",
     "tracks": [
       {
-        "name": "Straight & Tall",
-        "sec": 238
+        "name": "Forty (feat. Chris cLArke and Mickey Factz)",
+        "sec": 174
       },
       {
-        "name": "Stuck in Traffic",
-        "sec": 191
+        "name": "Worthy (feat. Cashus King and Scienze)",
+        "sec": 200
       },
       {
-        "name": "Scrabble",
-        "sec": 204
+        "name": "Simple (feat. Sene and Chester Watson)",
+        "sec": 206
       },
       {
-        "name": "Town & Country",
-        "sec": 254
+        "name": "Love (1-4) (feat. Wyldeflowher, Geminelle, Yah-Ra, Lexxus, and Noveliss)",
+        "sec": 469
       },
       {
-        "name": "Monterey Jack",
-        "sec": 286
+        "name": "Dance (feat. Phoenix Cruz and Charles Hamilton)",
+        "sec": 184
       },
       {
-        "name": "Designer Drugs",
-        "sec": 211
+        "name": "Happy (feat. Kota The Friend and R.A.P. Ferreira)",
+        "sec": 147
       }
     ],
     "genre_group": "Drumless"
   },
   "music_b": {
-    "title": "JazzEtherix",
-    "artist": "Sleep Sinatra, TenTen",
-    "date": "2026-05-25",
-    "url": "https://sleepsinatra1.bandcamp.com/album/jazzetherix",
-    "cover": "https://insomniacmagazine.com/wp-content/uploads/2026/06/Sleep-Sinatra-x-TenTen.jpeg.webp",
+    "title": "Deleted Scenes",
+    "artist": "Ransom & Nicholas Craven",
+    "date": "2020-11-13",
+    "url": "https://nicholascraven.bandcamp.com/album/deleted-scenes",
+    "cover": "https://storage.ning.com/topology/rest/1.0/file/get/12353591686?profile=original",
     "source": "Bandcamp",
-    "genre": "Jazz Rap",
+    "genre": "Drumless",
     "tracks": [
       {
-        "name": "Champion Run",
-        "sec": 183
+        "name": "Deliver Us From Evil (Prod. By Nicholas Craven)",
+        "sec": 127
       },
       {
-        "name": "Four Winds",
-        "sec": 140
+        "name": "Eyes Wide Shut (Prod. By Nicholas Craven)",
+        "sec": 184
       },
       {
-        "name": "High Stakes",
-        "sec": 147
+        "name": "Final Destination (Prod. By Nicholas Craven)",
+        "sec": 188
       },
       {
-        "name": "Lost Worlds",
-        "sec": 136
+        "name": "Midsommar (Prod. By Nicholas Craven)",
+        "sec": 69
       },
       {
-        "name": "Mire",
-        "sec": 192
+        "name": "The Shocker (Prod. By Nicholas Craven)",
+        "sec": 160
       },
       {
-        "name": "OutOfBoundz",
-        "sec": 162
+        "name": "The Reaper's Hood Remix (Prod. By Nicholas Craven)",
+        "sec": 129
       }
     ],
-    "genre_group": "Jazz Rap"
+    "genre_group": "Drumless"
   },
   "music_c": {
-    "title": "Neighborhood Gods Unlimited",
-    "artist": "Open Mike Eagle",
-    "date": "2025-07-11",
-    "url": "https://openmikeeagle.bandcamp.com/album/neighborhood-gods-unlimited",
-    "cover": "https://www.treblezine.com/wp-content/uploads/2025/10/open-mike-eagle-neighborhood-gods-740x600.jpg",
+    "title": "Metatron's Cube",
+    "artist": "AJ Suede and Televangel",
+    "date": "2022-01-14",
+    "url": "https://fakefour.bandcamp.com/album/metatrons-cube",
+    "cover": "https://f4.bcbits.com/img/a2724561627_2.jpg",
     "source": "Bandcamp",
     "genre": "Abstract Hip-Hop",
     "tracks": [
       {
-        "name": "woke up knowing everything (opening theme)",
-        "sec": 189
+        "name": "Wake the Wind",
+        "sec": 206
       },
       {
-        "name": "me and aquil stealing stuff from work",
-        "sec": 156
+        "name": "Vox Machina",
+        "sec": 146
       },
       {
-        "name": "contraband (the plug has bags of me)",
-        "sec": 153
+        "name": "Respect the Architect (feat. Mr. Muthafuckin Exquire)",
+        "sec": 245
       },
       {
-        "name": "almost broke my nucleus accumbens",
-        "sec": 133
+        "name": "Cracked (feat. Hemlock Ernst)",
+        "sec": 234
       },
       {
-        "name": "ok but I'm the phone screen",
-        "sec": 162
+        "name": "Terror",
+        "sec": 186
       },
       {
-        "name": "michigan j. wonder",
-        "sec": 149
+        "name": "Here (feat. Squadda B)",
+        "sec": 187
       }
     ],
     "genre_group": "Abstract Hip-Hop"
   },
   "music_d": {
-    "title": "Haram",
-    "artist": "Armand Hammer & The Alchemist",
-    "date": "2021-03-26",
-    "url": "https://armandhammer.bandcamp.com/album/haram",
-    "cover": "https://i.ebayimg.com/images/g/W1QAAOSwINVh-cSq/s-l1600.jpg?eu120074",
+    "title": "Different Type Time",
+    "artist": "Cavalier",
+    "date": "2024-04-19",
+    "url": "https://cavaliervmc.bandcamp.com/album/different-type-time-2",
+    "cover": "https://backwoodzstudioz.com/cdn/shop/files/CAVALIER_DTT_VINYL-7_1200_1080x.jpg?v=1711716536",
     "source": "Bandcamp",
-    "genre": "Experimental Hip-Hop",
+    "genre": "Jazz Rap",
     "tracks": [
       {
-        "name": "Sir Benni Miles",
-        "sec": 179
+        "name": "Different Type Time",
+        "sec": 92
       },
       {
-        "name": "Roaches Don’t Fly",
-        "sec": 88
+        "name": "Custard Spoon",
+        "sec": 121
       },
       {
-        "name": "Black Sunlight",
-        "sec": 163
+        "name": "Can’t Leave It Alone feat. Eric Jaye",
+        "sec": 246
       },
       {
-        "name": "Indian Summer",
-        "sec": 160
+        "name": "Come Proper",
+        "sec": 195
       },
       {
-        "name": "Aubergine",
-        "sec": 196
+        "name": "Touchtones",
+        "sec": 143
       },
       {
-        "name": "God’s Feet",
-        "sec": 137
+        "name": "Déjà vu / Tydro ‘97",
+        "sec": 240
       }
     ],
-    "genre_group": "Experimental Hip-Hop"
+    "genre_group": "Jazz Rap"
   },
   "history": [
     "https://cultofthedamned.bandcamp.com/album/simony",
@@ -211,12 +211,16 @@
     "https://nicholascraven.bandcamp.com/album/fair-exchange-no-robbery",
     "https://sleepsinatra1.bandcamp.com/album/jazzetherix",
     "https://openmikeeagle.bandcamp.com/album/neighborhood-gods-unlimited",
-    "https://armandhammer.bandcamp.com/album/haram"
+    "https://armandhammer.bandcamp.com/album/haram",
+    "https://thenewcolorblu.bandcamp.com/album/forty",
+    "https://nicholascraven.bandcamp.com/album/deleted-scenes",
+    "https://fakefour.bandcamp.com/album/metatrons-cube",
+    "https://cavaliervmc.bandcamp.com/album/different-type-time-2"
   ],
   "genre_counts": {
-    "Drumless": 13,
-    "Abstract Hip-Hop": 12,
-    "Jazz Rap": 12,
+    "Drumless": 15,
+    "Abstract Hip-Hop": 13,
+    "Jazz Rap": 13,
     "Underground Hip-Hop": 9,
     "Boom Bap": 5,
     "Experimental Hip-Hop": 3,
