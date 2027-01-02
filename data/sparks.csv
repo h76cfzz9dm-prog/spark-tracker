@@ -1042,3 +1042,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-02T06:09:07+00:00,SOXS,stocktwits_new,,,v1
 2027-01-02T06:24:12+00:00,RKLB,stocktwits_new,,,v1
 2027-01-02T08:37:50+00:00,AMD,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,COHR,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,OKLO,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,QBTS,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,S,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,PATH,stocktwits_new,,,v1
+2027-01-02T11:20:18+00:00,XPEV,stocktwits_new,,,v1
