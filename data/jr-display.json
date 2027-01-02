@@ -108,17 +108,22 @@
   },
   "knowledge_stale": false,
   "tokyo": {
-    "name": "「Digital×北斎 with チャールズ・ラング・フリーア寄贈コレクション」",
-    "venue": "NTTインターコミュニケーション・センター [ICC]",
-    "start": "2026-12-15",
-    "end": "2027-03-28",
-    "url": "https://www.tokyoartbeat.com/events/-/Digital-Hokusai-in-Collaboration-with-the-Smithsonians-National-Museum-of-Asian-Art/08-BF3-F48/2026-12-15",
-    "source": "Tokyo Art Beat",
-    "category": "event",
+    "name": "シェルブール",
+    "url": "https://www.openstreetmap.org/node/1138564606",
+    "source": "OpenStreetMap",
+    "category": "喫茶店",
     "hours_verified": false,
-    "map_url": "https://www.google.com/maps/search/?api=1&query=NTT%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%5BICC%5D+%E6%9D%B1%E4%BA%AC"
+    "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%82%A7%E3%83%AB%E3%83%96%E3%83%BC%E3%83%AB+%E6%9D%B1%E4%BA%AC"
   },
   "tokyo_events": [
+    {
+      "name": "シェルブール",
+      "url": "https://www.openstreetmap.org/node/1138564606",
+      "source": "OpenStreetMap",
+      "category": "喫茶店",
+      "hours_verified": false,
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B7%E3%82%A7%E3%83%AB%E3%83%96%E3%83%BC%E3%83%AB+%E6%9D%B1%E4%BA%AC"
+    },
     {
       "name": "「Digital×北斎 with チャールズ・ラング・フリーア寄贈コレクション」",
       "venue": "NTTインターコミュニケーション・センター [ICC]",
@@ -140,14 +145,6 @@
       "category": "event",
       "hours_verified": false,
       "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A8+%E6%9D%B1%E4%BA%AC"
-    },
-    {
-      "name": "RARE",
-      "url": "https://www.openstreetmap.org/node/4057421679",
-      "source": "OpenStreetMap",
-      "category": "レコード店",
-      "hours_verified": false,
-      "map_url": "https://www.google.com/maps/search/?api=1&query=RARE+%E6%9D%B1%E4%BA%AC"
     }
   ],
   "tokyo_stale": false,
