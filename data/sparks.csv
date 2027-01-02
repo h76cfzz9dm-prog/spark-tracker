@@ -1025,3 +1025,7 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-01T22:15:10+00:00,CMCSA,stocktwits_new,,,v1
 2027-01-01T23:41:29+00:00,LMT,stocktwits_new,,,v1
 2027-01-01T23:41:29+00:00,GE,stocktwits_new,,,v1
+2027-01-02T00:57:46+00:00,EBS,stocktwits_new,,,v1
+2027-01-02T00:57:46+00:00,NTLA,stocktwits_new,,,v1
+2027-01-02T00:57:46+00:00,AZN,stocktwits_new,,,v1
+2027-01-02T00:57:46+00:00,ALAB,stocktwits_new,,,v1
