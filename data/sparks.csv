@@ -1029,3 +1029,9 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-02T00:57:46+00:00,NTLA,stocktwits_new,,,v1
 2027-01-02T00:57:46+00:00,AZN,stocktwits_new,,,v1
 2027-01-02T00:57:46+00:00,ALAB,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,PLTR,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,UMAC,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,RUN,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,MGNI,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,UNG,stocktwits_new,,,v1
+2027-01-02T02:14:19+00:00,LKNCY,stocktwits_new,,,v1
