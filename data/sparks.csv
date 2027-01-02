@@ -1035,3 +1035,6 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-02T02:14:19+00:00,MGNI,stocktwits_new,,,v1
 2027-01-02T02:14:19+00:00,UNG,stocktwits_new,,,v1
 2027-01-02T02:14:19+00:00,LKNCY,stocktwits_new,,,v1
+2027-01-02T03:26:46+00:00,TTD,stocktwits_new,,,v1
+2027-01-02T03:26:46+00:00,HELP,stocktwits_new,,,v1
+2027-01-02T03:26:46+00:00,ANET,stocktwits_new,,,v1
