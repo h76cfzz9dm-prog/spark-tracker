@@ -1040,3 +1040,4 @@ detected_at_utc,ticker,source,mentions,mentions_24h_ago,rule
 2027-01-02T03:26:46+00:00,ANET,stocktwits_new,,,v1
 2027-01-02T06:09:07+00:00,CMG,stocktwits_new,,,v1
 2027-01-02T06:09:07+00:00,SOXS,stocktwits_new,,,v1
+2027-01-02T06:24:12+00:00,RKLB,stocktwits_new,,,v1
